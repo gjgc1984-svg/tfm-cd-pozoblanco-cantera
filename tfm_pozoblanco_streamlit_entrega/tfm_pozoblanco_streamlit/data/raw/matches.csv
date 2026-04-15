@@ -1,0 +1,119 @@
+﻿match_id,team,jornada,match_date,opponent,home_away,goals_for,goals_against,result
+1,Juvenil,1,2025-09-07,Montoro,Casa,2,1,Victoria
+2,Juvenil,2,2025-09-14,Villanueva,Casa,2,2,Empate
+3,Juvenil,3,2025-09-21,Peñarroya,Casa,1,0,Victoria
+4,Juvenil,4,2025-09-28,Pozoblanco B,Casa,3,1,Victoria
+5,Juvenil,5,2025-10-05,Lucena,Casa,1,1,Empate
+6,Juvenil,6,2025-10-12,Lucena,Fuera,1,0,Victoria
+7,Juvenil,7,2025-10-19,Baena,Casa,1,0,Victoria
+8,Juvenil,8,2025-10-26,Bujalance,Fuera,0,0,Empate
+9,Juvenil,9,2025-11-02,Lucena,Fuera,0,1,Derrota
+10,Juvenil,10,2025-11-09,Hinojosa,Casa,0,0,Empate
+11,Juvenil,11,2025-11-16,Palma del Río,Casa,3,0,Victoria
+12,Juvenil,12,2025-11-23,Baena,Casa,1,0,Victoria
+13,Juvenil,13,2025-11-30,Villanueva,Fuera,1,1,Empate
+14,Juvenil,14,2025-12-07,Hinojosa,Casa,0,1,Derrota
+15,Juvenil,15,2025-12-14,Villanueva,Fuera,1,0,Victoria
+16,Juvenil,16,2025-12-21,Pozoblanco B,Casa,1,2,Derrota
+17,Juvenil,17,2025-12-28,Baena,Casa,1,0,Victoria
+18,Juvenil,18,2026-01-04,Lucena,Casa,2,0,Victoria
+19,Juvenil,19,2026-01-11,Villanueva,Fuera,1,0,Victoria
+20,Juvenil,20,2026-01-18,Palma del Río,Fuera,0,1,Derrota
+21,Juvenil,21,2026-01-25,Villanueva,Fuera,2,1,Victoria
+22,Juvenil,22,2026-02-01,Montalbeño,Fuera,1,0,Victoria
+23,Juvenil,23,2026-02-08,Belalcázar,Fuera,0,0,Empate
+24,Juvenil,24,2026-02-15,Baena,Casa,1,2,Derrota
+25,Juvenil,25,2026-02-22,Bujalance,Fuera,2,0,Victoria
+26,Juvenil,26,2026-03-01,Lucena,Fuera,2,0,Victoria
+27,Cadete A,1,2025-09-14,Villanueva,Casa,1,1,Empate
+28,Cadete A,2,2025-09-21,Belalcázar,Fuera,2,2,Empate
+29,Cadete A,3,2025-09-28,Villanueva,Fuera,0,0,Empate
+30,Cadete A,4,2025-10-05,Palma del Río,Casa,2,2,Empate
+31,Cadete A,5,2025-10-12,Montoro,Fuera,1,1,Empate
+32,Cadete A,6,2025-10-19,Apademar,Fuera,0,0,Empate
+33,Cadete A,7,2025-10-26,Hinojosa,Fuera,2,2,Empate
+34,Cadete A,8,2025-11-02,Priego,Fuera,1,2,Derrota
+35,Cadete A,9,2025-11-09,Baena,Casa,2,0,Victoria
+36,Cadete A,10,2025-11-16,Peñarroya,Casa,2,2,Empate
+37,Cadete A,11,2025-11-23,Hinojosa,Fuera,1,2,Derrota
+38,Cadete A,12,2025-11-30,Bujalance,Casa,0,1,Derrota
+39,Cadete A,13,2025-12-07,Bujalance,Casa,1,0,Victoria
+40,Cadete A,14,2025-12-14,Apademar,Fuera,1,0,Victoria
+41,Cadete A,15,2025-12-21,Cabra,Fuera,1,1,Empate
+42,Cadete A,16,2025-12-28,Don Bosco,Fuera,3,0,Victoria
+43,Cadete A,17,2026-01-04,Cabra,Casa,0,0,Empate
+44,Cadete A,18,2026-01-11,Hinojosa,Fuera,2,1,Victoria
+45,Cadete A,19,2026-01-18,Cabra,Casa,1,1,Empate
+46,Cadete A,20,2026-01-25,Belalcázar,Fuera,1,2,Derrota
+47,Cadete A,21,2026-02-01,Lucena,Casa,0,0,Empate
+48,Cadete A,22,2026-02-08,Priego,Fuera,1,0,Victoria
+49,Cadete A,23,2026-02-15,Villanueva,Fuera,1,1,Empate
+50,Cadete A,24,2026-02-22,Belalcázar,Fuera,1,0,Victoria
+51,Cadete B,1,2025-09-14,Don Bosco,Casa,0,0,Empate
+52,Cadete B,2,2025-09-21,Lucena,Casa,1,0,Victoria
+53,Cadete B,3,2025-09-28,Montoro,Fuera,1,1,Empate
+54,Cadete B,4,2025-10-05,Lucena,Casa,3,1,Victoria
+55,Cadete B,5,2025-10-12,Cabra,Fuera,1,1,Empate
+56,Cadete B,6,2025-10-19,Palma del Río,Fuera,0,1,Derrota
+57,Cadete B,7,2025-10-26,Bujalance,Casa,1,3,Derrota
+58,Cadete B,8,2025-11-02,Belalcázar,Fuera,1,1,Empate
+59,Cadete B,9,2025-11-09,Baena,Casa,1,0,Victoria
+60,Cadete B,10,2025-11-16,Montalbeño,Casa,2,1,Victoria
+61,Cadete B,11,2025-11-23,Baena,Fuera,2,0,Victoria
+62,Cadete B,12,2025-11-30,Montalbeño,Casa,3,0,Victoria
+63,Cadete B,13,2025-12-07,Apademar,Fuera,2,3,Derrota
+64,Cadete B,14,2025-12-14,Peñarroya,Fuera,0,0,Empate
+65,Cadete B,15,2025-12-21,Peñarroya,Casa,1,0,Victoria
+66,Cadete B,16,2025-12-28,Montoro,Fuera,0,1,Derrota
+67,Cadete B,17,2026-01-04,Priego,Casa,0,1,Derrota
+68,Cadete B,18,2026-01-11,Lucena,Fuera,0,2,Derrota
+69,Cadete B,19,2026-01-18,Priego,Fuera,0,0,Empate
+70,Cadete B,20,2026-01-25,Montoro,Fuera,2,0,Victoria
+71,Cadete B,21,2026-02-01,Montoro,Casa,1,2,Derrota
+72,Cadete B,22,2026-02-08,Lucena,Casa,0,1,Derrota
+73,Cadete B,23,2026-02-15,Bujalance,Casa,1,1,Empate
+74,Cadete B,24,2026-02-22,Priego,Casa,0,0,Empate
+75,Infantil A,1,2025-09-21,Palma del Río,Casa,2,1,Victoria
+76,Infantil A,2,2025-09-28,Villanueva,Casa,2,1,Victoria
+77,Infantil A,3,2025-10-05,Villanueva,Casa,1,1,Empate
+78,Infantil A,4,2025-10-12,Hinojosa,Casa,2,0,Victoria
+79,Infantil A,5,2025-10-19,Belalcázar,Casa,3,1,Victoria
+80,Infantil A,6,2025-10-26,Montalbeño,Casa,0,1,Derrota
+81,Infantil A,7,2025-11-02,Hinojosa,Casa,0,1,Derrota
+82,Infantil A,8,2025-11-09,Lucena,Casa,2,0,Victoria
+83,Infantil A,9,2025-11-16,Montalbeño,Casa,2,1,Victoria
+84,Infantil A,10,2025-11-23,Lucena,Fuera,2,2,Empate
+85,Infantil A,11,2025-11-30,Villanueva,Fuera,1,0,Victoria
+86,Infantil A,12,2025-12-07,Peñarroya,Casa,0,0,Empate
+87,Infantil A,13,2025-12-14,Villanueva,Casa,1,1,Empate
+88,Infantil A,14,2025-12-21,Montoro,Casa,2,1,Victoria
+89,Infantil A,15,2025-12-28,Montalbeño,Casa,1,2,Derrota
+90,Infantil A,16,2026-01-04,Baena,Fuera,1,3,Derrota
+91,Infantil A,17,2026-01-11,Montalbeño,Fuera,2,0,Victoria
+92,Infantil A,18,2026-01-18,Cabra,Casa,0,1,Derrota
+93,Infantil A,19,2026-01-25,Apademar,Casa,1,1,Empate
+94,Infantil A,20,2026-02-01,Apademar,Fuera,2,1,Victoria
+95,Infantil A,21,2026-02-08,Belalcázar,Casa,0,0,Empate
+96,Infantil A,22,2026-02-15,Villanueva,Casa,1,1,Empate
+97,Infantil B,1,2025-09-21,Priego,Fuera,1,0,Victoria
+98,Infantil B,2,2025-09-28,Palma del Río,Fuera,1,1,Empate
+99,Infantil B,3,2025-10-05,Apademar,Fuera,0,1,Derrota
+100,Infantil B,4,2025-10-12,Pozoblanco B,Fuera,1,0,Victoria
+101,Infantil B,5,2025-10-19,Belalcázar,Fuera,2,1,Victoria
+102,Infantil B,6,2025-10-26,Apademar,Fuera,2,2,Empate
+103,Infantil B,7,2025-11-02,Priego,Fuera,0,0,Empate
+104,Infantil B,8,2025-11-09,Bujalance,Casa,2,1,Victoria
+105,Infantil B,9,2025-11-16,Cabra,Casa,2,4,Derrota
+106,Infantil B,10,2025-11-23,Bujalance,Fuera,2,2,Empate
+107,Infantil B,11,2025-11-30,Montalbeño,Fuera,2,1,Victoria
+108,Infantil B,12,2025-12-07,Lucena,Fuera,1,1,Empate
+109,Infantil B,13,2025-12-14,Belalcázar,Fuera,0,1,Derrota
+110,Infantil B,14,2025-12-21,Priego,Casa,1,1,Empate
+111,Infantil B,15,2025-12-28,Belalcázar,Casa,3,0,Victoria
+112,Infantil B,16,2026-01-04,Montoro,Fuera,2,0,Victoria
+113,Infantil B,17,2026-01-11,Hinojosa,Fuera,1,2,Derrota
+114,Infantil B,18,2026-01-18,Montalbeño,Fuera,1,0,Victoria
+115,Infantil B,19,2026-01-25,Priego,Casa,0,1,Derrota
+116,Infantil B,20,2026-02-01,Lucena,Fuera,0,1,Derrota
+117,Infantil B,21,2026-02-08,Peñarroya,Fuera,1,0,Victoria
+118,Infantil B,22,2026-02-15,Hinojosa,Fuera,3,1,Victoria

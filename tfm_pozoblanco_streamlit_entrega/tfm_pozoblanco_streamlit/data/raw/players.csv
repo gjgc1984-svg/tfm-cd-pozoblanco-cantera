@@ -1,0 +1,99 @@
+﻿player_id,player_name,team,position,birth_year,age,dominant_foot
+1,Andrés Jiménez Torres,Juvenil,POR,2007,19,Derecha
+2,Nicolás Calero Gil,Juvenil,DEF,2007,19,Derecha
+3,Alejandro Fernández Romero,Juvenil,POR,2008,18,Derecha
+4,Hugo León Domínguez,Juvenil,DEL,2007,19,Izquierda
+5,Raúl Ramos Jiménez,Juvenil,DEF,2008,18,Derecha
+6,Mario Jiménez Gómez,Juvenil,MED,2007,19,Derecha
+7,Álvaro Castro Ruiz,Juvenil,DEF,2008,18,Derecha
+8,Marcos López Calero,Juvenil,MED,2008,18,Derecha
+9,Álvaro Gil Moreno,Juvenil,MED,2007,19,Izquierda
+10,Samuel Fernández López,Juvenil,DEF,2008,18,Izquierda
+11,Álvaro Campos Torres,Juvenil,MED,2007,19,Derecha
+12,Raúl Domínguez Vega,Juvenil,MED,2008,18,Derecha
+13,Antonio Romero Reyes,Juvenil,MED,2007,19,Derecha
+14,Jesús Calero Torres,Juvenil,DEF,2007,19,Derecha
+15,Sergio Domínguez León,Juvenil,MED,2008,18,Izquierda
+16,Ángel Bravo Bravo,Juvenil,MED,2007,19,Derecha
+17,Marcos Navarro Castro,Juvenil,POR,2007,19,Derecha
+18,José Ramos León,Juvenil,DEF,2007,19,Derecha
+19,Francisco Domínguez Molina,Juvenil,EXT,2007,19,Derecha
+20,Daniel Calero Gil,Juvenil,DEF,2008,18,Izquierda
+21,Pedro Ramos Castro,Juvenil,MED,2008,18,Derecha
+22,Rubén Ortega Fernández,Juvenil,DEF,2007,19,Derecha
+23,Miguel Sánchez Serrano,Cadete A,DEF,2009,17,Izquierda
+24,Francisco Castro Cabrera,Cadete A,DEF,2010,16,Derecha
+25,Lucas García Reyes,Cadete A,DEL,2010,16,Izquierda
+26,Ismael Jiménez Bravo,Cadete A,DEL,2009,17,Izquierda
+27,Adrián Vázquez Sánchez,Cadete A,DEF,2010,16,Derecha
+28,Rubén Bravo Sánchez,Cadete A,MED,2009,17,Izquierda
+29,Ángel Domínguez Herrera,Cadete A,MED,2009,17,Izquierda
+30,Antonio Bravo Sánchez,Cadete A,DEF,2009,17,Izquierda
+31,David García Ruiz,Cadete A,MED,2009,17,Derecha
+32,Pablo Torres Ramos,Cadete A,DEF,2010,16,Derecha
+33,Ángel Fernández Bravo,Cadete A,EXT,2009,17,Izquierda
+34,Nicolás Ortega Gil,Cadete A,DEF,2009,17,Derecha
+35,Lucas Cabrera Vázquez,Cadete A,DEL,2010,16,Derecha
+36,Francisco Reyes Domínguez,Cadete A,MED,2009,17,Derecha
+37,Raúl Ruiz Torres,Cadete A,DEL,2010,16,Derecha
+38,Alejandro Ramos Gil,Cadete A,MED,2009,17,Derecha
+39,Álvaro León Domínguez,Cadete A,POR,2009,17,Derecha
+40,Pedro López Campos,Cadete A,DEF,2009,17,Derecha
+41,Daniel Jiménez Reyes,Cadete A,DEL,2009,17,Derecha
+42,Diego Calero Ramos,Cadete A,DEL,2009,17,Izquierda
+43,Marcos Ortega Serrano,Cadete B,DEF,2011,15,Derecha
+44,Javier Reyes Vázquez,Cadete B,DEF,2010,16,Derecha
+45,Raúl Campos Calero,Cadete B,MED,2011,15,Derecha
+46,Francisco Calero Navarro,Cadete B,POR,2010,16,Derecha
+47,Hugo Gil Molina,Cadete B,DEF,2010,16,Derecha
+48,Sergio Molina Torres,Cadete B,DEF,2011,15,Derecha
+49,Javier López Domínguez,Cadete B,DEL,2011,15,Izquierda
+50,José Bravo Campos,Cadete B,DEF,2010,16,Derecha
+51,David Ortega Romero,Cadete B,MED,2010,16,Derecha
+52,Francisco García Castro,Cadete B,DEF,2010,16,Derecha
+53,Juan León Calero,Cadete B,MED,2011,15,Izquierda
+54,Hugo Moreno Romero,Cadete B,DEF,2011,15,Derecha
+55,Pablo López Ramos,Cadete B,MED,2010,16,Derecha
+56,Rubén Fernández Campos,Cadete B,POR,2010,16,Derecha
+57,Nicolás Campos Torres,Cadete B,DEF,2010,16,Derecha
+58,Carlos Cabrera López,Cadete B,DEF,2010,16,Izquierda
+59,Nicolás Ramos Ramos,Cadete B,MED,2010,16,Izquierda
+60,Hugo Reyes León,Cadete B,MED,2011,15,Derecha
+61,Francisco Gómez Reyes,Cadete B,MED,2010,16,Izquierda
+62,Mario Bravo Fernández,Cadete B,EXT,2011,15,Derecha
+63,Álvaro Gil Romero,Infantil A,DEF,2012,14,Izquierda
+64,José Muñoz Fernández,Infantil A,DEF,2012,14,Derecha
+65,Manuel Molina Vega,Infantil A,MED,2012,14,Izquierda
+66,Alejandro Reyes Vega,Infantil A,DEL,2012,14,Izquierda
+67,Pedro Gómez Jiménez,Infantil A,DEF,2012,14,Derecha
+68,Diego Jiménez Moreno,Infantil A,DEL,2011,15,Izquierda
+69,Hugo Reyes Domínguez,Infantil A,MED,2011,15,Derecha
+70,Pedro Campos López,Infantil A,MED,2012,14,Derecha
+71,Pablo García Navarro,Infantil A,MED,2012,14,Derecha
+72,Andrés Molina Gil,Infantil A,DEF,2012,14,Izquierda
+73,Alejandro Ruiz Fernández,Infantil A,DEL,2012,14,Izquierda
+74,Pablo Vega Muñoz,Infantil A,DEL,2011,15,Izquierda
+75,Diego López Moreno,Infantil A,MED,2011,15,Derecha
+76,Hugo Reyes Torres,Infantil A,MED,2011,15,Izquierda
+77,Ismael Gil Campos,Infantil A,MED,2011,15,Derecha
+78,Lucas Sánchez Serrano,Infantil A,DEF,2011,15,Derecha
+79,Manuel Calero Navarro,Infantil A,POR,2012,14,Derecha
+80,Manuel Serrano León,Infantil A,MED,2011,15,Derecha
+81,Lucas Ortega Torres,Infantil B,POR,2013,13,Derecha
+82,Adrián Vega Serrano,Infantil B,MED,2013,13,Derecha
+83,Nicolás Romero Castro,Infantil B,POR,2012,14,Derecha
+84,Ismael Jiménez Muñoz,Infantil B,DEF,2013,13,Izquierda
+85,Mario García Ruiz,Infantil B,DEL,2013,13,Derecha
+86,Pablo Ruiz Cabrera,Infantil B,MED,2012,14,Derecha
+87,Juan Cabrera Herrera,Infantil B,MED,2013,13,Derecha
+88,Sergio López León,Infantil B,DEF,2013,13,Derecha
+89,José Serrano Gil,Infantil B,DEL,2012,14,Izquierda
+90,Juan Fernández Reyes,Infantil B,MED,2012,14,Derecha
+91,Andrés Moreno Herrera,Infantil B,DEF,2013,13,Derecha
+92,Francisco León Moreno,Infantil B,MED,2013,13,Izquierda
+93,Juan Reyes Castro,Infantil B,DEF,2012,14,Izquierda
+94,Francisco Gil Vega,Infantil B,MED,2012,14,Derecha
+95,Hugo Vázquez Serrano,Infantil B,MED,2013,13,Izquierda
+96,Raúl Molina Reyes,Infantil B,EXT,2013,13,Derecha
+97,Nicolás Fernández Moreno,Infantil B,DEF,2013,13,Izquierda
+98,Ángel Bravo Torres,Infantil B,DEF,2013,13,Izquierda

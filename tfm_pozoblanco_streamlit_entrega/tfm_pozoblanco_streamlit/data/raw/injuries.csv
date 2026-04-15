@@ -1,0 +1,65 @@
+﻿player_id,player_name,team,injury_date,injury_type,days_out
+1,Andrés Jiménez Torres,Juvenil,2025-10-12,Isquiotibial,17
+2,Nicolás Calero Gil,Juvenil,2026-01-04,Aductor,12
+3,Alejandro Fernández Romero,Juvenil,2025-09-07,Tobillo,16
+4,Hugo León Domínguez,Juvenil,2025-11-23,Rodilla,18
+5,Raúl Ramos Jiménez,Juvenil,2026-03-01,Tobillo,15
+7,Álvaro Castro Ruiz,Juvenil,2025-09-14,Aductor,21
+7,Álvaro Castro Ruiz,Juvenil,2026-01-18,Rodilla,6
+10,Samuel Fernández López,Juvenil,2026-01-11,Sobrecarga,22
+11,Álvaro Campos Torres,Juvenil,2025-10-05,Tobillo,12
+11,Álvaro Campos Torres,Juvenil,2026-02-08,Rodilla,3
+15,Sergio Domínguez León,Juvenil,2025-09-14,Aductor,17
+15,Sergio Domínguez León,Juvenil,2025-11-16,Sobrecarga,4
+16,Ángel Bravo Bravo,Juvenil,2026-01-25,Tobillo,21
+17,Marcos Navarro Castro,Juvenil,2025-10-19,Isquiotibial,19
+21,Pedro Ramos Castro,Juvenil,2025-09-28,Tobillo,22
+21,Pedro Ramos Castro,Juvenil,2025-10-26,Isquiotibial,15
+21,Pedro Ramos Castro,Juvenil,2025-11-30,Aductor,21
+22,Rubén Ortega Fernández,Juvenil,2025-12-14,Tobillo,28
+25,Lucas García Reyes,Cadete A,2025-12-28,Tobillo,13
+28,Rubén Bravo Sánchez,Cadete A,2026-02-08,Tobillo,13
+31,David García Ruiz,Cadete A,2026-01-25,Isquiotibial,10
+32,Pablo Torres Ramos,Cadete A,2025-11-23,Aductor,12
+32,Pablo Torres Ramos,Cadete A,2025-12-21,Tobillo,32
+33,Ángel Fernández Bravo,Cadete A,2025-10-26,Sobrecarga,31
+36,Francisco Reyes Domínguez,Cadete A,2025-11-16,Sobrecarga,17
+36,Francisco Reyes Domínguez,Cadete A,2025-12-21,Isquiotibial,24
+40,Pedro López Campos,Cadete A,2025-12-28,Sobrecarga,24
+42,Diego Calero Ramos,Cadete A,2026-02-08,Tobillo,30
+45,Raúl Campos Calero,Cadete B,2025-11-02,Rodilla,25
+49,Javier López Domínguez,Cadete B,2025-12-14,Isquiotibial,16
+50,José Bravo Campos,Cadete B,2025-09-14,Tobillo,22
+51,David Ortega Romero,Cadete B,2025-12-21,Tobillo,27
+53,Juan León Calero,Cadete B,2026-02-22,Tobillo,14
+59,Nicolás Ramos Ramos,Cadete B,2026-02-08,Isquiotibial,20
+59,Nicolás Ramos Ramos,Cadete B,2026-02-22,Aductor,19
+61,Francisco Gómez Reyes,Cadete B,2025-11-16,Aductor,8
+61,Francisco Gómez Reyes,Cadete B,2026-01-04,Aductor,20
+61,Francisco Gómez Reyes,Cadete B,2026-01-18,Aductor,12
+64,José Muñoz Fernández,Infantil A,2025-09-21,Isquiotibial,18
+66,Alejandro Reyes Vega,Infantil A,2025-10-05,Tobillo,19
+66,Alejandro Reyes Vega,Infantil A,2026-01-11,Rodilla,5
+71,Pablo García Navarro,Infantil A,2025-09-21,Tobillo,14
+72,Andrés Molina Gil,Infantil A,2025-11-09,Tobillo,14
+75,Diego López Moreno,Infantil A,2025-11-09,Isquiotibial,18
+75,Diego López Moreno,Infantil A,2026-02-08,Isquiotibial,9
+76,Hugo Reyes Torres,Infantil A,2025-12-07,Rodilla,21
+79,Manuel Calero Navarro,Infantil A,2025-11-09,Sobrecarga,19
+80,Manuel Serrano León,Infantil A,2025-10-12,Sobrecarga,16
+80,Manuel Serrano León,Infantil A,2025-11-02,Isquiotibial,23
+80,Manuel Serrano León,Infantil A,2025-11-16,Rodilla,17
+81,Lucas Ortega Torres,Infantil B,2025-10-26,Rodilla,18
+81,Lucas Ortega Torres,Infantil B,2025-11-30,Tobillo,13
+82,Adrián Vega Serrano,Infantil B,2025-11-02,Isquiotibial,10
+84,Ismael Jiménez Muñoz,Infantil B,2025-12-07,Sobrecarga,16
+84,Ismael Jiménez Muñoz,Infantil B,2025-12-14,Isquiotibial,24
+88,Sergio López León,Infantil B,2026-02-08,Isquiotibial,30
+89,José Serrano Gil,Infantil B,2026-01-11,Tobillo,23
+89,José Serrano Gil,Infantil B,2026-01-18,Rodilla,16
+92,Francisco León Moreno,Infantil B,2025-12-14,Rodilla,17
+95,Hugo Vázquez Serrano,Infantil B,2025-09-21,Rodilla,9
+96,Raúl Molina Reyes,Infantil B,2026-01-04,Tobillo,4
+97,Nicolás Fernández Moreno,Infantil B,2025-11-09,Aductor,17
+97,Nicolás Fernández Moreno,Infantil B,2025-12-28,Aductor,26
+98,Ángel Bravo Torres,Infantil B,2026-02-15,Aductor,12

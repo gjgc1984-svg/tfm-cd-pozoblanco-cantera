@@ -1,0 +1,2325 @@
+﻿player_id,player_name,team,session_date,training_load,rpe,wellness
+1,Andrés Jiménez Torres,Juvenil,2025-09-07,167,6,7
+1,Andrés Jiménez Torres,Juvenil,2025-09-14,112,3,5
+1,Andrés Jiménez Torres,Juvenil,2025-09-21,160,7,6
+1,Andrés Jiménez Torres,Juvenil,2025-09-28,139,7,8
+1,Andrés Jiménez Torres,Juvenil,2025-10-05,177,5,6
+1,Andrés Jiménez Torres,Juvenil,2025-10-12,180,6,8
+1,Andrés Jiménez Torres,Juvenil,2025-10-19,127,7,8
+1,Andrés Jiménez Torres,Juvenil,2025-10-26,80,5,8
+1,Andrés Jiménez Torres,Juvenil,2025-11-02,80,6,9
+1,Andrés Jiménez Torres,Juvenil,2025-11-09,98,3,8
+1,Andrés Jiménez Torres,Juvenil,2025-11-16,192,8,6
+1,Andrés Jiménez Torres,Juvenil,2025-11-23,136,5,6
+1,Andrés Jiménez Torres,Juvenil,2025-11-30,136,6,6
+1,Andrés Jiménez Torres,Juvenil,2025-12-07,187,9,5
+1,Andrés Jiménez Torres,Juvenil,2025-12-14,147,8,7
+1,Andrés Jiménez Torres,Juvenil,2025-12-21,109,7,8
+1,Andrés Jiménez Torres,Juvenil,2025-12-28,149,4,8
+1,Andrés Jiménez Torres,Juvenil,2026-01-04,103,7,7
+1,Andrés Jiménez Torres,Juvenil,2026-01-11,116,4,9
+1,Andrés Jiménez Torres,Juvenil,2026-01-18,154,5,9
+1,Andrés Jiménez Torres,Juvenil,2026-01-25,115,2,9
+1,Andrés Jiménez Torres,Juvenil,2026-02-01,100,9,7
+1,Andrés Jiménez Torres,Juvenil,2026-02-08,134,6,7
+1,Andrés Jiménez Torres,Juvenil,2026-02-15,158,6,4
+1,Andrés Jiménez Torres,Juvenil,2026-02-22,150,6,7
+1,Andrés Jiménez Torres,Juvenil,2026-03-01,126,7,8
+2,Nicolás Calero Gil,Juvenil,2025-09-07,300,7,5
+2,Nicolás Calero Gil,Juvenil,2025-09-14,182,6,6
+2,Nicolás Calero Gil,Juvenil,2025-09-21,299,7,7
+2,Nicolás Calero Gil,Juvenil,2025-09-28,246,7,6
+2,Nicolás Calero Gil,Juvenil,2025-10-05,112,2,6
+2,Nicolás Calero Gil,Juvenil,2025-10-12,178,7,8
+2,Nicolás Calero Gil,Juvenil,2025-10-19,182,6,9
+2,Nicolás Calero Gil,Juvenil,2025-10-26,209,7,6
+2,Nicolás Calero Gil,Juvenil,2025-11-02,249,8,7
+2,Nicolás Calero Gil,Juvenil,2025-11-09,123,2,8
+2,Nicolás Calero Gil,Juvenil,2025-11-16,278,7,5
+2,Nicolás Calero Gil,Juvenil,2025-11-23,215,7,6
+2,Nicolás Calero Gil,Juvenil,2025-11-30,210,9,7
+2,Nicolás Calero Gil,Juvenil,2025-12-07,222,6,7
+2,Nicolás Calero Gil,Juvenil,2025-12-14,206,9,5
+2,Nicolás Calero Gil,Juvenil,2025-12-21,210,7,9
+2,Nicolás Calero Gil,Juvenil,2025-12-28,278,8,9
+2,Nicolás Calero Gil,Juvenil,2026-01-04,211,8,4
+2,Nicolás Calero Gil,Juvenil,2026-01-11,292,6,7
+2,Nicolás Calero Gil,Juvenil,2026-01-18,80,4,7
+2,Nicolás Calero Gil,Juvenil,2026-01-25,205,5,7
+2,Nicolás Calero Gil,Juvenil,2026-02-01,220,7,7
+2,Nicolás Calero Gil,Juvenil,2026-02-08,225,8,7
+2,Nicolás Calero Gil,Juvenil,2026-02-15,252,6,7
+2,Nicolás Calero Gil,Juvenil,2026-02-22,108,4,5
+2,Nicolás Calero Gil,Juvenil,2026-03-01,195,4,5
+3,Alejandro Fernández Romero,Juvenil,2025-09-07,134,6,7
+3,Alejandro Fernández Romero,Juvenil,2025-09-14,116,5,6
+3,Alejandro Fernández Romero,Juvenil,2025-09-21,133,7,4
+3,Alejandro Fernández Romero,Juvenil,2025-09-28,121,5,7
+3,Alejandro Fernández Romero,Juvenil,2025-10-05,182,5,5
+3,Alejandro Fernández Romero,Juvenil,2025-10-12,76,2,7
+3,Alejandro Fernández Romero,Juvenil,2025-10-19,164,8,6
+3,Alejandro Fernández Romero,Juvenil,2025-10-26,151,6,6
+3,Alejandro Fernández Romero,Juvenil,2025-11-02,126,6,9
+3,Alejandro Fernández Romero,Juvenil,2025-11-09,129,6,6
+3,Alejandro Fernández Romero,Juvenil,2025-11-16,40,3,7
+3,Alejandro Fernández Romero,Juvenil,2025-11-23,138,8,8
+3,Alejandro Fernández Romero,Juvenil,2025-11-30,97,5,9
+3,Alejandro Fernández Romero,Juvenil,2025-12-07,124,6,5
+3,Alejandro Fernández Romero,Juvenil,2025-12-14,77,4,8
+3,Alejandro Fernández Romero,Juvenil,2025-12-21,157,7,8
+3,Alejandro Fernández Romero,Juvenil,2025-12-28,131,8,5
+3,Alejandro Fernández Romero,Juvenil,2026-01-04,177,5,8
+3,Alejandro Fernández Romero,Juvenil,2026-01-11,149,8,6
+3,Alejandro Fernández Romero,Juvenil,2026-01-18,115,9,5
+3,Alejandro Fernández Romero,Juvenil,2026-01-25,137,7,7
+3,Alejandro Fernández Romero,Juvenil,2026-02-01,167,5,6
+3,Alejandro Fernández Romero,Juvenil,2026-02-08,136,6,7
+3,Alejandro Fernández Romero,Juvenil,2026-02-15,121,8,6
+3,Alejandro Fernández Romero,Juvenil,2026-02-22,137,6,8
+3,Alejandro Fernández Romero,Juvenil,2026-03-01,113,5,8
+4,Hugo León Domínguez,Juvenil,2025-09-07,209,7,7
+4,Hugo León Domínguez,Juvenil,2025-09-14,247,6,5
+4,Hugo León Domínguez,Juvenil,2025-09-21,121,3,8
+4,Hugo León Domínguez,Juvenil,2025-09-28,225,7,7
+4,Hugo León Domínguez,Juvenil,2025-10-05,175,4,6
+4,Hugo León Domínguez,Juvenil,2025-10-12,212,6,5
+4,Hugo León Domínguez,Juvenil,2025-10-19,241,8,7
+4,Hugo León Domínguez,Juvenil,2025-10-26,228,6,4
+4,Hugo León Domínguez,Juvenil,2025-11-02,242,6,6
+4,Hugo León Domínguez,Juvenil,2025-11-09,246,6,7
+4,Hugo León Domínguez,Juvenil,2025-11-16,237,6,6
+4,Hugo León Domínguez,Juvenil,2025-11-23,66,2,7
+4,Hugo León Domínguez,Juvenil,2025-11-30,176,8,8
+4,Hugo León Domínguez,Juvenil,2025-12-07,301,6,7
+4,Hugo León Domínguez,Juvenil,2025-12-14,182,7,9
+4,Hugo León Domínguez,Juvenil,2025-12-21,273,9,5
+4,Hugo León Domínguez,Juvenil,2025-12-28,271,5,9
+4,Hugo León Domínguez,Juvenil,2026-01-04,220,6,8
+4,Hugo León Domínguez,Juvenil,2026-01-11,104,4,6
+4,Hugo León Domínguez,Juvenil,2026-01-18,168,7,4
+4,Hugo León Domínguez,Juvenil,2026-01-25,105,2,7
+4,Hugo León Domínguez,Juvenil,2026-02-01,212,7,5
+4,Hugo León Domínguez,Juvenil,2026-02-08,207,8,6
+4,Hugo León Domínguez,Juvenil,2026-02-15,230,6,8
+4,Hugo León Domínguez,Juvenil,2026-02-22,71,3,6
+4,Hugo León Domínguez,Juvenil,2026-03-01,215,7,6
+5,Raúl Ramos Jiménez,Juvenil,2025-09-07,197,6,7
+5,Raúl Ramos Jiménez,Juvenil,2025-09-14,65,4,5
+5,Raúl Ramos Jiménez,Juvenil,2025-09-21,246,8,6
+5,Raúl Ramos Jiménez,Juvenil,2025-09-28,152,9,6
+5,Raúl Ramos Jiménez,Juvenil,2025-10-05,247,9,7
+5,Raúl Ramos Jiménez,Juvenil,2025-10-12,229,7,6
+5,Raúl Ramos Jiménez,Juvenil,2025-10-19,186,6,9
+5,Raúl Ramos Jiménez,Juvenil,2025-10-26,223,8,7
+5,Raúl Ramos Jiménez,Juvenil,2025-11-02,115,4,6
+5,Raúl Ramos Jiménez,Juvenil,2025-11-09,206,7,5
+5,Raúl Ramos Jiménez,Juvenil,2025-11-16,238,9,7
+5,Raúl Ramos Jiménez,Juvenil,2025-11-23,218,9,6
+5,Raúl Ramos Jiménez,Juvenil,2025-11-30,280,7,6
+5,Raúl Ramos Jiménez,Juvenil,2025-12-07,268,10,5
+5,Raúl Ramos Jiménez,Juvenil,2025-12-14,270,6,7
+5,Raúl Ramos Jiménez,Juvenil,2025-12-21,177,7,8
+5,Raúl Ramos Jiménez,Juvenil,2025-12-28,262,8,6
+5,Raúl Ramos Jiménez,Juvenil,2026-01-04,226,8,6
+5,Raúl Ramos Jiménez,Juvenil,2026-01-11,226,9,8
+5,Raúl Ramos Jiménez,Juvenil,2026-01-18,180,8,7
+5,Raúl Ramos Jiménez,Juvenil,2026-01-25,194,6,6
+5,Raúl Ramos Jiménez,Juvenil,2026-02-01,220,7,6
+5,Raúl Ramos Jiménez,Juvenil,2026-02-08,182,8,5
+5,Raúl Ramos Jiménez,Juvenil,2026-02-15,193,8,4
+5,Raúl Ramos Jiménez,Juvenil,2026-02-22,54,4,5
+5,Raúl Ramos Jiménez,Juvenil,2026-03-01,199,8,6
+6,Mario Jiménez Gómez,Juvenil,2025-09-07,279,4,8
+6,Mario Jiménez Gómez,Juvenil,2025-09-14,249,7,7
+6,Mario Jiménez Gómez,Juvenil,2025-09-21,246,5,7
+6,Mario Jiménez Gómez,Juvenil,2025-09-28,248,5,6
+6,Mario Jiménez Gómez,Juvenil,2025-10-05,206,8,6
+6,Mario Jiménez Gómez,Juvenil,2025-10-12,204,7,6
+6,Mario Jiménez Gómez,Juvenil,2025-10-19,212,8,8
+6,Mario Jiménez Gómez,Juvenil,2025-10-26,357,6,7
+6,Mario Jiménez Gómez,Juvenil,2025-11-02,218,8,6
+6,Mario Jiménez Gómez,Juvenil,2025-11-09,266,8,6
+6,Mario Jiménez Gómez,Juvenil,2025-11-16,237,8,7
+6,Mario Jiménez Gómez,Juvenil,2025-11-23,254,6,9
+6,Mario Jiménez Gómez,Juvenil,2025-11-30,301,6,5
+6,Mario Jiménez Gómez,Juvenil,2025-12-07,215,7,7
+6,Mario Jiménez Gómez,Juvenil,2025-12-14,228,8,7
+6,Mario Jiménez Gómez,Juvenil,2025-12-21,232,9,5
+6,Mario Jiménez Gómez,Juvenil,2025-12-28,273,10,7
+6,Mario Jiménez Gómez,Juvenil,2026-01-04,283,9,6
+6,Mario Jiménez Gómez,Juvenil,2026-01-11,292,9,6
+6,Mario Jiménez Gómez,Juvenil,2026-01-18,232,7,7
+6,Mario Jiménez Gómez,Juvenil,2026-01-25,192,7,6
+6,Mario Jiménez Gómez,Juvenil,2026-02-01,96,2,6
+6,Mario Jiménez Gómez,Juvenil,2026-02-08,196,7,5
+6,Mario Jiménez Gómez,Juvenil,2026-02-15,171,7,7
+6,Mario Jiménez Gómez,Juvenil,2026-02-22,242,6,6
+6,Mario Jiménez Gómez,Juvenil,2026-03-01,239,7,8
+7,Álvaro Castro Ruiz,Juvenil,2025-09-07,204,7,7
+7,Álvaro Castro Ruiz,Juvenil,2025-09-14,226,7,5
+7,Álvaro Castro Ruiz,Juvenil,2025-09-21,83,4,6
+7,Álvaro Castro Ruiz,Juvenil,2025-09-28,259,6,7
+7,Álvaro Castro Ruiz,Juvenil,2025-10-05,251,5,6
+7,Álvaro Castro Ruiz,Juvenil,2025-10-12,261,9,8
+7,Álvaro Castro Ruiz,Juvenil,2025-10-19,259,8,6
+7,Álvaro Castro Ruiz,Juvenil,2025-10-26,257,7,9
+7,Álvaro Castro Ruiz,Juvenil,2025-11-02,202,8,8
+7,Álvaro Castro Ruiz,Juvenil,2025-11-09,203,8,6
+7,Álvaro Castro Ruiz,Juvenil,2025-11-16,282,7,5
+7,Álvaro Castro Ruiz,Juvenil,2025-11-23,237,6,6
+7,Álvaro Castro Ruiz,Juvenil,2025-11-30,232,9,4
+7,Álvaro Castro Ruiz,Juvenil,2025-12-07,86,4,6
+7,Álvaro Castro Ruiz,Juvenil,2025-12-14,109,5,7
+7,Álvaro Castro Ruiz,Juvenil,2025-12-21,244,7,5
+7,Álvaro Castro Ruiz,Juvenil,2025-12-28,247,10,4
+7,Álvaro Castro Ruiz,Juvenil,2026-01-04,234,6,7
+7,Álvaro Castro Ruiz,Juvenil,2026-01-11,201,7,7
+7,Álvaro Castro Ruiz,Juvenil,2026-01-18,219,6,7
+7,Álvaro Castro Ruiz,Juvenil,2026-01-25,93,3,5
+7,Álvaro Castro Ruiz,Juvenil,2026-02-01,301,8,6
+7,Álvaro Castro Ruiz,Juvenil,2026-02-08,226,7,6
+7,Álvaro Castro Ruiz,Juvenil,2026-02-15,253,6,5
+7,Álvaro Castro Ruiz,Juvenil,2026-02-22,47,3,7
+7,Álvaro Castro Ruiz,Juvenil,2026-03-01,152,7,9
+8,Marcos López Calero,Juvenil,2025-09-07,246,5,6
+8,Marcos López Calero,Juvenil,2025-09-14,296,9,7
+8,Marcos López Calero,Juvenil,2025-09-21,261,7,8
+8,Marcos López Calero,Juvenil,2025-09-28,221,8,4
+8,Marcos López Calero,Juvenil,2025-10-05,239,7,5
+8,Marcos López Calero,Juvenil,2025-10-12,277,8,4
+8,Marcos López Calero,Juvenil,2025-10-19,219,10,5
+8,Marcos López Calero,Juvenil,2025-10-26,240,8,7
+8,Marcos López Calero,Juvenil,2025-11-02,192,7,6
+8,Marcos López Calero,Juvenil,2025-11-09,198,7,7
+8,Marcos López Calero,Juvenil,2025-11-16,221,9,4
+8,Marcos López Calero,Juvenil,2025-11-23,239,8,7
+8,Marcos López Calero,Juvenil,2025-11-30,242,8,5
+8,Marcos López Calero,Juvenil,2025-12-07,295,8,7
+8,Marcos López Calero,Juvenil,2025-12-14,259,9,7
+8,Marcos López Calero,Juvenil,2025-12-21,199,7,6
+8,Marcos López Calero,Juvenil,2025-12-28,261,10,6
+8,Marcos López Calero,Juvenil,2026-01-04,268,5,8
+8,Marcos López Calero,Juvenil,2026-01-11,270,7,5
+8,Marcos López Calero,Juvenil,2026-01-18,224,9,7
+8,Marcos López Calero,Juvenil,2026-01-25,238,8,6
+8,Marcos López Calero,Juvenil,2026-02-01,256,7,4
+8,Marcos López Calero,Juvenil,2026-02-08,245,7,6
+8,Marcos López Calero,Juvenil,2026-02-15,270,5,6
+8,Marcos López Calero,Juvenil,2026-02-22,185,8,5
+8,Marcos López Calero,Juvenil,2026-03-01,260,9,7
+9,Álvaro Gil Moreno,Juvenil,2025-09-07,280,7,5
+9,Álvaro Gil Moreno,Juvenil,2025-09-14,120,3,9
+9,Álvaro Gil Moreno,Juvenil,2025-09-21,241,5,7
+9,Álvaro Gil Moreno,Juvenil,2025-09-28,266,8,4
+9,Álvaro Gil Moreno,Juvenil,2025-10-05,216,6,6
+9,Álvaro Gil Moreno,Juvenil,2025-10-12,262,9,6
+9,Álvaro Gil Moreno,Juvenil,2025-10-19,62,2,5
+9,Álvaro Gil Moreno,Juvenil,2025-10-26,240,7,9
+9,Álvaro Gil Moreno,Juvenil,2025-11-02,337,7,7
+9,Álvaro Gil Moreno,Juvenil,2025-11-09,195,7,6
+9,Álvaro Gil Moreno,Juvenil,2025-11-16,210,8,7
+9,Álvaro Gil Moreno,Juvenil,2025-11-23,271,8,5
+9,Álvaro Gil Moreno,Juvenil,2025-11-30,229,6,5
+9,Álvaro Gil Moreno,Juvenil,2025-12-07,217,8,4
+9,Álvaro Gil Moreno,Juvenil,2025-12-14,318,8,7
+9,Álvaro Gil Moreno,Juvenil,2025-12-21,265,10,3
+9,Álvaro Gil Moreno,Juvenil,2025-12-28,255,8,5
+9,Álvaro Gil Moreno,Juvenil,2026-01-04,216,9,5
+9,Álvaro Gil Moreno,Juvenil,2026-01-11,257,8,6
+9,Álvaro Gil Moreno,Juvenil,2026-01-18,86,5,8
+9,Álvaro Gil Moreno,Juvenil,2026-01-25,202,8,7
+9,Álvaro Gil Moreno,Juvenil,2026-02-01,203,6,7
+9,Álvaro Gil Moreno,Juvenil,2026-02-08,281,6,5
+9,Álvaro Gil Moreno,Juvenil,2026-02-15,308,6,5
+9,Álvaro Gil Moreno,Juvenil,2026-02-22,243,6,8
+9,Álvaro Gil Moreno,Juvenil,2026-03-01,230,8,4
+10,Samuel Fernández López,Juvenil,2025-09-07,259,5,9
+10,Samuel Fernández López,Juvenil,2025-09-14,75,4,9
+10,Samuel Fernández López,Juvenil,2025-09-21,78,3,4
+10,Samuel Fernández López,Juvenil,2025-09-28,275,7,8
+10,Samuel Fernández López,Juvenil,2025-10-05,270,4,6
+10,Samuel Fernández López,Juvenil,2025-10-12,227,5,9
+10,Samuel Fernández López,Juvenil,2025-10-19,202,6,5
+10,Samuel Fernández López,Juvenil,2025-10-26,268,8,7
+10,Samuel Fernández López,Juvenil,2025-11-02,247,8,6
+10,Samuel Fernández López,Juvenil,2025-11-09,149,5,6
+10,Samuel Fernández López,Juvenil,2025-11-16,226,9,7
+10,Samuel Fernández López,Juvenil,2025-11-23,191,6,8
+10,Samuel Fernández López,Juvenil,2025-11-30,257,6,7
+10,Samuel Fernández López,Juvenil,2025-12-07,201,8,4
+10,Samuel Fernández López,Juvenil,2025-12-14,305,9,5
+10,Samuel Fernández López,Juvenil,2025-12-21,199,8,6
+10,Samuel Fernández López,Juvenil,2025-12-28,201,7,8
+10,Samuel Fernández López,Juvenil,2026-01-04,243,7,5
+10,Samuel Fernández López,Juvenil,2026-01-11,236,7,7
+10,Samuel Fernández López,Juvenil,2026-01-18,252,7,5
+10,Samuel Fernández López,Juvenil,2026-01-25,243,6,6
+10,Samuel Fernández López,Juvenil,2026-02-01,261,8,7
+10,Samuel Fernández López,Juvenil,2026-02-08,273,9,7
+10,Samuel Fernández López,Juvenil,2026-02-15,223,9,6
+10,Samuel Fernández López,Juvenil,2026-02-22,181,9,5
+10,Samuel Fernández López,Juvenil,2026-03-01,84,2,6
+11,Álvaro Campos Torres,Juvenil,2025-09-07,206,6,9
+11,Álvaro Campos Torres,Juvenil,2025-09-14,244,6,6
+11,Álvaro Campos Torres,Juvenil,2025-09-21,206,7,9
+11,Álvaro Campos Torres,Juvenil,2025-09-28,253,6,7
+11,Álvaro Campos Torres,Juvenil,2025-10-05,226,7,8
+11,Álvaro Campos Torres,Juvenil,2025-10-12,234,6,5
+11,Álvaro Campos Torres,Juvenil,2025-10-19,225,6,7
+11,Álvaro Campos Torres,Juvenil,2025-10-26,220,5,7
+11,Álvaro Campos Torres,Juvenil,2025-11-02,245,7,7
+11,Álvaro Campos Torres,Juvenil,2025-11-09,244,8,5
+11,Álvaro Campos Torres,Juvenil,2025-11-16,229,7,7
+11,Álvaro Campos Torres,Juvenil,2025-11-23,87,2,8
+11,Álvaro Campos Torres,Juvenil,2025-11-30,235,8,5
+11,Álvaro Campos Torres,Juvenil,2025-12-07,275,8,8
+11,Álvaro Campos Torres,Juvenil,2025-12-14,228,8,5
+11,Álvaro Campos Torres,Juvenil,2025-12-21,256,6,7
+11,Álvaro Campos Torres,Juvenil,2025-12-28,258,8,5
+11,Álvaro Campos Torres,Juvenil,2026-01-04,232,8,6
+11,Álvaro Campos Torres,Juvenil,2026-01-11,52,5,6
+11,Álvaro Campos Torres,Juvenil,2026-01-18,87,5,10
+11,Álvaro Campos Torres,Juvenil,2026-01-25,229,6,5
+11,Álvaro Campos Torres,Juvenil,2026-02-01,256,7,5
+11,Álvaro Campos Torres,Juvenil,2026-02-08,111,3,6
+11,Álvaro Campos Torres,Juvenil,2026-02-15,199,6,7
+11,Álvaro Campos Torres,Juvenil,2026-02-22,233,8,7
+11,Álvaro Campos Torres,Juvenil,2026-03-01,303,7,7
+12,Raúl Domínguez Vega,Juvenil,2025-09-07,275,7,5
+12,Raúl Domínguez Vega,Juvenil,2025-09-14,236,7,6
+12,Raúl Domínguez Vega,Juvenil,2025-09-21,266,6,6
+12,Raúl Domínguez Vega,Juvenil,2025-09-28,288,8,7
+12,Raúl Domínguez Vega,Juvenil,2025-10-05,224,6,5
+12,Raúl Domínguez Vega,Juvenil,2025-10-12,306,6,6
+12,Raúl Domínguez Vega,Juvenil,2025-10-19,187,6,9
+12,Raúl Domínguez Vega,Juvenil,2025-10-26,277,6,7
+12,Raúl Domínguez Vega,Juvenil,2025-11-02,273,5,5
+12,Raúl Domínguez Vega,Juvenil,2025-11-09,230,5,6
+12,Raúl Domínguez Vega,Juvenil,2025-11-16,176,8,6
+12,Raúl Domínguez Vega,Juvenil,2025-11-23,228,7,6
+12,Raúl Domínguez Vega,Juvenil,2025-11-30,243,6,7
+12,Raúl Domínguez Vega,Juvenil,2025-12-07,170,7,6
+12,Raúl Domínguez Vega,Juvenil,2025-12-14,193,9,8
+12,Raúl Domínguez Vega,Juvenil,2025-12-21,238,5,8
+12,Raúl Domínguez Vega,Juvenil,2025-12-28,261,7,6
+12,Raúl Domínguez Vega,Juvenil,2026-01-04,229,5,8
+12,Raúl Domínguez Vega,Juvenil,2026-01-11,59,3,7
+12,Raúl Domínguez Vega,Juvenil,2026-01-18,218,7,6
+12,Raúl Domínguez Vega,Juvenil,2026-01-25,257,7,7
+12,Raúl Domínguez Vega,Juvenil,2026-02-01,288,6,3
+12,Raúl Domínguez Vega,Juvenil,2026-02-08,246,8,6
+12,Raúl Domínguez Vega,Juvenil,2026-02-15,258,6,7
+12,Raúl Domínguez Vega,Juvenil,2026-02-22,235,8,6
+12,Raúl Domínguez Vega,Juvenil,2026-03-01,221,9,7
+13,Antonio Romero Reyes,Juvenil,2025-09-07,118,2,5
+13,Antonio Romero Reyes,Juvenil,2025-09-14,288,6,6
+13,Antonio Romero Reyes,Juvenil,2025-09-21,232,7,6
+13,Antonio Romero Reyes,Juvenil,2025-09-28,202,6,8
+13,Antonio Romero Reyes,Juvenil,2025-10-05,268,7,5
+13,Antonio Romero Reyes,Juvenil,2025-10-12,251,7,5
+13,Antonio Romero Reyes,Juvenil,2025-10-19,184,6,6
+13,Antonio Romero Reyes,Juvenil,2025-10-26,199,8,6
+13,Antonio Romero Reyes,Juvenil,2025-11-02,242,7,6
+13,Antonio Romero Reyes,Juvenil,2025-11-09,206,5,8
+13,Antonio Romero Reyes,Juvenil,2025-11-16,318,7,4
+13,Antonio Romero Reyes,Juvenil,2025-11-23,230,6,5
+13,Antonio Romero Reyes,Juvenil,2025-11-30,250,6,8
+13,Antonio Romero Reyes,Juvenil,2025-12-07,220,7,6
+13,Antonio Romero Reyes,Juvenil,2025-12-14,211,7,6
+13,Antonio Romero Reyes,Juvenil,2025-12-21,62,3,7
+13,Antonio Romero Reyes,Juvenil,2025-12-28,281,6,7
+13,Antonio Romero Reyes,Juvenil,2026-01-04,87,4,8
+13,Antonio Romero Reyes,Juvenil,2026-01-11,251,6,8
+13,Antonio Romero Reyes,Juvenil,2026-01-18,245,7,8
+13,Antonio Romero Reyes,Juvenil,2026-01-25,60,3,6
+13,Antonio Romero Reyes,Juvenil,2026-02-01,305,6,7
+13,Antonio Romero Reyes,Juvenil,2026-02-08,252,9,7
+13,Antonio Romero Reyes,Juvenil,2026-02-15,185,7,5
+13,Antonio Romero Reyes,Juvenil,2026-02-22,268,6,6
+13,Antonio Romero Reyes,Juvenil,2026-03-01,64,1,6
+14,Jesús Calero Torres,Juvenil,2025-09-07,234,6,10
+14,Jesús Calero Torres,Juvenil,2025-09-14,251,7,7
+14,Jesús Calero Torres,Juvenil,2025-09-21,202,5,6
+14,Jesús Calero Torres,Juvenil,2025-09-28,289,7,6
+14,Jesús Calero Torres,Juvenil,2025-10-05,232,7,6
+14,Jesús Calero Torres,Juvenil,2025-10-12,243,7,7
+14,Jesús Calero Torres,Juvenil,2025-10-19,227,4,7
+14,Jesús Calero Torres,Juvenil,2025-10-26,220,5,6
+14,Jesús Calero Torres,Juvenil,2025-11-02,136,7,8
+14,Jesús Calero Torres,Juvenil,2025-11-09,179,6,6
+14,Jesús Calero Torres,Juvenil,2025-11-16,218,6,7
+14,Jesús Calero Torres,Juvenil,2025-11-23,239,6,3
+14,Jesús Calero Torres,Juvenil,2025-11-30,222,7,6
+14,Jesús Calero Torres,Juvenil,2025-12-07,96,4,5
+14,Jesús Calero Torres,Juvenil,2025-12-14,236,6,7
+14,Jesús Calero Torres,Juvenil,2025-12-21,231,6,6
+14,Jesús Calero Torres,Juvenil,2025-12-28,236,8,6
+14,Jesús Calero Torres,Juvenil,2026-01-04,85,5,7
+14,Jesús Calero Torres,Juvenil,2026-01-11,245,7,7
+14,Jesús Calero Torres,Juvenil,2026-01-18,221,6,7
+14,Jesús Calero Torres,Juvenil,2026-01-25,243,5,5
+14,Jesús Calero Torres,Juvenil,2026-02-01,229,6,7
+14,Jesús Calero Torres,Juvenil,2026-02-08,168,6,5
+14,Jesús Calero Torres,Juvenil,2026-02-15,230,9,8
+14,Jesús Calero Torres,Juvenil,2026-02-22,210,6,5
+14,Jesús Calero Torres,Juvenil,2026-03-01,208,6,6
+15,Sergio Domínguez León,Juvenil,2025-09-07,245,7,4
+15,Sergio Domínguez León,Juvenil,2025-09-14,237,8,6
+15,Sergio Domínguez León,Juvenil,2025-09-21,247,8,6
+15,Sergio Domínguez León,Juvenil,2025-09-28,99,2,7
+15,Sergio Domínguez León,Juvenil,2025-10-05,283,8,7
+15,Sergio Domínguez León,Juvenil,2025-10-12,130,5,9
+15,Sergio Domínguez León,Juvenil,2025-10-19,284,10,8
+15,Sergio Domínguez León,Juvenil,2025-10-26,280,7,6
+15,Sergio Domínguez León,Juvenil,2025-11-02,251,7,7
+15,Sergio Domínguez León,Juvenil,2025-11-09,222,9,8
+15,Sergio Domínguez León,Juvenil,2025-11-16,247,10,6
+15,Sergio Domínguez León,Juvenil,2025-11-23,295,7,6
+15,Sergio Domínguez León,Juvenil,2025-11-30,252,8,6
+15,Sergio Domínguez León,Juvenil,2025-12-07,297,7,6
+15,Sergio Domínguez León,Juvenil,2025-12-14,251,7,4
+15,Sergio Domínguez León,Juvenil,2025-12-21,323,7,5
+15,Sergio Domínguez León,Juvenil,2025-12-28,269,7,7
+15,Sergio Domínguez León,Juvenil,2026-01-04,261,8,6
+15,Sergio Domínguez León,Juvenil,2026-01-11,224,9,8
+15,Sergio Domínguez León,Juvenil,2026-01-18,90,4,4
+15,Sergio Domínguez León,Juvenil,2026-01-25,240,7,7
+15,Sergio Domínguez León,Juvenil,2026-02-01,228,6,7
+15,Sergio Domínguez León,Juvenil,2026-02-08,234,6,6
+15,Sergio Domínguez León,Juvenil,2026-02-15,312,10,4
+15,Sergio Domínguez León,Juvenil,2026-02-22,204,7,5
+15,Sergio Domínguez León,Juvenil,2026-03-01,319,7,6
+16,Ángel Bravo Bravo,Juvenil,2025-09-07,218,7,6
+16,Ángel Bravo Bravo,Juvenil,2025-09-14,197,7,7
+16,Ángel Bravo Bravo,Juvenil,2025-09-21,248,5,7
+16,Ángel Bravo Bravo,Juvenil,2025-09-28,274,7,5
+16,Ángel Bravo Bravo,Juvenil,2025-10-05,246,7,9
+16,Ángel Bravo Bravo,Juvenil,2025-10-12,284,5,5
+16,Ángel Bravo Bravo,Juvenil,2025-10-19,204,4,7
+16,Ángel Bravo Bravo,Juvenil,2025-10-26,290,5,4
+16,Ángel Bravo Bravo,Juvenil,2025-11-02,229,6,7
+16,Ángel Bravo Bravo,Juvenil,2025-11-09,281,8,6
+16,Ángel Bravo Bravo,Juvenil,2025-11-16,220,7,7
+16,Ángel Bravo Bravo,Juvenil,2025-11-23,221,6,8
+16,Ángel Bravo Bravo,Juvenil,2025-11-30,253,7,6
+16,Ángel Bravo Bravo,Juvenil,2025-12-07,257,9,7
+16,Ángel Bravo Bravo,Juvenil,2025-12-14,249,6,5
+16,Ángel Bravo Bravo,Juvenil,2025-12-21,243,8,8
+16,Ángel Bravo Bravo,Juvenil,2025-12-28,300,7,7
+16,Ángel Bravo Bravo,Juvenil,2026-01-04,237,7,4
+16,Ángel Bravo Bravo,Juvenil,2026-01-11,200,7,8
+16,Ángel Bravo Bravo,Juvenil,2026-01-18,327,7,5
+16,Ángel Bravo Bravo,Juvenil,2026-01-25,230,8,7
+16,Ángel Bravo Bravo,Juvenil,2026-02-01,254,9,7
+16,Ángel Bravo Bravo,Juvenil,2026-02-08,242,7,4
+16,Ángel Bravo Bravo,Juvenil,2026-02-15,305,7,4
+16,Ángel Bravo Bravo,Juvenil,2026-02-22,84,5,8
+16,Ángel Bravo Bravo,Juvenil,2026-03-01,296,7,7
+17,Marcos Navarro Castro,Juvenil,2025-09-07,109,3,6
+17,Marcos Navarro Castro,Juvenil,2025-09-14,160,8,8
+17,Marcos Navarro Castro,Juvenil,2025-09-21,90,2,7
+17,Marcos Navarro Castro,Juvenil,2025-09-28,139,8,5
+17,Marcos Navarro Castro,Juvenil,2025-10-05,184,6,6
+17,Marcos Navarro Castro,Juvenil,2025-10-12,186,7,6
+17,Marcos Navarro Castro,Juvenil,2025-10-19,143,8,9
+17,Marcos Navarro Castro,Juvenil,2025-10-26,139,4,6
+17,Marcos Navarro Castro,Juvenil,2025-11-02,139,7,6
+17,Marcos Navarro Castro,Juvenil,2025-11-09,161,6,6
+17,Marcos Navarro Castro,Juvenil,2025-11-16,112,4,6
+17,Marcos Navarro Castro,Juvenil,2025-11-23,141,10,7
+17,Marcos Navarro Castro,Juvenil,2025-11-30,117,4,7
+17,Marcos Navarro Castro,Juvenil,2025-12-07,142,5,7
+17,Marcos Navarro Castro,Juvenil,2025-12-14,105,7,6
+17,Marcos Navarro Castro,Juvenil,2025-12-21,115,8,8
+17,Marcos Navarro Castro,Juvenil,2025-12-28,71,3,8
+17,Marcos Navarro Castro,Juvenil,2026-01-04,79,5,7
+17,Marcos Navarro Castro,Juvenil,2026-01-11,93,7,3
+17,Marcos Navarro Castro,Juvenil,2026-01-18,126,6,5
+17,Marcos Navarro Castro,Juvenil,2026-01-25,155,8,4
+17,Marcos Navarro Castro,Juvenil,2026-02-01,75,5,9
+17,Marcos Navarro Castro,Juvenil,2026-02-08,138,7,7
+17,Marcos Navarro Castro,Juvenil,2026-02-15,72,1,6
+17,Marcos Navarro Castro,Juvenil,2026-02-22,177,6,6
+17,Marcos Navarro Castro,Juvenil,2026-03-01,117,5,6
+18,José Ramos León,Juvenil,2025-09-07,225,9,6
+18,José Ramos León,Juvenil,2025-09-14,251,6,7
+18,José Ramos León,Juvenil,2025-09-21,238,6,7
+18,José Ramos León,Juvenil,2025-09-28,287,7,8
+18,José Ramos León,Juvenil,2025-10-05,288,6,5
+18,José Ramos León,Juvenil,2025-10-12,214,9,8
+18,José Ramos León,Juvenil,2025-10-19,200,8,5
+18,José Ramos León,Juvenil,2025-10-26,129,3,8
+18,José Ramos León,Juvenil,2025-11-02,206,5,8
+18,José Ramos León,Juvenil,2025-11-09,142,2,6
+18,José Ramos León,Juvenil,2025-11-16,255,7,6
+18,José Ramos León,Juvenil,2025-11-23,197,8,6
+18,José Ramos León,Juvenil,2025-11-30,269,6,6
+18,José Ramos León,Juvenil,2025-12-07,232,7,5
+18,José Ramos León,Juvenil,2025-12-14,246,7,7
+18,José Ramos León,Juvenil,2025-12-21,197,7,4
+18,José Ramos León,Juvenil,2025-12-28,286,6,7
+18,José Ramos León,Juvenil,2026-01-04,186,6,5
+18,José Ramos León,Juvenil,2026-01-11,203,8,7
+18,José Ramos León,Juvenil,2026-01-18,232,7,8
+18,José Ramos León,Juvenil,2026-01-25,245,7,6
+18,José Ramos León,Juvenil,2026-02-01,226,6,6
+18,José Ramos León,Juvenil,2026-02-08,117,4,7
+18,José Ramos León,Juvenil,2026-02-15,221,8,9
+18,José Ramos León,Juvenil,2026-02-22,100,4,8
+18,José Ramos León,Juvenil,2026-03-01,212,7,6
+19,Francisco Domínguez Molina,Juvenil,2025-09-07,306,8,6
+19,Francisco Domínguez Molina,Juvenil,2025-09-14,261,7,6
+19,Francisco Domínguez Molina,Juvenil,2025-09-21,280,6,6
+19,Francisco Domínguez Molina,Juvenil,2025-09-28,308,7,4
+19,Francisco Domínguez Molina,Juvenil,2025-10-05,270,7,5
+19,Francisco Domínguez Molina,Juvenil,2025-10-12,285,6,7
+19,Francisco Domínguez Molina,Juvenil,2025-10-19,282,6,5
+19,Francisco Domínguez Molina,Juvenil,2025-10-26,309,9,5
+19,Francisco Domínguez Molina,Juvenil,2025-11-02,247,9,5
+19,Francisco Domínguez Molina,Juvenil,2025-11-09,288,7,7
+19,Francisco Domínguez Molina,Juvenil,2025-11-16,259,8,6
+19,Francisco Domínguez Molina,Juvenil,2025-11-23,234,8,6
+19,Francisco Domínguez Molina,Juvenil,2025-11-30,293,6,4
+19,Francisco Domínguez Molina,Juvenil,2025-12-07,274,7,5
+19,Francisco Domínguez Molina,Juvenil,2025-12-14,259,7,6
+19,Francisco Domínguez Molina,Juvenil,2025-12-21,309,7,6
+19,Francisco Domínguez Molina,Juvenil,2025-12-28,90,5,3
+19,Francisco Domínguez Molina,Juvenil,2026-01-04,262,8,6
+19,Francisco Domínguez Molina,Juvenil,2026-01-11,96,3,7
+19,Francisco Domínguez Molina,Juvenil,2026-01-18,258,7,6
+19,Francisco Domínguez Molina,Juvenil,2026-01-25,61,5,7
+19,Francisco Domínguez Molina,Juvenil,2026-02-01,254,7,7
+19,Francisco Domínguez Molina,Juvenil,2026-02-08,341,7,7
+19,Francisco Domínguez Molina,Juvenil,2026-02-15,302,7,4
+19,Francisco Domínguez Molina,Juvenil,2026-02-22,301,6,8
+19,Francisco Domínguez Molina,Juvenil,2026-03-01,244,6,5
+20,Daniel Calero Gil,Juvenil,2025-09-07,196,6,5
+20,Daniel Calero Gil,Juvenil,2025-09-14,261,8,5
+20,Daniel Calero Gil,Juvenil,2025-09-21,215,7,5
+20,Daniel Calero Gil,Juvenil,2025-09-28,231,7,7
+20,Daniel Calero Gil,Juvenil,2025-10-05,234,8,6
+20,Daniel Calero Gil,Juvenil,2025-10-12,185,6,6
+20,Daniel Calero Gil,Juvenil,2025-10-19,192,6,7
+20,Daniel Calero Gil,Juvenil,2025-10-26,246,8,4
+20,Daniel Calero Gil,Juvenil,2025-11-02,226,5,6
+20,Daniel Calero Gil,Juvenil,2025-11-09,257,7,6
+20,Daniel Calero Gil,Juvenil,2025-11-16,88,4,7
+20,Daniel Calero Gil,Juvenil,2025-11-23,250,6,9
+20,Daniel Calero Gil,Juvenil,2025-11-30,194,9,6
+20,Daniel Calero Gil,Juvenil,2025-12-07,263,9,7
+20,Daniel Calero Gil,Juvenil,2025-12-14,169,7,6
+20,Daniel Calero Gil,Juvenil,2025-12-21,209,7,3
+20,Daniel Calero Gil,Juvenil,2025-12-28,256,6,8
+20,Daniel Calero Gil,Juvenil,2026-01-04,195,7,6
+20,Daniel Calero Gil,Juvenil,2026-01-11,269,7,5
+20,Daniel Calero Gil,Juvenil,2026-01-18,282,7,6
+20,Daniel Calero Gil,Juvenil,2026-01-25,254,9,6
+20,Daniel Calero Gil,Juvenil,2026-02-01,251,9,6
+20,Daniel Calero Gil,Juvenil,2026-02-08,222,7,6
+20,Daniel Calero Gil,Juvenil,2026-02-15,183,8,8
+20,Daniel Calero Gil,Juvenil,2026-02-22,224,8,8
+20,Daniel Calero Gil,Juvenil,2026-03-01,53,4,6
+21,Pedro Ramos Castro,Juvenil,2025-09-07,257,7,5
+21,Pedro Ramos Castro,Juvenil,2025-09-14,244,8,6
+21,Pedro Ramos Castro,Juvenil,2025-09-21,238,7,5
+21,Pedro Ramos Castro,Juvenil,2025-09-28,325,8,4
+21,Pedro Ramos Castro,Juvenil,2025-10-05,104,3,6
+21,Pedro Ramos Castro,Juvenil,2025-10-12,254,7,5
+21,Pedro Ramos Castro,Juvenil,2025-10-19,245,6,5
+21,Pedro Ramos Castro,Juvenil,2025-10-26,289,6,6
+21,Pedro Ramos Castro,Juvenil,2025-11-02,259,6,8
+21,Pedro Ramos Castro,Juvenil,2025-11-09,79,6,6
+21,Pedro Ramos Castro,Juvenil,2025-11-16,213,7,7
+21,Pedro Ramos Castro,Juvenil,2025-11-23,308,6,5
+21,Pedro Ramos Castro,Juvenil,2025-11-30,225,7,5
+21,Pedro Ramos Castro,Juvenil,2025-12-07,233,8,6
+21,Pedro Ramos Castro,Juvenil,2025-12-14,217,6,7
+21,Pedro Ramos Castro,Juvenil,2025-12-21,211,6,8
+21,Pedro Ramos Castro,Juvenil,2025-12-28,227,6,8
+21,Pedro Ramos Castro,Juvenil,2026-01-04,229,8,6
+21,Pedro Ramos Castro,Juvenil,2026-01-11,81,3,5
+21,Pedro Ramos Castro,Juvenil,2026-01-18,154,7,7
+21,Pedro Ramos Castro,Juvenil,2026-01-25,257,8,6
+21,Pedro Ramos Castro,Juvenil,2026-02-01,75,6,9
+21,Pedro Ramos Castro,Juvenil,2026-02-08,311,8,7
+21,Pedro Ramos Castro,Juvenil,2026-02-15,257,7,3
+21,Pedro Ramos Castro,Juvenil,2026-02-22,288,7,5
+21,Pedro Ramos Castro,Juvenil,2026-03-01,182,7,6
+22,Rubén Ortega Fernández,Juvenil,2025-09-07,276,8,6
+22,Rubén Ortega Fernández,Juvenil,2025-09-14,285,8,7
+22,Rubén Ortega Fernández,Juvenil,2025-09-21,238,8,8
+22,Rubén Ortega Fernández,Juvenil,2025-09-28,159,7,7
+22,Rubén Ortega Fernández,Juvenil,2025-10-05,233,6,7
+22,Rubén Ortega Fernández,Juvenil,2025-10-12,224,10,7
+22,Rubén Ortega Fernández,Juvenil,2025-10-19,68,3,5
+22,Rubén Ortega Fernández,Juvenil,2025-10-26,222,9,7
+22,Rubén Ortega Fernández,Juvenil,2025-11-02,99,4,6
+22,Rubén Ortega Fernández,Juvenil,2025-11-09,113,4,5
+22,Rubén Ortega Fernández,Juvenil,2025-11-16,218,6,5
+22,Rubén Ortega Fernández,Juvenil,2025-11-23,205,6,6
+22,Rubén Ortega Fernández,Juvenil,2025-11-30,195,8,5
+22,Rubén Ortega Fernández,Juvenil,2025-12-07,64,4,7
+22,Rubén Ortega Fernández,Juvenil,2025-12-14,243,8,6
+22,Rubén Ortega Fernández,Juvenil,2025-12-21,299,6,4
+22,Rubén Ortega Fernández,Juvenil,2025-12-28,223,8,5
+22,Rubén Ortega Fernández,Juvenil,2026-01-04,239,7,6
+22,Rubén Ortega Fernández,Juvenil,2026-01-11,59,4,7
+22,Rubén Ortega Fernández,Juvenil,2026-01-18,187,8,7
+22,Rubén Ortega Fernández,Juvenil,2026-01-25,259,6,8
+22,Rubén Ortega Fernández,Juvenil,2026-02-01,261,7,6
+22,Rubén Ortega Fernández,Juvenil,2026-02-08,190,6,7
+22,Rubén Ortega Fernández,Juvenil,2026-02-15,95,3,6
+22,Rubén Ortega Fernández,Juvenil,2026-02-22,246,7,6
+22,Rubén Ortega Fernández,Juvenil,2026-03-01,80,4,7
+23,Miguel Sánchez Serrano,Cadete A,2025-09-14,79,5,8
+23,Miguel Sánchez Serrano,Cadete A,2025-09-21,178,6,6
+23,Miguel Sánchez Serrano,Cadete A,2025-09-28,191,5,6
+23,Miguel Sánchez Serrano,Cadete A,2025-10-05,223,6,7
+23,Miguel Sánchez Serrano,Cadete A,2025-10-12,262,3,7
+23,Miguel Sánchez Serrano,Cadete A,2025-10-19,224,8,6
+23,Miguel Sánchez Serrano,Cadete A,2025-10-26,232,7,7
+23,Miguel Sánchez Serrano,Cadete A,2025-11-02,195,7,6
+23,Miguel Sánchez Serrano,Cadete A,2025-11-09,206,6,8
+23,Miguel Sánchez Serrano,Cadete A,2025-11-16,205,6,5
+23,Miguel Sánchez Serrano,Cadete A,2025-11-23,237,7,5
+23,Miguel Sánchez Serrano,Cadete A,2025-11-30,232,7,4
+23,Miguel Sánchez Serrano,Cadete A,2025-12-07,205,7,6
+23,Miguel Sánchez Serrano,Cadete A,2025-12-14,121,3,7
+23,Miguel Sánchez Serrano,Cadete A,2025-12-21,233,7,6
+23,Miguel Sánchez Serrano,Cadete A,2025-12-28,205,8,5
+23,Miguel Sánchez Serrano,Cadete A,2026-01-04,223,9,7
+23,Miguel Sánchez Serrano,Cadete A,2026-01-11,227,8,8
+23,Miguel Sánchez Serrano,Cadete A,2026-01-18,245,8,8
+23,Miguel Sánchez Serrano,Cadete A,2026-01-25,254,7,5
+23,Miguel Sánchez Serrano,Cadete A,2026-02-01,267,7,7
+23,Miguel Sánchez Serrano,Cadete A,2026-02-08,209,8,4
+23,Miguel Sánchez Serrano,Cadete A,2026-02-15,142,8,8
+23,Miguel Sánchez Serrano,Cadete A,2026-02-22,126,9,7
+24,Francisco Castro Cabrera,Cadete A,2025-09-14,264,5,8
+24,Francisco Castro Cabrera,Cadete A,2025-09-21,241,6,9
+24,Francisco Castro Cabrera,Cadete A,2025-09-28,263,7,6
+24,Francisco Castro Cabrera,Cadete A,2025-10-05,258,5,8
+24,Francisco Castro Cabrera,Cadete A,2025-10-12,59,6,8
+24,Francisco Castro Cabrera,Cadete A,2025-10-19,197,6,7
+24,Francisco Castro Cabrera,Cadete A,2025-10-26,234,6,6
+24,Francisco Castro Cabrera,Cadete A,2025-11-02,248,8,7
+24,Francisco Castro Cabrera,Cadete A,2025-11-09,212,6,6
+24,Francisco Castro Cabrera,Cadete A,2025-11-16,211,5,6
+24,Francisco Castro Cabrera,Cadete A,2025-11-23,231,6,6
+24,Francisco Castro Cabrera,Cadete A,2025-11-30,261,7,7
+24,Francisco Castro Cabrera,Cadete A,2025-12-07,57,5,6
+24,Francisco Castro Cabrera,Cadete A,2025-12-14,220,8,5
+24,Francisco Castro Cabrera,Cadete A,2025-12-21,252,6,6
+24,Francisco Castro Cabrera,Cadete A,2025-12-28,58,3,8
+24,Francisco Castro Cabrera,Cadete A,2026-01-04,244,7,6
+24,Francisco Castro Cabrera,Cadete A,2026-01-11,201,8,6
+24,Francisco Castro Cabrera,Cadete A,2026-01-18,239,6,7
+24,Francisco Castro Cabrera,Cadete A,2026-01-25,90,3,6
+24,Francisco Castro Cabrera,Cadete A,2026-02-01,243,6,6
+24,Francisco Castro Cabrera,Cadete A,2026-02-08,92,3,7
+24,Francisco Castro Cabrera,Cadete A,2026-02-15,254,6,5
+24,Francisco Castro Cabrera,Cadete A,2026-02-22,274,7,5
+25,Lucas García Reyes,Cadete A,2025-09-14,273,7,9
+25,Lucas García Reyes,Cadete A,2025-09-21,216,7,7
+25,Lucas García Reyes,Cadete A,2025-09-28,79,4,5
+25,Lucas García Reyes,Cadete A,2025-10-05,263,7,5
+25,Lucas García Reyes,Cadete A,2025-10-12,208,8,6
+25,Lucas García Reyes,Cadete A,2025-10-19,65,6,9
+25,Lucas García Reyes,Cadete A,2025-10-26,260,7,7
+25,Lucas García Reyes,Cadete A,2025-11-02,244,9,4
+25,Lucas García Reyes,Cadete A,2025-11-09,308,5,8
+25,Lucas García Reyes,Cadete A,2025-11-16,214,9,7
+25,Lucas García Reyes,Cadete A,2025-11-23,274,8,5
+25,Lucas García Reyes,Cadete A,2025-11-30,247,6,5
+25,Lucas García Reyes,Cadete A,2025-12-07,235,7,6
+25,Lucas García Reyes,Cadete A,2025-12-14,235,6,4
+25,Lucas García Reyes,Cadete A,2025-12-21,174,8,7
+25,Lucas García Reyes,Cadete A,2025-12-28,281,7,8
+25,Lucas García Reyes,Cadete A,2026-01-04,273,7,5
+25,Lucas García Reyes,Cadete A,2026-01-11,277,9,7
+25,Lucas García Reyes,Cadete A,2026-01-18,232,9,6
+25,Lucas García Reyes,Cadete A,2026-01-25,261,8,3
+25,Lucas García Reyes,Cadete A,2026-02-01,254,6,7
+25,Lucas García Reyes,Cadete A,2026-02-08,237,10,7
+25,Lucas García Reyes,Cadete A,2026-02-15,305,8,6
+25,Lucas García Reyes,Cadete A,2026-02-22,236,8,4
+26,Ismael Jiménez Bravo,Cadete A,2025-09-14,232,8,6
+26,Ismael Jiménez Bravo,Cadete A,2025-09-21,216,8,5
+26,Ismael Jiménez Bravo,Cadete A,2025-09-28,265,8,6
+26,Ismael Jiménez Bravo,Cadete A,2025-10-05,286,8,6
+26,Ismael Jiménez Bravo,Cadete A,2025-10-12,222,9,9
+26,Ismael Jiménez Bravo,Cadete A,2025-10-19,261,7,6
+26,Ismael Jiménez Bravo,Cadete A,2025-10-26,125,5,7
+26,Ismael Jiménez Bravo,Cadete A,2025-11-02,196,8,7
+26,Ismael Jiménez Bravo,Cadete A,2025-11-09,220,9,8
+26,Ismael Jiménez Bravo,Cadete A,2025-11-16,203,8,8
+26,Ismael Jiménez Bravo,Cadete A,2025-11-23,280,7,7
+26,Ismael Jiménez Bravo,Cadete A,2025-11-30,203,8,5
+26,Ismael Jiménez Bravo,Cadete A,2025-12-07,226,7,6
+26,Ismael Jiménez Bravo,Cadete A,2025-12-14,207,5,6
+26,Ismael Jiménez Bravo,Cadete A,2025-12-21,274,9,7
+26,Ismael Jiménez Bravo,Cadete A,2025-12-28,267,9,6
+26,Ismael Jiménez Bravo,Cadete A,2026-01-04,224,8,4
+26,Ismael Jiménez Bravo,Cadete A,2026-01-11,73,3,7
+26,Ismael Jiménez Bravo,Cadete A,2026-01-18,80,4,5
+26,Ismael Jiménez Bravo,Cadete A,2026-01-25,83,4,7
+26,Ismael Jiménez Bravo,Cadete A,2026-02-01,276,7,5
+26,Ismael Jiménez Bravo,Cadete A,2026-02-08,229,5,6
+26,Ismael Jiménez Bravo,Cadete A,2026-02-15,201,5,7
+26,Ismael Jiménez Bravo,Cadete A,2026-02-22,227,7,7
+27,Adrián Vázquez Sánchez,Cadete A,2025-09-14,222,6,7
+27,Adrián Vázquez Sánchez,Cadete A,2025-09-21,211,8,5
+27,Adrián Vázquez Sánchez,Cadete A,2025-09-28,244,5,7
+27,Adrián Vázquez Sánchez,Cadete A,2025-10-05,63,5,5
+27,Adrián Vázquez Sánchez,Cadete A,2025-10-12,222,6,8
+27,Adrián Vázquez Sánchez,Cadete A,2025-10-19,251,6,7
+27,Adrián Vázquez Sánchez,Cadete A,2025-10-26,192,7,7
+27,Adrián Vázquez Sánchez,Cadete A,2025-11-02,247,5,8
+27,Adrián Vázquez Sánchez,Cadete A,2025-11-09,244,7,7
+27,Adrián Vázquez Sánchez,Cadete A,2025-11-16,179,9,4
+27,Adrián Vázquez Sánchez,Cadete A,2025-11-23,282,7,6
+27,Adrián Vázquez Sánchez,Cadete A,2025-11-30,234,7,8
+27,Adrián Vázquez Sánchez,Cadete A,2025-12-07,229,7,6
+27,Adrián Vázquez Sánchez,Cadete A,2025-12-14,203,8,6
+27,Adrián Vázquez Sánchez,Cadete A,2025-12-21,89,3,6
+27,Adrián Vázquez Sánchez,Cadete A,2025-12-28,249,5,6
+27,Adrián Vázquez Sánchez,Cadete A,2026-01-04,250,5,9
+27,Adrián Vázquez Sánchez,Cadete A,2026-01-11,211,8,5
+27,Adrián Vázquez Sánchez,Cadete A,2026-01-18,181,6,8
+27,Adrián Vázquez Sánchez,Cadete A,2026-01-25,259,7,7
+27,Adrián Vázquez Sánchez,Cadete A,2026-02-01,233,7,7
+27,Adrián Vázquez Sánchez,Cadete A,2026-02-08,233,7,6
+27,Adrián Vázquez Sánchez,Cadete A,2026-02-15,204,6,7
+27,Adrián Vázquez Sánchez,Cadete A,2026-02-22,104,1,6
+28,Rubén Bravo Sánchez,Cadete A,2025-09-14,272,7,3
+28,Rubén Bravo Sánchez,Cadete A,2025-09-21,263,5,8
+28,Rubén Bravo Sánchez,Cadete A,2025-09-28,219,6,8
+28,Rubén Bravo Sánchez,Cadete A,2025-10-05,53,3,6
+28,Rubén Bravo Sánchez,Cadete A,2025-10-12,238,7,7
+28,Rubén Bravo Sánchez,Cadete A,2025-10-19,40,2,7
+28,Rubén Bravo Sánchez,Cadete A,2025-10-26,272,6,10
+28,Rubén Bravo Sánchez,Cadete A,2025-11-02,265,9,8
+28,Rubén Bravo Sánchez,Cadete A,2025-11-09,258,7,7
+28,Rubén Bravo Sánchez,Cadete A,2025-11-16,265,8,8
+28,Rubén Bravo Sánchez,Cadete A,2025-11-23,283,8,6
+28,Rubén Bravo Sánchez,Cadete A,2025-11-30,228,9,6
+28,Rubén Bravo Sánchez,Cadete A,2025-12-07,244,8,5
+28,Rubén Bravo Sánchez,Cadete A,2025-12-14,295,6,5
+28,Rubén Bravo Sánchez,Cadete A,2025-12-21,313,8,9
+28,Rubén Bravo Sánchez,Cadete A,2025-12-28,249,7,8
+28,Rubén Bravo Sánchez,Cadete A,2026-01-04,252,8,8
+28,Rubén Bravo Sánchez,Cadete A,2026-01-11,250,9,6
+28,Rubén Bravo Sánchez,Cadete A,2026-01-18,295,6,6
+28,Rubén Bravo Sánchez,Cadete A,2026-01-25,232,8,5
+28,Rubén Bravo Sánchez,Cadete A,2026-02-01,254,7,7
+28,Rubén Bravo Sánchez,Cadete A,2026-02-08,241,8,5
+28,Rubén Bravo Sánchez,Cadete A,2026-02-15,291,7,7
+28,Rubén Bravo Sánchez,Cadete A,2026-02-22,222,7,6
+29,Ángel Domínguez Herrera,Cadete A,2025-09-14,81,1,7
+29,Ángel Domínguez Herrera,Cadete A,2025-09-21,257,7,7
+29,Ángel Domínguez Herrera,Cadete A,2025-09-28,277,7,6
+29,Ángel Domínguez Herrera,Cadete A,2025-10-05,255,7,8
+29,Ángel Domínguez Herrera,Cadete A,2025-10-12,226,7,7
+29,Ángel Domínguez Herrera,Cadete A,2025-10-19,247,6,7
+29,Ángel Domínguez Herrera,Cadete A,2025-10-26,257,9,5
+29,Ángel Domínguez Herrera,Cadete A,2025-11-02,61,4,7
+29,Ángel Domínguez Herrera,Cadete A,2025-11-09,297,8,5
+29,Ángel Domínguez Herrera,Cadete A,2025-11-16,270,8,7
+29,Ángel Domínguez Herrera,Cadete A,2025-11-23,286,9,5
+29,Ángel Domínguez Herrera,Cadete A,2025-11-30,231,7,6
+29,Ángel Domínguez Herrera,Cadete A,2025-12-07,242,8,6
+29,Ángel Domínguez Herrera,Cadete A,2025-12-14,254,9,6
+29,Ángel Domínguez Herrera,Cadete A,2025-12-21,183,9,7
+29,Ángel Domínguez Herrera,Cadete A,2025-12-28,230,6,7
+29,Ángel Domínguez Herrera,Cadete A,2026-01-04,173,8,5
+29,Ángel Domínguez Herrera,Cadete A,2026-01-11,281,9,7
+29,Ángel Domínguez Herrera,Cadete A,2026-01-18,272,7,6
+29,Ángel Domínguez Herrera,Cadete A,2026-01-25,269,8,6
+29,Ángel Domínguez Herrera,Cadete A,2026-02-01,234,8,7
+29,Ángel Domínguez Herrera,Cadete A,2026-02-08,237,7,5
+29,Ángel Domínguez Herrera,Cadete A,2026-02-15,256,10,6
+29,Ángel Domínguez Herrera,Cadete A,2026-02-22,291,8,6
+30,Antonio Bravo Sánchez,Cadete A,2025-09-14,233,7,7
+30,Antonio Bravo Sánchez,Cadete A,2025-09-21,200,7,8
+30,Antonio Bravo Sánchez,Cadete A,2025-09-28,260,5,6
+30,Antonio Bravo Sánchez,Cadete A,2025-10-05,209,7,9
+30,Antonio Bravo Sánchez,Cadete A,2025-10-12,288,9,6
+30,Antonio Bravo Sánchez,Cadete A,2025-10-19,80,2,7
+30,Antonio Bravo Sánchez,Cadete A,2025-10-26,228,7,8
+30,Antonio Bravo Sánchez,Cadete A,2025-11-02,244,7,7
+30,Antonio Bravo Sánchez,Cadete A,2025-11-09,83,2,7
+30,Antonio Bravo Sánchez,Cadete A,2025-11-16,184,5,7
+30,Antonio Bravo Sánchez,Cadete A,2025-11-23,205,5,6
+30,Antonio Bravo Sánchez,Cadete A,2025-11-30,197,7,7
+30,Antonio Bravo Sánchez,Cadete A,2025-12-07,235,5,6
+30,Antonio Bravo Sánchez,Cadete A,2025-12-14,179,6,7
+30,Antonio Bravo Sánchez,Cadete A,2025-12-21,190,6,7
+30,Antonio Bravo Sánchez,Cadete A,2025-12-28,227,7,6
+30,Antonio Bravo Sánchez,Cadete A,2026-01-04,226,8,8
+30,Antonio Bravo Sánchez,Cadete A,2026-01-11,93,3,6
+30,Antonio Bravo Sánchez,Cadete A,2026-01-18,40,4,7
+30,Antonio Bravo Sánchez,Cadete A,2026-01-25,185,7,7
+30,Antonio Bravo Sánchez,Cadete A,2026-02-01,251,10,7
+30,Antonio Bravo Sánchez,Cadete A,2026-02-08,260,7,6
+30,Antonio Bravo Sánchez,Cadete A,2026-02-15,223,6,7
+30,Antonio Bravo Sánchez,Cadete A,2026-02-22,80,4,8
+31,David García Ruiz,Cadete A,2025-09-14,284,7,7
+31,David García Ruiz,Cadete A,2025-09-21,263,6,6
+31,David García Ruiz,Cadete A,2025-09-28,237,4,7
+31,David García Ruiz,Cadete A,2025-10-05,223,5,7
+31,David García Ruiz,Cadete A,2025-10-12,198,4,8
+31,David García Ruiz,Cadete A,2025-10-19,226,5,6
+31,David García Ruiz,Cadete A,2025-10-26,267,6,8
+31,David García Ruiz,Cadete A,2025-11-02,217,8,6
+31,David García Ruiz,Cadete A,2025-11-09,78,2,6
+31,David García Ruiz,Cadete A,2025-11-16,230,6,9
+31,David García Ruiz,Cadete A,2025-11-23,210,8,4
+31,David García Ruiz,Cadete A,2025-11-30,233,7,7
+31,David García Ruiz,Cadete A,2025-12-07,109,2,8
+31,David García Ruiz,Cadete A,2025-12-14,180,5,7
+31,David García Ruiz,Cadete A,2025-12-21,225,5,6
+31,David García Ruiz,Cadete A,2025-12-28,286,6,6
+31,David García Ruiz,Cadete A,2026-01-04,203,5,6
+31,David García Ruiz,Cadete A,2026-01-11,242,5,6
+31,David García Ruiz,Cadete A,2026-01-18,66,4,8
+31,David García Ruiz,Cadete A,2026-01-25,273,5,8
+31,David García Ruiz,Cadete A,2026-02-01,314,9,5
+31,David García Ruiz,Cadete A,2026-02-08,257,5,4
+31,David García Ruiz,Cadete A,2026-02-15,220,7,6
+31,David García Ruiz,Cadete A,2026-02-22,262,7,5
+32,Pablo Torres Ramos,Cadete A,2025-09-14,267,6,5
+32,Pablo Torres Ramos,Cadete A,2025-09-21,252,7,6
+32,Pablo Torres Ramos,Cadete A,2025-09-28,257,8,8
+32,Pablo Torres Ramos,Cadete A,2025-10-05,78,5,7
+32,Pablo Torres Ramos,Cadete A,2025-10-12,237,6,8
+32,Pablo Torres Ramos,Cadete A,2025-10-19,90,4,4
+32,Pablo Torres Ramos,Cadete A,2025-10-26,232,6,8
+32,Pablo Torres Ramos,Cadete A,2025-11-02,269,7,7
+32,Pablo Torres Ramos,Cadete A,2025-11-09,230,7,6
+32,Pablo Torres Ramos,Cadete A,2025-11-16,253,8,6
+32,Pablo Torres Ramos,Cadete A,2025-11-23,211,7,7
+32,Pablo Torres Ramos,Cadete A,2025-11-30,247,8,6
+32,Pablo Torres Ramos,Cadete A,2025-12-07,110,3,5
+32,Pablo Torres Ramos,Cadete A,2025-12-14,227,9,6
+32,Pablo Torres Ramos,Cadete A,2025-12-21,229,8,6
+32,Pablo Torres Ramos,Cadete A,2025-12-28,220,8,8
+32,Pablo Torres Ramos,Cadete A,2026-01-04,277,8,5
+32,Pablo Torres Ramos,Cadete A,2026-01-11,213,7,7
+32,Pablo Torres Ramos,Cadete A,2026-01-18,247,6,6
+32,Pablo Torres Ramos,Cadete A,2026-01-25,79,2,7
+32,Pablo Torres Ramos,Cadete A,2026-02-01,217,5,7
+32,Pablo Torres Ramos,Cadete A,2026-02-08,241,7,7
+32,Pablo Torres Ramos,Cadete A,2026-02-15,151,8,5
+32,Pablo Torres Ramos,Cadete A,2026-02-22,126,2,5
+33,Ángel Fernández Bravo,Cadete A,2025-09-14,252,7,7
+33,Ángel Fernández Bravo,Cadete A,2025-09-21,265,8,5
+33,Ángel Fernández Bravo,Cadete A,2025-09-28,77,1,5
+33,Ángel Fernández Bravo,Cadete A,2025-10-05,192,7,7
+33,Ángel Fernández Bravo,Cadete A,2025-10-12,120,3,8
+33,Ángel Fernández Bravo,Cadete A,2025-10-19,257,9,6
+33,Ángel Fernández Bravo,Cadete A,2025-10-26,267,8,6
+33,Ángel Fernández Bravo,Cadete A,2025-11-02,274,8,6
+33,Ángel Fernández Bravo,Cadete A,2025-11-09,297,6,8
+33,Ángel Fernández Bravo,Cadete A,2025-11-16,93,3,7
+33,Ángel Fernández Bravo,Cadete A,2025-11-23,285,5,5
+33,Ángel Fernández Bravo,Cadete A,2025-11-30,296,7,7
+33,Ángel Fernández Bravo,Cadete A,2025-12-07,240,6,8
+33,Ángel Fernández Bravo,Cadete A,2025-12-14,251,8,5
+33,Ángel Fernández Bravo,Cadete A,2025-12-21,293,5,7
+33,Ángel Fernández Bravo,Cadete A,2025-12-28,197,6,7
+33,Ángel Fernández Bravo,Cadete A,2026-01-04,253,7,6
+33,Ángel Fernández Bravo,Cadete A,2026-01-11,269,5,7
+33,Ángel Fernández Bravo,Cadete A,2026-01-18,317,7,3
+33,Ángel Fernández Bravo,Cadete A,2026-01-25,250,6,7
+33,Ángel Fernández Bravo,Cadete A,2026-02-01,298,9,6
+33,Ángel Fernández Bravo,Cadete A,2026-02-08,246,8,5
+33,Ángel Fernández Bravo,Cadete A,2026-02-15,259,6,4
+33,Ángel Fernández Bravo,Cadete A,2026-02-22,298,8,6
+34,Nicolás Ortega Gil,Cadete A,2025-09-14,293,6,6
+34,Nicolás Ortega Gil,Cadete A,2025-09-21,219,7,7
+34,Nicolás Ortega Gil,Cadete A,2025-09-28,76,4,5
+34,Nicolás Ortega Gil,Cadete A,2025-10-05,80,5,6
+34,Nicolás Ortega Gil,Cadete A,2025-10-12,206,7,6
+34,Nicolás Ortega Gil,Cadete A,2025-10-19,253,9,5
+34,Nicolás Ortega Gil,Cadete A,2025-10-26,243,7,7
+34,Nicolás Ortega Gil,Cadete A,2025-11-02,207,8,3
+34,Nicolás Ortega Gil,Cadete A,2025-11-09,239,7,6
+34,Nicolás Ortega Gil,Cadete A,2025-11-16,219,7,6
+34,Nicolás Ortega Gil,Cadete A,2025-11-23,202,7,5
+34,Nicolás Ortega Gil,Cadete A,2025-11-30,271,6,6
+34,Nicolás Ortega Gil,Cadete A,2025-12-07,64,5,9
+34,Nicolás Ortega Gil,Cadete A,2025-12-14,284,7,9
+34,Nicolás Ortega Gil,Cadete A,2025-12-21,108,3,9
+34,Nicolás Ortega Gil,Cadete A,2025-12-28,291,5,9
+34,Nicolás Ortega Gil,Cadete A,2026-01-04,282,6,6
+34,Nicolás Ortega Gil,Cadete A,2026-01-11,212,7,7
+34,Nicolás Ortega Gil,Cadete A,2026-01-18,243,6,6
+34,Nicolás Ortega Gil,Cadete A,2026-01-25,286,8,8
+34,Nicolás Ortega Gil,Cadete A,2026-02-01,213,8,6
+34,Nicolás Ortega Gil,Cadete A,2026-02-08,180,8,8
+34,Nicolás Ortega Gil,Cadete A,2026-02-15,155,6,7
+34,Nicolás Ortega Gil,Cadete A,2026-02-22,252,8,5
+35,Lucas Cabrera Vázquez,Cadete A,2025-09-14,274,7,8
+35,Lucas Cabrera Vázquez,Cadete A,2025-09-21,248,6,5
+35,Lucas Cabrera Vázquez,Cadete A,2025-09-28,233,8,7
+35,Lucas Cabrera Vázquez,Cadete A,2025-10-05,262,7,10
+35,Lucas Cabrera Vázquez,Cadete A,2025-10-12,272,5,6
+35,Lucas Cabrera Vázquez,Cadete A,2025-10-19,95,5,4
+35,Lucas Cabrera Vázquez,Cadete A,2025-10-26,228,7,6
+35,Lucas Cabrera Vázquez,Cadete A,2025-11-02,277,6,6
+35,Lucas Cabrera Vázquez,Cadete A,2025-11-09,252,6,6
+35,Lucas Cabrera Vázquez,Cadete A,2025-11-16,260,8,6
+35,Lucas Cabrera Vázquez,Cadete A,2025-11-23,279,9,7
+35,Lucas Cabrera Vázquez,Cadete A,2025-11-30,86,2,8
+35,Lucas Cabrera Vázquez,Cadete A,2025-12-07,192,7,5
+35,Lucas Cabrera Vázquez,Cadete A,2025-12-14,270,7,6
+35,Lucas Cabrera Vázquez,Cadete A,2025-12-21,216,8,4
+35,Lucas Cabrera Vázquez,Cadete A,2025-12-28,107,3,4
+35,Lucas Cabrera Vázquez,Cadete A,2026-01-04,348,8,5
+35,Lucas Cabrera Vázquez,Cadete A,2026-01-11,217,7,5
+35,Lucas Cabrera Vázquez,Cadete A,2026-01-18,233,6,6
+35,Lucas Cabrera Vázquez,Cadete A,2026-01-25,251,8,7
+35,Lucas Cabrera Vázquez,Cadete A,2026-02-01,201,9,6
+35,Lucas Cabrera Vázquez,Cadete A,2026-02-08,318,8,4
+35,Lucas Cabrera Vázquez,Cadete A,2026-02-15,281,8,6
+35,Lucas Cabrera Vázquez,Cadete A,2026-02-22,252,9,7
+36,Francisco Reyes Domínguez,Cadete A,2025-09-14,282,6,7
+36,Francisco Reyes Domínguez,Cadete A,2025-09-21,218,5,5
+36,Francisco Reyes Domínguez,Cadete A,2025-09-28,87,5,8
+36,Francisco Reyes Domínguez,Cadete A,2025-10-05,223,7,5
+36,Francisco Reyes Domínguez,Cadete A,2025-10-12,214,7,6
+36,Francisco Reyes Domínguez,Cadete A,2025-10-19,222,5,6
+36,Francisco Reyes Domínguez,Cadete A,2025-10-26,73,5,6
+36,Francisco Reyes Domínguez,Cadete A,2025-11-02,104,3,6
+36,Francisco Reyes Domínguez,Cadete A,2025-11-09,219,5,8
+36,Francisco Reyes Domínguez,Cadete A,2025-11-16,288,6,5
+36,Francisco Reyes Domínguez,Cadete A,2025-11-23,335,8,4
+36,Francisco Reyes Domínguez,Cadete A,2025-11-30,265,7,5
+36,Francisco Reyes Domínguez,Cadete A,2025-12-07,308,8,7
+36,Francisco Reyes Domínguez,Cadete A,2025-12-14,193,7,7
+36,Francisco Reyes Domínguez,Cadete A,2025-12-21,305,6,5
+36,Francisco Reyes Domínguez,Cadete A,2025-12-28,227,9,7
+36,Francisco Reyes Domínguez,Cadete A,2026-01-04,257,8,6
+36,Francisco Reyes Domínguez,Cadete A,2026-01-11,224,7,7
+36,Francisco Reyes Domínguez,Cadete A,2026-01-18,258,8,7
+36,Francisco Reyes Domínguez,Cadete A,2026-01-25,259,6,6
+36,Francisco Reyes Domínguez,Cadete A,2026-02-01,261,8,8
+36,Francisco Reyes Domínguez,Cadete A,2026-02-08,211,8,6
+36,Francisco Reyes Domínguez,Cadete A,2026-02-15,248,7,7
+36,Francisco Reyes Domínguez,Cadete A,2026-02-22,249,8,7
+37,Raúl Ruiz Torres,Cadete A,2025-09-14,176,5,6
+37,Raúl Ruiz Torres,Cadete A,2025-09-21,231,9,5
+37,Raúl Ruiz Torres,Cadete A,2025-09-28,183,7,5
+37,Raúl Ruiz Torres,Cadete A,2025-10-05,271,9,4
+37,Raúl Ruiz Torres,Cadete A,2025-10-12,222,9,6
+37,Raúl Ruiz Torres,Cadete A,2025-10-19,193,8,7
+37,Raúl Ruiz Torres,Cadete A,2025-10-26,40,4,6
+37,Raúl Ruiz Torres,Cadete A,2025-11-02,239,7,8
+37,Raúl Ruiz Torres,Cadete A,2025-11-09,170,8,6
+37,Raúl Ruiz Torres,Cadete A,2025-11-16,217,5,5
+37,Raúl Ruiz Torres,Cadete A,2025-11-23,77,5,7
+37,Raúl Ruiz Torres,Cadete A,2025-11-30,258,6,5
+37,Raúl Ruiz Torres,Cadete A,2025-12-07,59,1,8
+37,Raúl Ruiz Torres,Cadete A,2025-12-14,215,6,8
+37,Raúl Ruiz Torres,Cadete A,2025-12-21,273,6,7
+37,Raúl Ruiz Torres,Cadete A,2025-12-28,199,7,7
+37,Raúl Ruiz Torres,Cadete A,2026-01-04,270,6,5
+37,Raúl Ruiz Torres,Cadete A,2026-01-11,248,8,7
+37,Raúl Ruiz Torres,Cadete A,2026-01-18,234,8,4
+37,Raúl Ruiz Torres,Cadete A,2026-01-25,79,5,7
+37,Raúl Ruiz Torres,Cadete A,2026-02-01,245,6,9
+37,Raúl Ruiz Torres,Cadete A,2026-02-08,281,6,3
+37,Raúl Ruiz Torres,Cadete A,2026-02-15,202,8,6
+37,Raúl Ruiz Torres,Cadete A,2026-02-22,211,6,4
+38,Alejandro Ramos Gil,Cadete A,2025-09-14,225,7,5
+38,Alejandro Ramos Gil,Cadete A,2025-09-21,273,7,8
+38,Alejandro Ramos Gil,Cadete A,2025-09-28,89,2,7
+38,Alejandro Ramos Gil,Cadete A,2025-10-05,271,8,5
+38,Alejandro Ramos Gil,Cadete A,2025-10-12,280,6,7
+38,Alejandro Ramos Gil,Cadete A,2025-10-19,242,6,8
+38,Alejandro Ramos Gil,Cadete A,2025-10-26,288,7,6
+38,Alejandro Ramos Gil,Cadete A,2025-11-02,238,8,7
+38,Alejandro Ramos Gil,Cadete A,2025-11-09,217,9,5
+38,Alejandro Ramos Gil,Cadete A,2025-11-16,110,1,7
+38,Alejandro Ramos Gil,Cadete A,2025-11-23,264,7,5
+38,Alejandro Ramos Gil,Cadete A,2025-11-30,126,8,5
+38,Alejandro Ramos Gil,Cadete A,2025-12-07,254,7,7
+38,Alejandro Ramos Gil,Cadete A,2025-12-14,275,6,7
+38,Alejandro Ramos Gil,Cadete A,2025-12-21,203,9,5
+38,Alejandro Ramos Gil,Cadete A,2025-12-28,309,6,7
+38,Alejandro Ramos Gil,Cadete A,2026-01-04,303,7,7
+38,Alejandro Ramos Gil,Cadete A,2026-01-11,259,8,6
+38,Alejandro Ramos Gil,Cadete A,2026-01-18,268,6,6
+38,Alejandro Ramos Gil,Cadete A,2026-01-25,296,9,5
+38,Alejandro Ramos Gil,Cadete A,2026-02-01,222,6,6
+38,Alejandro Ramos Gil,Cadete A,2026-02-08,237,8,8
+38,Alejandro Ramos Gil,Cadete A,2026-02-15,208,8,7
+38,Alejandro Ramos Gil,Cadete A,2026-02-22,208,7,9
+39,Álvaro León Domínguez,Cadete A,2025-09-14,105,7,7
+39,Álvaro León Domínguez,Cadete A,2025-09-21,167,8,8
+39,Álvaro León Domínguez,Cadete A,2025-09-28,148,7,7
+39,Álvaro León Domínguez,Cadete A,2025-10-05,145,7,6
+39,Álvaro León Domínguez,Cadete A,2025-10-12,156,5,9
+39,Álvaro León Domínguez,Cadete A,2025-10-19,133,6,8
+39,Álvaro León Domínguez,Cadete A,2025-10-26,174,6,7
+39,Álvaro León Domínguez,Cadete A,2025-11-02,199,6,9
+39,Álvaro León Domínguez,Cadete A,2025-11-09,149,7,6
+39,Álvaro León Domínguez,Cadete A,2025-11-16,93,6,8
+39,Álvaro León Domínguez,Cadete A,2025-11-23,171,6,6
+39,Álvaro León Domínguez,Cadete A,2025-11-30,130,6,8
+39,Álvaro León Domínguez,Cadete A,2025-12-07,94,8,6
+39,Álvaro León Domínguez,Cadete A,2025-12-14,144,8,5
+39,Álvaro León Domínguez,Cadete A,2025-12-21,146,7,8
+39,Álvaro León Domínguez,Cadete A,2025-12-28,135,7,6
+39,Álvaro León Domínguez,Cadete A,2026-01-04,101,8,6
+39,Álvaro León Domínguez,Cadete A,2026-01-11,168,7,8
+39,Álvaro León Domínguez,Cadete A,2026-01-18,150,6,7
+39,Álvaro León Domínguez,Cadete A,2026-01-25,169,7,6
+39,Álvaro León Domínguez,Cadete A,2026-02-01,97,7,7
+39,Álvaro León Domínguez,Cadete A,2026-02-08,133,7,5
+39,Álvaro León Domínguez,Cadete A,2026-02-15,80,6,7
+39,Álvaro León Domínguez,Cadete A,2026-02-22,128,6,7
+40,Pedro López Campos,Cadete A,2025-09-14,235,6,5
+40,Pedro López Campos,Cadete A,2025-09-21,135,5,8
+40,Pedro López Campos,Cadete A,2025-09-28,230,8,7
+40,Pedro López Campos,Cadete A,2025-10-05,250,6,7
+40,Pedro López Campos,Cadete A,2025-10-12,169,5,8
+40,Pedro López Campos,Cadete A,2025-10-19,101,3,6
+40,Pedro López Campos,Cadete A,2025-10-26,207,7,7
+40,Pedro López Campos,Cadete A,2025-11-02,272,6,6
+40,Pedro López Campos,Cadete A,2025-11-09,218,6,7
+40,Pedro López Campos,Cadete A,2025-11-16,276,7,6
+40,Pedro López Campos,Cadete A,2025-11-23,247,8,7
+40,Pedro López Campos,Cadete A,2025-11-30,98,2,7
+40,Pedro López Campos,Cadete A,2025-12-07,215,7,7
+40,Pedro López Campos,Cadete A,2025-12-14,223,7,6
+40,Pedro López Campos,Cadete A,2025-12-21,242,7,7
+40,Pedro López Campos,Cadete A,2025-12-28,276,6,6
+40,Pedro López Campos,Cadete A,2026-01-04,250,6,9
+40,Pedro López Campos,Cadete A,2026-01-11,240,5,5
+40,Pedro López Campos,Cadete A,2026-01-18,227,9,7
+40,Pedro López Campos,Cadete A,2026-01-25,203,6,8
+40,Pedro López Campos,Cadete A,2026-02-01,81,1,7
+40,Pedro López Campos,Cadete A,2026-02-08,201,7,8
+40,Pedro López Campos,Cadete A,2026-02-15,257,6,5
+40,Pedro López Campos,Cadete A,2026-02-22,68,4,6
+41,Daniel Jiménez Reyes,Cadete A,2025-09-14,209,7,7
+41,Daniel Jiménez Reyes,Cadete A,2025-09-21,214,6,8
+41,Daniel Jiménez Reyes,Cadete A,2025-09-28,200,8,6
+41,Daniel Jiménez Reyes,Cadete A,2025-10-05,251,6,7
+41,Daniel Jiménez Reyes,Cadete A,2025-10-12,265,6,5
+41,Daniel Jiménez Reyes,Cadete A,2025-10-19,232,7,5
+41,Daniel Jiménez Reyes,Cadete A,2025-10-26,189,6,6
+41,Daniel Jiménez Reyes,Cadete A,2025-11-02,212,6,4
+41,Daniel Jiménez Reyes,Cadete A,2025-11-09,185,5,7
+41,Daniel Jiménez Reyes,Cadete A,2025-11-16,243,6,6
+41,Daniel Jiménez Reyes,Cadete A,2025-11-23,274,6,7
+41,Daniel Jiménez Reyes,Cadete A,2025-11-30,212,7,6
+41,Daniel Jiménez Reyes,Cadete A,2025-12-07,254,8,7
+41,Daniel Jiménez Reyes,Cadete A,2025-12-14,111,1,7
+41,Daniel Jiménez Reyes,Cadete A,2025-12-21,212,4,9
+41,Daniel Jiménez Reyes,Cadete A,2025-12-28,236,6,5
+41,Daniel Jiménez Reyes,Cadete A,2026-01-04,220,5,9
+41,Daniel Jiménez Reyes,Cadete A,2026-01-11,278,7,5
+41,Daniel Jiménez Reyes,Cadete A,2026-01-18,239,6,10
+41,Daniel Jiménez Reyes,Cadete A,2026-01-25,244,5,6
+41,Daniel Jiménez Reyes,Cadete A,2026-02-01,62,4,6
+41,Daniel Jiménez Reyes,Cadete A,2026-02-08,290,5,7
+41,Daniel Jiménez Reyes,Cadete A,2026-02-15,218,7,6
+41,Daniel Jiménez Reyes,Cadete A,2026-02-22,259,7,5
+42,Diego Calero Ramos,Cadete A,2025-09-14,230,6,8
+42,Diego Calero Ramos,Cadete A,2025-09-21,256,7,7
+42,Diego Calero Ramos,Cadete A,2025-09-28,245,7,6
+42,Diego Calero Ramos,Cadete A,2025-10-05,253,7,7
+42,Diego Calero Ramos,Cadete A,2025-10-12,277,7,7
+42,Diego Calero Ramos,Cadete A,2025-10-19,213,7,6
+42,Diego Calero Ramos,Cadete A,2025-10-26,159,5,9
+42,Diego Calero Ramos,Cadete A,2025-11-02,173,8,6
+42,Diego Calero Ramos,Cadete A,2025-11-09,106,3,5
+42,Diego Calero Ramos,Cadete A,2025-11-16,245,6,6
+42,Diego Calero Ramos,Cadete A,2025-11-23,253,4,8
+42,Diego Calero Ramos,Cadete A,2025-11-30,204,8,6
+42,Diego Calero Ramos,Cadete A,2025-12-07,147,6,6
+42,Diego Calero Ramos,Cadete A,2025-12-14,289,7,7
+42,Diego Calero Ramos,Cadete A,2025-12-21,237,7,5
+42,Diego Calero Ramos,Cadete A,2025-12-28,227,7,6
+42,Diego Calero Ramos,Cadete A,2026-01-04,238,6,5
+42,Diego Calero Ramos,Cadete A,2026-01-11,269,6,7
+42,Diego Calero Ramos,Cadete A,2026-01-18,275,6,7
+42,Diego Calero Ramos,Cadete A,2026-01-25,188,7,6
+42,Diego Calero Ramos,Cadete A,2026-02-01,254,8,7
+42,Diego Calero Ramos,Cadete A,2026-02-08,310,7,6
+42,Diego Calero Ramos,Cadete A,2026-02-15,287,5,9
+42,Diego Calero Ramos,Cadete A,2026-02-22,271,7,6
+43,Marcos Ortega Serrano,Cadete B,2025-09-14,177,5,7
+43,Marcos Ortega Serrano,Cadete B,2025-09-21,118,4,5
+43,Marcos Ortega Serrano,Cadete B,2025-09-28,258,6,6
+43,Marcos Ortega Serrano,Cadete B,2025-10-05,232,8,5
+43,Marcos Ortega Serrano,Cadete B,2025-10-12,313,8,6
+43,Marcos Ortega Serrano,Cadete B,2025-10-19,291,7,6
+43,Marcos Ortega Serrano,Cadete B,2025-10-26,207,6,7
+43,Marcos Ortega Serrano,Cadete B,2025-11-02,243,8,7
+43,Marcos Ortega Serrano,Cadete B,2025-11-09,223,7,4
+43,Marcos Ortega Serrano,Cadete B,2025-11-16,186,8,6
+43,Marcos Ortega Serrano,Cadete B,2025-11-23,174,8,7
+43,Marcos Ortega Serrano,Cadete B,2025-11-30,220,8,5
+43,Marcos Ortega Serrano,Cadete B,2025-12-07,226,7,7
+43,Marcos Ortega Serrano,Cadete B,2025-12-14,235,9,4
+43,Marcos Ortega Serrano,Cadete B,2025-12-21,250,6,6
+43,Marcos Ortega Serrano,Cadete B,2025-12-28,114,3,5
+43,Marcos Ortega Serrano,Cadete B,2026-01-04,271,6,5
+43,Marcos Ortega Serrano,Cadete B,2026-01-11,113,3,5
+43,Marcos Ortega Serrano,Cadete B,2026-01-18,210,6,8
+43,Marcos Ortega Serrano,Cadete B,2026-01-25,270,7,5
+43,Marcos Ortega Serrano,Cadete B,2026-02-01,225,9,5
+43,Marcos Ortega Serrano,Cadete B,2026-02-08,234,9,5
+43,Marcos Ortega Serrano,Cadete B,2026-02-15,309,10,6
+43,Marcos Ortega Serrano,Cadete B,2026-02-22,254,9,5
+44,Javier Reyes Vázquez,Cadete B,2025-09-14,112,2,6
+44,Javier Reyes Vázquez,Cadete B,2025-09-21,290,6,6
+44,Javier Reyes Vázquez,Cadete B,2025-09-28,201,8,5
+44,Javier Reyes Vázquez,Cadete B,2025-10-05,340,6,7
+44,Javier Reyes Vázquez,Cadete B,2025-10-12,270,7,4
+44,Javier Reyes Vázquez,Cadete B,2025-10-19,219,7,6
+44,Javier Reyes Vázquez,Cadete B,2025-10-26,147,3,7
+44,Javier Reyes Vázquez,Cadete B,2025-11-02,198,7,6
+44,Javier Reyes Vázquez,Cadete B,2025-11-09,256,5,7
+44,Javier Reyes Vázquez,Cadete B,2025-11-16,186,8,5
+44,Javier Reyes Vázquez,Cadete B,2025-11-23,245,7,6
+44,Javier Reyes Vázquez,Cadete B,2025-11-30,64,6,7
+44,Javier Reyes Vázquez,Cadete B,2025-12-07,172,8,6
+44,Javier Reyes Vázquez,Cadete B,2025-12-14,206,8,4
+44,Javier Reyes Vázquez,Cadete B,2025-12-21,199,8,7
+44,Javier Reyes Vázquez,Cadete B,2025-12-28,85,3,4
+44,Javier Reyes Vázquez,Cadete B,2026-01-04,254,5,7
+44,Javier Reyes Vázquez,Cadete B,2026-01-11,190,6,8
+44,Javier Reyes Vázquez,Cadete B,2026-01-18,234,6,7
+44,Javier Reyes Vázquez,Cadete B,2026-01-25,149,7,7
+44,Javier Reyes Vázquez,Cadete B,2026-02-01,231,8,5
+44,Javier Reyes Vázquez,Cadete B,2026-02-08,193,5,6
+44,Javier Reyes Vázquez,Cadete B,2026-02-15,276,7,6
+44,Javier Reyes Vázquez,Cadete B,2026-02-22,250,7,7
+45,Raúl Campos Calero,Cadete B,2025-09-14,145,4,7
+45,Raúl Campos Calero,Cadete B,2025-09-21,234,6,9
+45,Raúl Campos Calero,Cadete B,2025-09-28,264,5,5
+45,Raúl Campos Calero,Cadete B,2025-10-05,291,7,7
+45,Raúl Campos Calero,Cadete B,2025-10-12,300,6,7
+45,Raúl Campos Calero,Cadete B,2025-10-19,269,8,8
+45,Raúl Campos Calero,Cadete B,2025-10-26,254,7,5
+45,Raúl Campos Calero,Cadete B,2025-11-02,321,8,5
+45,Raúl Campos Calero,Cadete B,2025-11-09,182,7,5
+45,Raúl Campos Calero,Cadete B,2025-11-16,221,7,8
+45,Raúl Campos Calero,Cadete B,2025-11-23,260,8,7
+45,Raúl Campos Calero,Cadete B,2025-11-30,240,9,7
+45,Raúl Campos Calero,Cadete B,2025-12-07,237,9,6
+45,Raúl Campos Calero,Cadete B,2025-12-14,259,7,6
+45,Raúl Campos Calero,Cadete B,2025-12-21,220,7,7
+45,Raúl Campos Calero,Cadete B,2025-12-28,266,8,6
+45,Raúl Campos Calero,Cadete B,2026-01-04,219,8,5
+45,Raúl Campos Calero,Cadete B,2026-01-11,249,8,6
+45,Raúl Campos Calero,Cadete B,2026-01-18,297,7,7
+45,Raúl Campos Calero,Cadete B,2026-01-25,275,9,7
+45,Raúl Campos Calero,Cadete B,2026-02-01,234,7,6
+45,Raúl Campos Calero,Cadete B,2026-02-08,234,9,7
+45,Raúl Campos Calero,Cadete B,2026-02-15,261,8,6
+45,Raúl Campos Calero,Cadete B,2026-02-22,219,9,6
+46,Francisco Calero Navarro,Cadete B,2025-09-14,187,7,6
+46,Francisco Calero Navarro,Cadete B,2025-09-21,80,5,9
+46,Francisco Calero Navarro,Cadete B,2025-09-28,149,5,6
+46,Francisco Calero Navarro,Cadete B,2025-10-05,110,6,6
+46,Francisco Calero Navarro,Cadete B,2025-10-12,143,5,7
+46,Francisco Calero Navarro,Cadete B,2025-10-19,134,2,8
+46,Francisco Calero Navarro,Cadete B,2025-10-26,159,8,7
+46,Francisco Calero Navarro,Cadete B,2025-11-02,166,8,4
+46,Francisco Calero Navarro,Cadete B,2025-11-09,175,6,6
+46,Francisco Calero Navarro,Cadete B,2025-11-16,142,7,5
+46,Francisco Calero Navarro,Cadete B,2025-11-23,207,7,5
+46,Francisco Calero Navarro,Cadete B,2025-11-30,176,7,6
+46,Francisco Calero Navarro,Cadete B,2025-12-07,142,5,6
+46,Francisco Calero Navarro,Cadete B,2025-12-14,129,6,6
+46,Francisco Calero Navarro,Cadete B,2025-12-21,40,2,5
+46,Francisco Calero Navarro,Cadete B,2025-12-28,84,6,5
+46,Francisco Calero Navarro,Cadete B,2026-01-04,137,6,8
+46,Francisco Calero Navarro,Cadete B,2026-01-11,120,7,5
+46,Francisco Calero Navarro,Cadete B,2026-01-18,135,5,4
+46,Francisco Calero Navarro,Cadete B,2026-01-25,80,7,5
+46,Francisco Calero Navarro,Cadete B,2026-02-01,80,8,8
+46,Francisco Calero Navarro,Cadete B,2026-02-08,135,7,9
+46,Francisco Calero Navarro,Cadete B,2026-02-15,94,8,7
+46,Francisco Calero Navarro,Cadete B,2026-02-22,87,1,5
+47,Hugo Gil Molina,Cadete B,2025-09-14,274,7,7
+47,Hugo Gil Molina,Cadete B,2025-09-21,281,8,6
+47,Hugo Gil Molina,Cadete B,2025-09-28,236,8,8
+47,Hugo Gil Molina,Cadete B,2025-10-05,264,6,4
+47,Hugo Gil Molina,Cadete B,2025-10-12,198,5,7
+47,Hugo Gil Molina,Cadete B,2025-10-19,245,10,7
+47,Hugo Gil Molina,Cadete B,2025-10-26,176,9,6
+47,Hugo Gil Molina,Cadete B,2025-11-02,195,6,6
+47,Hugo Gil Molina,Cadete B,2025-11-09,308,9,4
+47,Hugo Gil Molina,Cadete B,2025-11-16,187,6,5
+47,Hugo Gil Molina,Cadete B,2025-11-23,259,7,7
+47,Hugo Gil Molina,Cadete B,2025-11-30,212,5,6
+47,Hugo Gil Molina,Cadete B,2025-12-07,52,2,7
+47,Hugo Gil Molina,Cadete B,2025-12-14,249,7,9
+47,Hugo Gil Molina,Cadete B,2025-12-21,257,7,4
+47,Hugo Gil Molina,Cadete B,2025-12-28,214,7,9
+47,Hugo Gil Molina,Cadete B,2026-01-04,291,6,7
+47,Hugo Gil Molina,Cadete B,2026-01-11,188,6,6
+47,Hugo Gil Molina,Cadete B,2026-01-18,80,4,6
+47,Hugo Gil Molina,Cadete B,2026-01-25,294,7,6
+47,Hugo Gil Molina,Cadete B,2026-02-01,248,5,7
+47,Hugo Gil Molina,Cadete B,2026-02-08,292,5,5
+47,Hugo Gil Molina,Cadete B,2026-02-15,239,6,8
+47,Hugo Gil Molina,Cadete B,2026-02-22,221,6,6
+48,Sergio Molina Torres,Cadete B,2025-09-14,245,6,6
+48,Sergio Molina Torres,Cadete B,2025-09-21,229,7,6
+48,Sergio Molina Torres,Cadete B,2025-09-28,185,6,4
+48,Sergio Molina Torres,Cadete B,2025-10-05,286,8,7
+48,Sergio Molina Torres,Cadete B,2025-10-12,242,6,8
+48,Sergio Molina Torres,Cadete B,2025-10-19,217,6,7
+48,Sergio Molina Torres,Cadete B,2025-10-26,239,7,5
+48,Sergio Molina Torres,Cadete B,2025-11-02,260,6,7
+48,Sergio Molina Torres,Cadete B,2025-11-09,220,8,6
+48,Sergio Molina Torres,Cadete B,2025-11-16,208,7,5
+48,Sergio Molina Torres,Cadete B,2025-11-23,284,8,6
+48,Sergio Molina Torres,Cadete B,2025-11-30,217,5,8
+48,Sergio Molina Torres,Cadete B,2025-12-07,177,6,4
+48,Sergio Molina Torres,Cadete B,2025-12-14,221,5,7
+48,Sergio Molina Torres,Cadete B,2025-12-21,257,6,6
+48,Sergio Molina Torres,Cadete B,2025-12-28,79,2,7
+48,Sergio Molina Torres,Cadete B,2026-01-04,242,5,7
+48,Sergio Molina Torres,Cadete B,2026-01-11,181,7,8
+48,Sergio Molina Torres,Cadete B,2026-01-18,251,9,5
+48,Sergio Molina Torres,Cadete B,2026-01-25,154,8,5
+48,Sergio Molina Torres,Cadete B,2026-02-01,205,7,8
+48,Sergio Molina Torres,Cadete B,2026-02-08,262,9,5
+48,Sergio Molina Torres,Cadete B,2026-02-15,230,8,5
+48,Sergio Molina Torres,Cadete B,2026-02-22,100,3,6
+49,Javier López Domínguez,Cadete B,2025-09-14,189,7,7
+49,Javier López Domínguez,Cadete B,2025-09-21,73,1,6
+49,Javier López Domínguez,Cadete B,2025-09-28,257,5,7
+49,Javier López Domínguez,Cadete B,2025-10-05,240,8,6
+49,Javier López Domínguez,Cadete B,2025-10-12,54,4,7
+49,Javier López Domínguez,Cadete B,2025-10-19,240,6,7
+49,Javier López Domínguez,Cadete B,2025-10-26,234,7,8
+49,Javier López Domínguez,Cadete B,2025-11-02,241,7,7
+49,Javier López Domínguez,Cadete B,2025-11-09,242,8,5
+49,Javier López Domínguez,Cadete B,2025-11-16,284,5,7
+49,Javier López Domínguez,Cadete B,2025-11-23,189,7,8
+49,Javier López Domínguez,Cadete B,2025-11-30,276,7,5
+49,Javier López Domínguez,Cadete B,2025-12-07,221,8,8
+49,Javier López Domínguez,Cadete B,2025-12-14,240,8,8
+49,Javier López Domínguez,Cadete B,2025-12-21,211,7,6
+49,Javier López Domínguez,Cadete B,2025-12-28,207,8,7
+49,Javier López Domínguez,Cadete B,2026-01-04,154,8,6
+49,Javier López Domínguez,Cadete B,2026-01-11,199,7,8
+49,Javier López Domínguez,Cadete B,2026-01-18,40,4,8
+49,Javier López Domínguez,Cadete B,2026-01-25,64,5,5
+49,Javier López Domínguez,Cadete B,2026-02-01,243,8,4
+49,Javier López Domínguez,Cadete B,2026-02-08,116,4,5
+49,Javier López Domínguez,Cadete B,2026-02-15,80,4,7
+49,Javier López Domínguez,Cadete B,2026-02-22,186,6,7
+50,José Bravo Campos,Cadete B,2025-09-14,293,7,7
+50,José Bravo Campos,Cadete B,2025-09-21,40,3,6
+50,José Bravo Campos,Cadete B,2025-09-28,305,6,5
+50,José Bravo Campos,Cadete B,2025-10-05,58,4,9
+50,José Bravo Campos,Cadete B,2025-10-12,237,8,7
+50,José Bravo Campos,Cadete B,2025-10-19,275,9,4
+50,José Bravo Campos,Cadete B,2025-10-26,221,6,7
+50,José Bravo Campos,Cadete B,2025-11-02,202,8,7
+50,José Bravo Campos,Cadete B,2025-11-09,243,7,5
+50,José Bravo Campos,Cadete B,2025-11-16,189,7,6
+50,José Bravo Campos,Cadete B,2025-11-23,215,5,6
+50,José Bravo Campos,Cadete B,2025-11-30,217,6,7
+50,José Bravo Campos,Cadete B,2025-12-07,212,6,6
+50,José Bravo Campos,Cadete B,2025-12-14,287,6,9
+50,José Bravo Campos,Cadete B,2025-12-21,187,9,5
+50,José Bravo Campos,Cadete B,2025-12-28,243,7,7
+50,José Bravo Campos,Cadete B,2026-01-04,143,8,5
+50,José Bravo Campos,Cadete B,2026-01-11,228,4,8
+50,José Bravo Campos,Cadete B,2026-01-18,205,7,4
+50,José Bravo Campos,Cadete B,2026-01-25,248,9,7
+50,José Bravo Campos,Cadete B,2026-02-01,51,4,5
+50,José Bravo Campos,Cadete B,2026-02-08,217,6,8
+50,José Bravo Campos,Cadete B,2026-02-15,136,4,6
+50,José Bravo Campos,Cadete B,2026-02-22,246,6,4
+51,David Ortega Romero,Cadete B,2025-09-14,264,8,5
+51,David Ortega Romero,Cadete B,2025-09-21,195,8,5
+51,David Ortega Romero,Cadete B,2025-09-28,125,3,6
+51,David Ortega Romero,Cadete B,2025-10-05,174,7,5
+51,David Ortega Romero,Cadete B,2025-10-12,257,4,8
+51,David Ortega Romero,Cadete B,2025-10-19,273,7,5
+51,David Ortega Romero,Cadete B,2025-10-26,260,6,5
+51,David Ortega Romero,Cadete B,2025-11-02,330,7,5
+51,David Ortega Romero,Cadete B,2025-11-09,234,6,8
+51,David Ortega Romero,Cadete B,2025-11-16,184,6,7
+51,David Ortega Romero,Cadete B,2025-11-23,229,7,7
+51,David Ortega Romero,Cadete B,2025-11-30,229,8,8
+51,David Ortega Romero,Cadete B,2025-12-07,232,8,9
+51,David Ortega Romero,Cadete B,2025-12-14,252,7,9
+51,David Ortega Romero,Cadete B,2025-12-21,286,7,7
+51,David Ortega Romero,Cadete B,2025-12-28,102,3,7
+51,David Ortega Romero,Cadete B,2026-01-04,94,5,7
+51,David Ortega Romero,Cadete B,2026-01-11,240,9,5
+51,David Ortega Romero,Cadete B,2026-01-18,294,6,6
+51,David Ortega Romero,Cadete B,2026-01-25,223,6,6
+51,David Ortega Romero,Cadete B,2026-02-01,71,2,6
+51,David Ortega Romero,Cadete B,2026-02-08,250,7,5
+51,David Ortega Romero,Cadete B,2026-02-15,281,8,5
+51,David Ortega Romero,Cadete B,2026-02-22,314,8,6
+52,Francisco García Castro,Cadete B,2025-09-14,104,2,6
+52,Francisco García Castro,Cadete B,2025-09-21,197,6,6
+52,Francisco García Castro,Cadete B,2025-09-28,255,6,8
+52,Francisco García Castro,Cadete B,2025-10-05,204,8,5
+52,Francisco García Castro,Cadete B,2025-10-12,63,4,8
+52,Francisco García Castro,Cadete B,2025-10-19,98,3,5
+52,Francisco García Castro,Cadete B,2025-10-26,273,7,7
+52,Francisco García Castro,Cadete B,2025-11-02,201,8,5
+52,Francisco García Castro,Cadete B,2025-11-09,234,7,6
+52,Francisco García Castro,Cadete B,2025-11-16,266,6,6
+52,Francisco García Castro,Cadete B,2025-11-23,227,5,5
+52,Francisco García Castro,Cadete B,2025-11-30,240,8,7
+52,Francisco García Castro,Cadete B,2025-12-07,125,1,8
+52,Francisco García Castro,Cadete B,2025-12-14,229,6,7
+52,Francisco García Castro,Cadete B,2025-12-21,195,6,8
+52,Francisco García Castro,Cadete B,2025-12-28,200,6,5
+52,Francisco García Castro,Cadete B,2026-01-04,89,5,5
+52,Francisco García Castro,Cadete B,2026-01-11,205,6,4
+52,Francisco García Castro,Cadete B,2026-01-18,247,7,4
+52,Francisco García Castro,Cadete B,2026-01-25,230,8,6
+52,Francisco García Castro,Cadete B,2026-02-01,242,8,8
+52,Francisco García Castro,Cadete B,2026-02-08,240,8,5
+52,Francisco García Castro,Cadete B,2026-02-15,261,7,5
+52,Francisco García Castro,Cadete B,2026-02-22,289,9,7
+53,Juan León Calero,Cadete B,2025-09-14,258,8,4
+53,Juan León Calero,Cadete B,2025-09-21,247,6,5
+53,Juan León Calero,Cadete B,2025-09-28,111,4,7
+53,Juan León Calero,Cadete B,2025-10-05,249,6,7
+53,Juan León Calero,Cadete B,2025-10-12,225,7,6
+53,Juan León Calero,Cadete B,2025-10-19,229,7,7
+53,Juan León Calero,Cadete B,2025-10-26,284,7,6
+53,Juan León Calero,Cadete B,2025-11-02,194,6,6
+53,Juan León Calero,Cadete B,2025-11-09,238,7,7
+53,Juan León Calero,Cadete B,2025-11-16,87,5,7
+53,Juan León Calero,Cadete B,2025-11-23,200,5,8
+53,Juan León Calero,Cadete B,2025-11-30,205,7,7
+53,Juan León Calero,Cadete B,2025-12-07,229,7,7
+53,Juan León Calero,Cadete B,2025-12-14,250,8,6
+53,Juan León Calero,Cadete B,2025-12-21,283,6,7
+53,Juan León Calero,Cadete B,2025-12-28,305,6,9
+53,Juan León Calero,Cadete B,2026-01-04,289,6,6
+53,Juan León Calero,Cadete B,2026-01-11,293,8,7
+53,Juan León Calero,Cadete B,2026-01-18,306,7,6
+53,Juan León Calero,Cadete B,2026-01-25,230,8,6
+53,Juan León Calero,Cadete B,2026-02-01,267,8,7
+53,Juan León Calero,Cadete B,2026-02-08,277,6,7
+53,Juan León Calero,Cadete B,2026-02-15,226,8,8
+53,Juan León Calero,Cadete B,2026-02-22,239,8,8
+54,Hugo Moreno Romero,Cadete B,2025-09-14,62,4,7
+54,Hugo Moreno Romero,Cadete B,2025-09-21,161,5,8
+54,Hugo Moreno Romero,Cadete B,2025-09-28,228,7,7
+54,Hugo Moreno Romero,Cadete B,2025-10-05,86,5,7
+54,Hugo Moreno Romero,Cadete B,2025-10-12,202,6,7
+54,Hugo Moreno Romero,Cadete B,2025-10-19,232,7,7
+54,Hugo Moreno Romero,Cadete B,2025-10-26,193,7,5
+54,Hugo Moreno Romero,Cadete B,2025-11-02,242,7,7
+54,Hugo Moreno Romero,Cadete B,2025-11-09,193,7,5
+54,Hugo Moreno Romero,Cadete B,2025-11-16,118,1,8
+54,Hugo Moreno Romero,Cadete B,2025-11-23,125,7,8
+54,Hugo Moreno Romero,Cadete B,2025-11-30,216,8,6
+54,Hugo Moreno Romero,Cadete B,2025-12-07,43,3,8
+54,Hugo Moreno Romero,Cadete B,2025-12-14,83,4,6
+54,Hugo Moreno Romero,Cadete B,2025-12-21,257,7,5
+54,Hugo Moreno Romero,Cadete B,2025-12-28,268,6,6
+54,Hugo Moreno Romero,Cadete B,2026-01-04,245,7,6
+54,Hugo Moreno Romero,Cadete B,2026-01-11,251,7,7
+54,Hugo Moreno Romero,Cadete B,2026-01-18,208,8,7
+54,Hugo Moreno Romero,Cadete B,2026-01-25,190,7,8
+54,Hugo Moreno Romero,Cadete B,2026-02-01,228,8,8
+54,Hugo Moreno Romero,Cadete B,2026-02-08,203,7,8
+54,Hugo Moreno Romero,Cadete B,2026-02-15,215,7,6
+54,Hugo Moreno Romero,Cadete B,2026-02-22,252,8,6
+55,Pablo López Ramos,Cadete B,2025-09-14,289,7,7
+55,Pablo López Ramos,Cadete B,2025-09-21,189,8,6
+55,Pablo López Ramos,Cadete B,2025-09-28,237,7,5
+55,Pablo López Ramos,Cadete B,2025-10-05,248,6,7
+55,Pablo López Ramos,Cadete B,2025-10-12,72,2,5
+55,Pablo López Ramos,Cadete B,2025-10-19,216,8,7
+55,Pablo López Ramos,Cadete B,2025-10-26,189,6,8
+55,Pablo López Ramos,Cadete B,2025-11-02,289,6,7
+55,Pablo López Ramos,Cadete B,2025-11-09,62,3,8
+55,Pablo López Ramos,Cadete B,2025-11-16,251,6,9
+55,Pablo López Ramos,Cadete B,2025-11-23,276,5,8
+55,Pablo López Ramos,Cadete B,2025-11-30,255,6,7
+55,Pablo López Ramos,Cadete B,2025-12-07,70,4,6
+55,Pablo López Ramos,Cadete B,2025-12-14,248,7,6
+55,Pablo López Ramos,Cadete B,2025-12-21,40,4,8
+55,Pablo López Ramos,Cadete B,2025-12-28,270,7,6
+55,Pablo López Ramos,Cadete B,2026-01-04,76,4,7
+55,Pablo López Ramos,Cadete B,2026-01-11,248,7,8
+55,Pablo López Ramos,Cadete B,2026-01-18,289,7,6
+55,Pablo López Ramos,Cadete B,2026-01-25,299,7,6
+55,Pablo López Ramos,Cadete B,2026-02-01,278,6,5
+55,Pablo López Ramos,Cadete B,2026-02-08,213,6,6
+55,Pablo López Ramos,Cadete B,2026-02-15,246,5,9
+55,Pablo López Ramos,Cadete B,2026-02-22,248,9,6
+56,Rubén Fernández Campos,Cadete B,2025-09-14,122,7,4
+56,Rubén Fernández Campos,Cadete B,2025-09-21,112,8,8
+56,Rubén Fernández Campos,Cadete B,2025-09-28,104,8,8
+56,Rubén Fernández Campos,Cadete B,2025-10-05,124,7,7
+56,Rubén Fernández Campos,Cadete B,2025-10-12,98,8,9
+56,Rubén Fernández Campos,Cadete B,2025-10-19,158,6,7
+56,Rubén Fernández Campos,Cadete B,2025-10-26,123,9,5
+56,Rubén Fernández Campos,Cadete B,2025-11-02,139,7,9
+56,Rubén Fernández Campos,Cadete B,2025-11-09,108,8,7
+56,Rubén Fernández Campos,Cadete B,2025-11-16,143,7,8
+56,Rubén Fernández Campos,Cadete B,2025-11-23,127,6,5
+56,Rubén Fernández Campos,Cadete B,2025-11-30,206,6,6
+56,Rubén Fernández Campos,Cadete B,2025-12-07,190,7,7
+56,Rubén Fernández Campos,Cadete B,2025-12-14,91,9,8
+56,Rubén Fernández Campos,Cadete B,2025-12-21,85,7,6
+56,Rubén Fernández Campos,Cadete B,2025-12-28,107,7,7
+56,Rubén Fernández Campos,Cadete B,2026-01-04,99,8,7
+56,Rubén Fernández Campos,Cadete B,2026-01-11,190,8,6
+56,Rubén Fernández Campos,Cadete B,2026-01-18,146,7,7
+56,Rubén Fernández Campos,Cadete B,2026-01-25,177,6,3
+56,Rubén Fernández Campos,Cadete B,2026-02-01,78,5,6
+56,Rubén Fernández Campos,Cadete B,2026-02-08,134,7,8
+56,Rubén Fernández Campos,Cadete B,2026-02-15,107,7,8
+56,Rubén Fernández Campos,Cadete B,2026-02-22,127,9,3
+57,Nicolás Campos Torres,Cadete B,2025-09-14,292,7,6
+57,Nicolás Campos Torres,Cadete B,2025-09-21,192,9,7
+57,Nicolás Campos Torres,Cadete B,2025-09-28,69,1,5
+57,Nicolás Campos Torres,Cadete B,2025-10-05,213,8,8
+57,Nicolás Campos Torres,Cadete B,2025-10-12,235,7,7
+57,Nicolás Campos Torres,Cadete B,2025-10-19,298,7,6
+57,Nicolás Campos Torres,Cadete B,2025-10-26,206,7,5
+57,Nicolás Campos Torres,Cadete B,2025-11-02,273,5,7
+57,Nicolás Campos Torres,Cadete B,2025-11-09,194,8,6
+57,Nicolás Campos Torres,Cadete B,2025-11-16,192,7,6
+57,Nicolás Campos Torres,Cadete B,2025-11-23,178,7,6
+57,Nicolás Campos Torres,Cadete B,2025-11-30,219,7,8
+57,Nicolás Campos Torres,Cadete B,2025-12-07,244,5,7
+57,Nicolás Campos Torres,Cadete B,2025-12-14,267,8,6
+57,Nicolás Campos Torres,Cadete B,2025-12-21,215,5,4
+57,Nicolás Campos Torres,Cadete B,2025-12-28,250,8,6
+57,Nicolás Campos Torres,Cadete B,2026-01-04,202,8,8
+57,Nicolás Campos Torres,Cadete B,2026-01-11,214,4,7
+57,Nicolás Campos Torres,Cadete B,2026-01-18,208,6,6
+57,Nicolás Campos Torres,Cadete B,2026-01-25,233,6,7
+57,Nicolás Campos Torres,Cadete B,2026-02-01,307,8,7
+57,Nicolás Campos Torres,Cadete B,2026-02-08,198,7,6
+57,Nicolás Campos Torres,Cadete B,2026-02-15,195,7,7
+57,Nicolás Campos Torres,Cadete B,2026-02-22,266,6,5
+58,Carlos Cabrera López,Cadete B,2025-09-14,127,5,6
+58,Carlos Cabrera López,Cadete B,2025-09-21,225,6,7
+58,Carlos Cabrera López,Cadete B,2025-09-28,196,6,6
+58,Carlos Cabrera López,Cadete B,2025-10-05,230,6,6
+58,Carlos Cabrera López,Cadete B,2025-10-12,241,6,7
+58,Carlos Cabrera López,Cadete B,2025-10-19,196,7,8
+58,Carlos Cabrera López,Cadete B,2025-10-26,218,8,7
+58,Carlos Cabrera López,Cadete B,2025-11-02,251,10,8
+58,Carlos Cabrera López,Cadete B,2025-11-09,218,8,5
+58,Carlos Cabrera López,Cadete B,2025-11-16,253,7,5
+58,Carlos Cabrera López,Cadete B,2025-11-23,225,6,5
+58,Carlos Cabrera López,Cadete B,2025-11-30,222,7,5
+58,Carlos Cabrera López,Cadete B,2025-12-07,322,8,6
+58,Carlos Cabrera López,Cadete B,2025-12-14,111,4,8
+58,Carlos Cabrera López,Cadete B,2025-12-21,290,6,8
+58,Carlos Cabrera López,Cadete B,2025-12-28,235,7,4
+58,Carlos Cabrera López,Cadete B,2026-01-04,209,8,7
+58,Carlos Cabrera López,Cadete B,2026-01-11,189,8,6
+58,Carlos Cabrera López,Cadete B,2026-01-18,236,6,6
+58,Carlos Cabrera López,Cadete B,2026-01-25,232,6,8
+58,Carlos Cabrera López,Cadete B,2026-02-01,234,8,5
+58,Carlos Cabrera López,Cadete B,2026-02-08,195,8,4
+58,Carlos Cabrera López,Cadete B,2026-02-15,235,7,6
+58,Carlos Cabrera López,Cadete B,2026-02-22,87,6,7
+59,Nicolás Ramos Ramos,Cadete B,2025-09-14,258,5,6
+59,Nicolás Ramos Ramos,Cadete B,2025-09-21,244,6,8
+59,Nicolás Ramos Ramos,Cadete B,2025-09-28,311,5,8
+59,Nicolás Ramos Ramos,Cadete B,2025-10-05,286,7,6
+59,Nicolás Ramos Ramos,Cadete B,2025-10-12,267,7,6
+59,Nicolás Ramos Ramos,Cadete B,2025-10-19,199,6,7
+59,Nicolás Ramos Ramos,Cadete B,2025-10-26,318,10,7
+59,Nicolás Ramos Ramos,Cadete B,2025-11-02,321,8,5
+59,Nicolás Ramos Ramos,Cadete B,2025-11-09,238,7,7
+59,Nicolás Ramos Ramos,Cadete B,2025-11-16,315,8,3
+59,Nicolás Ramos Ramos,Cadete B,2025-11-23,237,6,7
+59,Nicolás Ramos Ramos,Cadete B,2025-11-30,265,6,5
+59,Nicolás Ramos Ramos,Cadete B,2025-12-07,206,10,7
+59,Nicolás Ramos Ramos,Cadete B,2025-12-14,178,9,5
+59,Nicolás Ramos Ramos,Cadete B,2025-12-21,227,8,7
+59,Nicolás Ramos Ramos,Cadete B,2025-12-28,260,9,7
+59,Nicolás Ramos Ramos,Cadete B,2026-01-04,242,9,4
+59,Nicolás Ramos Ramos,Cadete B,2026-01-11,266,9,6
+59,Nicolás Ramos Ramos,Cadete B,2026-01-18,260,8,6
+59,Nicolás Ramos Ramos,Cadete B,2026-01-25,283,8,5
+59,Nicolás Ramos Ramos,Cadete B,2026-02-01,301,9,3
+59,Nicolás Ramos Ramos,Cadete B,2026-02-08,244,9,6
+59,Nicolás Ramos Ramos,Cadete B,2026-02-15,224,7,5
+59,Nicolás Ramos Ramos,Cadete B,2026-02-22,242,7,7
+60,Hugo Reyes León,Cadete B,2025-09-14,238,9,6
+60,Hugo Reyes León,Cadete B,2025-09-21,272,6,6
+60,Hugo Reyes León,Cadete B,2025-09-28,209,7,8
+60,Hugo Reyes León,Cadete B,2025-10-05,304,5,6
+60,Hugo Reyes León,Cadete B,2025-10-12,189,8,7
+60,Hugo Reyes León,Cadete B,2025-10-19,280,5,6
+60,Hugo Reyes León,Cadete B,2025-10-26,289,8,6
+60,Hugo Reyes León,Cadete B,2025-11-02,210,8,7
+60,Hugo Reyes León,Cadete B,2025-11-09,255,7,5
+60,Hugo Reyes León,Cadete B,2025-11-16,254,6,5
+60,Hugo Reyes León,Cadete B,2025-11-23,90,3,5
+60,Hugo Reyes León,Cadete B,2025-11-30,242,8,8
+60,Hugo Reyes León,Cadete B,2025-12-07,205,7,9
+60,Hugo Reyes León,Cadete B,2025-12-14,242,7,6
+60,Hugo Reyes León,Cadete B,2025-12-21,199,8,6
+60,Hugo Reyes León,Cadete B,2025-12-28,260,7,5
+60,Hugo Reyes León,Cadete B,2026-01-04,236,8,7
+60,Hugo Reyes León,Cadete B,2026-01-11,271,9,4
+60,Hugo Reyes León,Cadete B,2026-01-18,214,7,7
+60,Hugo Reyes León,Cadete B,2026-01-25,240,6,6
+60,Hugo Reyes León,Cadete B,2026-02-01,59,4,8
+60,Hugo Reyes León,Cadete B,2026-02-08,94,5,6
+60,Hugo Reyes León,Cadete B,2026-02-15,330,7,8
+60,Hugo Reyes León,Cadete B,2026-02-22,243,7,8
+61,Francisco Gómez Reyes,Cadete B,2025-09-14,222,7,9
+61,Francisco Gómez Reyes,Cadete B,2025-09-21,237,7,8
+61,Francisco Gómez Reyes,Cadete B,2025-09-28,224,7,8
+61,Francisco Gómez Reyes,Cadete B,2025-10-05,60,4,8
+61,Francisco Gómez Reyes,Cadete B,2025-10-12,280,5,7
+61,Francisco Gómez Reyes,Cadete B,2025-10-19,211,7,6
+61,Francisco Gómez Reyes,Cadete B,2025-10-26,203,8,6
+61,Francisco Gómez Reyes,Cadete B,2025-11-02,218,7,7
+61,Francisco Gómez Reyes,Cadete B,2025-11-09,262,8,5
+61,Francisco Gómez Reyes,Cadete B,2025-11-16,267,7,4
+61,Francisco Gómez Reyes,Cadete B,2025-11-23,272,6,7
+61,Francisco Gómez Reyes,Cadete B,2025-11-30,252,7,5
+61,Francisco Gómez Reyes,Cadete B,2025-12-07,217,8,6
+61,Francisco Gómez Reyes,Cadete B,2025-12-14,206,8,7
+61,Francisco Gómez Reyes,Cadete B,2025-12-21,327,6,7
+61,Francisco Gómez Reyes,Cadete B,2025-12-28,235,8,5
+61,Francisco Gómez Reyes,Cadete B,2026-01-04,249,9,5
+61,Francisco Gómez Reyes,Cadete B,2026-01-11,163,8,7
+61,Francisco Gómez Reyes,Cadete B,2026-01-18,280,7,8
+61,Francisco Gómez Reyes,Cadete B,2026-01-25,205,7,7
+61,Francisco Gómez Reyes,Cadete B,2026-02-01,269,8,4
+61,Francisco Gómez Reyes,Cadete B,2026-02-08,281,8,5
+61,Francisco Gómez Reyes,Cadete B,2026-02-15,84,4,6
+61,Francisco Gómez Reyes,Cadete B,2026-02-22,71,3,7
+62,Mario Bravo Fernández,Cadete B,2025-09-14,91,3,9
+62,Mario Bravo Fernández,Cadete B,2025-09-21,270,7,8
+62,Mario Bravo Fernández,Cadete B,2025-09-28,277,6,6
+62,Mario Bravo Fernández,Cadete B,2025-10-05,204,7,5
+62,Mario Bravo Fernández,Cadete B,2025-10-12,203,5,7
+62,Mario Bravo Fernández,Cadete B,2025-10-19,286,8,4
+62,Mario Bravo Fernández,Cadete B,2025-10-26,191,9,7
+62,Mario Bravo Fernández,Cadete B,2025-11-02,284,6,7
+62,Mario Bravo Fernández,Cadete B,2025-11-09,257,7,7
+62,Mario Bravo Fernández,Cadete B,2025-11-16,181,8,6
+62,Mario Bravo Fernández,Cadete B,2025-11-23,343,7,7
+62,Mario Bravo Fernández,Cadete B,2025-11-30,298,8,6
+62,Mario Bravo Fernández,Cadete B,2025-12-07,252,7,7
+62,Mario Bravo Fernández,Cadete B,2025-12-14,227,5,5
+62,Mario Bravo Fernández,Cadete B,2025-12-21,262,7,6
+62,Mario Bravo Fernández,Cadete B,2025-12-28,61,3,7
+62,Mario Bravo Fernández,Cadete B,2026-01-04,291,8,5
+62,Mario Bravo Fernández,Cadete B,2026-01-11,79,4,6
+62,Mario Bravo Fernández,Cadete B,2026-01-18,269,6,7
+62,Mario Bravo Fernández,Cadete B,2026-01-25,94,5,6
+62,Mario Bravo Fernández,Cadete B,2026-02-01,238,6,7
+62,Mario Bravo Fernández,Cadete B,2026-02-08,90,4,8
+62,Mario Bravo Fernández,Cadete B,2026-02-15,217,7,7
+62,Mario Bravo Fernández,Cadete B,2026-02-22,269,5,7
+63,Álvaro Gil Romero,Infantil A,2025-09-21,283,7,6
+63,Álvaro Gil Romero,Infantil A,2025-09-28,218,5,6
+63,Álvaro Gil Romero,Infantil A,2025-10-05,267,5,6
+63,Álvaro Gil Romero,Infantil A,2025-10-12,216,7,6
+63,Álvaro Gil Romero,Infantil A,2025-10-19,233,8,4
+63,Álvaro Gil Romero,Infantil A,2025-10-26,65,4,8
+63,Álvaro Gil Romero,Infantil A,2025-11-02,247,6,7
+63,Álvaro Gil Romero,Infantil A,2025-11-09,219,6,5
+63,Álvaro Gil Romero,Infantil A,2025-11-16,200,8,3
+63,Álvaro Gil Romero,Infantil A,2025-11-23,256,5,6
+63,Álvaro Gil Romero,Infantil A,2025-11-30,289,8,6
+63,Álvaro Gil Romero,Infantil A,2025-12-07,191,8,7
+63,Álvaro Gil Romero,Infantil A,2025-12-14,227,9,4
+63,Álvaro Gil Romero,Infantil A,2025-12-21,242,7,8
+63,Álvaro Gil Romero,Infantil A,2025-12-28,88,3,6
+63,Álvaro Gil Romero,Infantil A,2026-01-04,238,6,7
+63,Álvaro Gil Romero,Infantil A,2026-01-11,266,8,6
+63,Álvaro Gil Romero,Infantil A,2026-01-18,168,6,6
+63,Álvaro Gil Romero,Infantil A,2026-01-25,221,7,8
+63,Álvaro Gil Romero,Infantil A,2026-02-01,246,6,6
+63,Álvaro Gil Romero,Infantil A,2026-02-08,149,7,8
+63,Álvaro Gil Romero,Infantil A,2026-02-15,208,5,6
+64,José Muñoz Fernández,Infantil A,2025-09-21,221,7,4
+64,José Muñoz Fernández,Infantil A,2025-09-28,255,5,7
+64,José Muñoz Fernández,Infantil A,2025-10-05,238,6,7
+64,José Muñoz Fernández,Infantil A,2025-10-12,57,3,6
+64,José Muñoz Fernández,Infantil A,2025-10-19,74,5,8
+64,José Muñoz Fernández,Infantil A,2025-10-26,224,9,5
+64,José Muñoz Fernández,Infantil A,2025-11-02,181,6,6
+64,José Muñoz Fernández,Infantil A,2025-11-09,247,8,6
+64,José Muñoz Fernández,Infantil A,2025-11-16,80,4,6
+64,José Muñoz Fernández,Infantil A,2025-11-23,309,7,8
+64,José Muñoz Fernández,Infantil A,2025-11-30,246,6,6
+64,José Muñoz Fernández,Infantil A,2025-12-07,313,6,4
+64,José Muñoz Fernández,Infantil A,2025-12-14,183,8,7
+64,José Muñoz Fernández,Infantil A,2025-12-21,268,7,7
+64,José Muñoz Fernández,Infantil A,2025-12-28,305,7,6
+64,José Muñoz Fernández,Infantil A,2026-01-04,239,7,4
+64,José Muñoz Fernández,Infantil A,2026-01-11,232,7,8
+64,José Muñoz Fernández,Infantil A,2026-01-18,208,6,7
+64,José Muñoz Fernández,Infantil A,2026-01-25,278,7,8
+64,José Muñoz Fernández,Infantil A,2026-02-01,238,6,7
+64,José Muñoz Fernández,Infantil A,2026-02-08,256,8,6
+64,José Muñoz Fernández,Infantil A,2026-02-15,206,8,5
+65,Manuel Molina Vega,Infantil A,2025-09-21,253,8,7
+65,Manuel Molina Vega,Infantil A,2025-09-28,74,6,7
+65,Manuel Molina Vega,Infantil A,2025-10-05,264,8,6
+65,Manuel Molina Vega,Infantil A,2025-10-12,250,6,4
+65,Manuel Molina Vega,Infantil A,2025-10-19,62,3,7
+65,Manuel Molina Vega,Infantil A,2025-10-26,60,2,8
+65,Manuel Molina Vega,Infantil A,2025-11-02,255,5,6
+65,Manuel Molina Vega,Infantil A,2025-11-09,310,7,5
+65,Manuel Molina Vega,Infantil A,2025-11-16,204,5,7
+65,Manuel Molina Vega,Infantil A,2025-11-23,290,5,7
+65,Manuel Molina Vega,Infantil A,2025-11-30,106,4,7
+65,Manuel Molina Vega,Infantil A,2025-12-07,218,9,7
+65,Manuel Molina Vega,Infantil A,2025-12-14,229,10,7
+65,Manuel Molina Vega,Infantil A,2025-12-21,189,7,7
+65,Manuel Molina Vega,Infantil A,2025-12-28,269,6,7
+65,Manuel Molina Vega,Infantil A,2026-01-04,50,4,5
+65,Manuel Molina Vega,Infantil A,2026-01-11,240,6,6
+65,Manuel Molina Vega,Infantil A,2026-01-18,254,8,6
+65,Manuel Molina Vega,Infantil A,2026-01-25,221,5,6
+65,Manuel Molina Vega,Infantil A,2026-02-01,253,6,5
+65,Manuel Molina Vega,Infantil A,2026-02-08,262,4,5
+65,Manuel Molina Vega,Infantil A,2026-02-15,277,7,6
+66,Alejandro Reyes Vega,Infantil A,2025-09-21,183,7,6
+66,Alejandro Reyes Vega,Infantil A,2025-09-28,223,5,7
+66,Alejandro Reyes Vega,Infantil A,2025-10-05,285,8,7
+66,Alejandro Reyes Vega,Infantil A,2025-10-12,96,4,7
+66,Alejandro Reyes Vega,Infantil A,2025-10-19,249,7,5
+66,Alejandro Reyes Vega,Infantil A,2025-10-26,204,7,5
+66,Alejandro Reyes Vega,Infantil A,2025-11-02,158,6,8
+66,Alejandro Reyes Vega,Infantil A,2025-11-09,260,7,7
+66,Alejandro Reyes Vega,Infantil A,2025-11-16,236,6,8
+66,Alejandro Reyes Vega,Infantil A,2025-11-23,249,5,8
+66,Alejandro Reyes Vega,Infantil A,2025-11-30,293,6,8
+66,Alejandro Reyes Vega,Infantil A,2025-12-07,233,6,7
+66,Alejandro Reyes Vega,Infantil A,2025-12-14,260,5,7
+66,Alejandro Reyes Vega,Infantil A,2025-12-21,79,3,8
+66,Alejandro Reyes Vega,Infantil A,2025-12-28,174,6,7
+66,Alejandro Reyes Vega,Infantil A,2026-01-04,226,7,6
+66,Alejandro Reyes Vega,Infantil A,2026-01-11,222,6,8
+66,Alejandro Reyes Vega,Infantil A,2026-01-18,281,5,8
+66,Alejandro Reyes Vega,Infantil A,2026-01-25,234,7,6
+66,Alejandro Reyes Vega,Infantil A,2026-02-01,68,4,6
+66,Alejandro Reyes Vega,Infantil A,2026-02-08,220,7,8
+66,Alejandro Reyes Vega,Infantil A,2026-02-15,263,6,7
+67,Pedro Gómez Jiménez,Infantil A,2025-09-21,170,7,7
+67,Pedro Gómez Jiménez,Infantil A,2025-09-28,213,7,7
+67,Pedro Gómez Jiménez,Infantil A,2025-10-05,56,4,8
+67,Pedro Gómez Jiménez,Infantil A,2025-10-12,222,6,7
+67,Pedro Gómez Jiménez,Infantil A,2025-10-19,206,6,6
+67,Pedro Gómez Jiménez,Infantil A,2025-10-26,238,4,5
+67,Pedro Gómez Jiménez,Infantil A,2025-11-02,241,9,6
+67,Pedro Gómez Jiménez,Infantil A,2025-11-09,230,4,6
+67,Pedro Gómez Jiménez,Infantil A,2025-11-16,201,6,6
+67,Pedro Gómez Jiménez,Infantil A,2025-11-23,262,8,8
+67,Pedro Gómez Jiménez,Infantil A,2025-11-30,170,7,7
+67,Pedro Gómez Jiménez,Infantil A,2025-12-07,299,7,5
+67,Pedro Gómez Jiménez,Infantil A,2025-12-14,230,9,6
+67,Pedro Gómez Jiménez,Infantil A,2025-12-21,193,6,6
+67,Pedro Gómez Jiménez,Infantil A,2025-12-28,209,6,6
+67,Pedro Gómez Jiménez,Infantil A,2026-01-04,105,4,9
+67,Pedro Gómez Jiménez,Infantil A,2026-01-11,128,5,7
+67,Pedro Gómez Jiménez,Infantil A,2026-01-18,237,7,6
+67,Pedro Gómez Jiménez,Infantil A,2026-01-25,229,8,6
+67,Pedro Gómez Jiménez,Infantil A,2026-02-01,224,6,6
+67,Pedro Gómez Jiménez,Infantil A,2026-02-08,216,8,7
+67,Pedro Gómez Jiménez,Infantil A,2026-02-15,225,5,6
+68,Diego Jiménez Moreno,Infantil A,2025-09-21,199,8,6
+68,Diego Jiménez Moreno,Infantil A,2025-09-28,262,8,7
+68,Diego Jiménez Moreno,Infantil A,2025-10-05,205,6,7
+68,Diego Jiménez Moreno,Infantil A,2025-10-12,308,6,7
+68,Diego Jiménez Moreno,Infantil A,2025-10-19,209,9,6
+68,Diego Jiménez Moreno,Infantil A,2025-10-26,195,6,7
+68,Diego Jiménez Moreno,Infantil A,2025-11-02,266,7,5
+68,Diego Jiménez Moreno,Infantil A,2025-11-09,278,7,8
+68,Diego Jiménez Moreno,Infantil A,2025-11-16,232,7,5
+68,Diego Jiménez Moreno,Infantil A,2025-11-23,292,7,5
+68,Diego Jiménez Moreno,Infantil A,2025-11-30,49,6,6
+68,Diego Jiménez Moreno,Infantil A,2025-12-07,293,6,7
+68,Diego Jiménez Moreno,Infantil A,2025-12-14,114,3,7
+68,Diego Jiménez Moreno,Infantil A,2025-12-21,198,6,7
+68,Diego Jiménez Moreno,Infantil A,2025-12-28,223,7,8
+68,Diego Jiménez Moreno,Infantil A,2026-01-04,210,4,7
+68,Diego Jiménez Moreno,Infantil A,2026-01-11,205,7,4
+68,Diego Jiménez Moreno,Infantil A,2026-01-18,211,6,8
+68,Diego Jiménez Moreno,Infantil A,2026-01-25,262,7,5
+68,Diego Jiménez Moreno,Infantil A,2026-02-01,129,4,8
+68,Diego Jiménez Moreno,Infantil A,2026-02-08,273,9,7
+68,Diego Jiménez Moreno,Infantil A,2026-02-15,210,6,7
+69,Hugo Reyes Domínguez,Infantil A,2025-09-21,227,6,5
+69,Hugo Reyes Domínguez,Infantil A,2025-09-28,210,6,7
+69,Hugo Reyes Domínguez,Infantil A,2025-10-05,298,7,7
+69,Hugo Reyes Domínguez,Infantil A,2025-10-12,280,5,5
+69,Hugo Reyes Domínguez,Infantil A,2025-10-19,105,3,6
+69,Hugo Reyes Domínguez,Infantil A,2025-10-26,89,1,7
+69,Hugo Reyes Domínguez,Infantil A,2025-11-02,262,8,7
+69,Hugo Reyes Domínguez,Infantil A,2025-11-09,290,5,4
+69,Hugo Reyes Domínguez,Infantil A,2025-11-16,197,8,6
+69,Hugo Reyes Domínguez,Infantil A,2025-11-23,299,5,6
+69,Hugo Reyes Domínguez,Infantil A,2025-11-30,203,7,7
+69,Hugo Reyes Domínguez,Infantil A,2025-12-07,258,7,5
+69,Hugo Reyes Domínguez,Infantil A,2025-12-14,231,7,6
+69,Hugo Reyes Domínguez,Infantil A,2025-12-21,223,7,7
+69,Hugo Reyes Domínguez,Infantil A,2025-12-28,253,8,5
+69,Hugo Reyes Domínguez,Infantil A,2026-01-04,190,7,7
+69,Hugo Reyes Domínguez,Infantil A,2026-01-11,248,5,7
+69,Hugo Reyes Domínguez,Infantil A,2026-01-18,262,8,5
+69,Hugo Reyes Domínguez,Infantil A,2026-01-25,234,7,8
+69,Hugo Reyes Domínguez,Infantil A,2026-02-01,269,7,6
+69,Hugo Reyes Domínguez,Infantil A,2026-02-08,227,8,6
+69,Hugo Reyes Domínguez,Infantil A,2026-02-15,276,6,6
+70,Pedro Campos López,Infantil A,2025-09-21,234,6,7
+70,Pedro Campos López,Infantil A,2025-09-28,263,8,4
+70,Pedro Campos López,Infantil A,2025-10-05,110,2,8
+70,Pedro Campos López,Infantil A,2025-10-12,218,7,7
+70,Pedro Campos López,Infantil A,2025-10-19,250,5,6
+70,Pedro Campos López,Infantil A,2025-10-26,226,6,7
+70,Pedro Campos López,Infantil A,2025-11-02,239,6,9
+70,Pedro Campos López,Infantil A,2025-11-09,256,6,7
+70,Pedro Campos López,Infantil A,2025-11-16,217,6,4
+70,Pedro Campos López,Infantil A,2025-11-23,191,6,6
+70,Pedro Campos López,Infantil A,2025-11-30,260,6,5
+70,Pedro Campos López,Infantil A,2025-12-07,240,8,5
+70,Pedro Campos López,Infantil A,2025-12-14,292,7,3
+70,Pedro Campos López,Infantil A,2025-12-21,81,4,7
+70,Pedro Campos López,Infantil A,2025-12-28,273,7,6
+70,Pedro Campos López,Infantil A,2026-01-04,239,8,8
+70,Pedro Campos López,Infantil A,2026-01-11,224,6,7
+70,Pedro Campos López,Infantil A,2026-01-18,268,7,5
+70,Pedro Campos López,Infantil A,2026-01-25,248,7,6
+70,Pedro Campos López,Infantil A,2026-02-01,237,7,7
+70,Pedro Campos López,Infantil A,2026-02-08,195,7,5
+70,Pedro Campos López,Infantil A,2026-02-15,269,6,7
+71,Pablo García Navarro,Infantil A,2025-09-21,211,8,4
+71,Pablo García Navarro,Infantil A,2025-09-28,226,7,9
+71,Pablo García Navarro,Infantil A,2025-10-05,239,8,3
+71,Pablo García Navarro,Infantil A,2025-10-12,250,8,6
+71,Pablo García Navarro,Infantil A,2025-10-19,275,8,5
+71,Pablo García Navarro,Infantil A,2025-10-26,327,7,5
+71,Pablo García Navarro,Infantil A,2025-11-02,196,7,7
+71,Pablo García Navarro,Infantil A,2025-11-09,87,1,4
+71,Pablo García Navarro,Infantil A,2025-11-16,176,8,6
+71,Pablo García Navarro,Infantil A,2025-11-23,221,6,7
+71,Pablo García Navarro,Infantil A,2025-11-30,94,2,5
+71,Pablo García Navarro,Infantil A,2025-12-07,221,7,6
+71,Pablo García Navarro,Infantil A,2025-12-14,234,6,5
+71,Pablo García Navarro,Infantil A,2025-12-21,198,6,7
+71,Pablo García Navarro,Infantil A,2025-12-28,221,6,5
+71,Pablo García Navarro,Infantil A,2026-01-04,275,6,7
+71,Pablo García Navarro,Infantil A,2026-01-11,191,7,7
+71,Pablo García Navarro,Infantil A,2026-01-18,301,7,4
+71,Pablo García Navarro,Infantil A,2026-01-25,216,7,8
+71,Pablo García Navarro,Infantil A,2026-02-01,211,7,6
+71,Pablo García Navarro,Infantil A,2026-02-08,250,7,7
+71,Pablo García Navarro,Infantil A,2026-02-15,212,6,7
+72,Andrés Molina Gil,Infantil A,2025-09-21,252,6,7
+72,Andrés Molina Gil,Infantil A,2025-09-28,267,6,6
+72,Andrés Molina Gil,Infantil A,2025-10-05,245,6,6
+72,Andrés Molina Gil,Infantil A,2025-10-12,160,8,7
+72,Andrés Molina Gil,Infantil A,2025-10-19,259,5,7
+72,Andrés Molina Gil,Infantil A,2025-10-26,207,6,6
+72,Andrés Molina Gil,Infantil A,2025-11-02,257,7,7
+72,Andrés Molina Gil,Infantil A,2025-11-09,164,8,4
+72,Andrés Molina Gil,Infantil A,2025-11-16,198,6,7
+72,Andrés Molina Gil,Infantil A,2025-11-23,269,9,5
+72,Andrés Molina Gil,Infantil A,2025-11-30,231,5,7
+72,Andrés Molina Gil,Infantil A,2025-12-07,332,6,5
+72,Andrés Molina Gil,Infantil A,2025-12-14,169,5,6
+72,Andrés Molina Gil,Infantil A,2025-12-21,217,9,7
+72,Andrés Molina Gil,Infantil A,2025-12-28,98,2,6
+72,Andrés Molina Gil,Infantil A,2026-01-04,243,6,7
+72,Andrés Molina Gil,Infantil A,2026-01-11,246,4,8
+72,Andrés Molina Gil,Infantil A,2026-01-18,210,6,8
+72,Andrés Molina Gil,Infantil A,2026-01-25,230,7,7
+72,Andrés Molina Gil,Infantil A,2026-02-01,87,3,5
+72,Andrés Molina Gil,Infantil A,2026-02-08,263,5,8
+72,Andrés Molina Gil,Infantil A,2026-02-15,101,4,7
+73,Alejandro Ruiz Fernández,Infantil A,2025-09-21,208,6,6
+73,Alejandro Ruiz Fernández,Infantil A,2025-09-28,216,5,7
+73,Alejandro Ruiz Fernández,Infantil A,2025-10-05,227,6,7
+73,Alejandro Ruiz Fernández,Infantil A,2025-10-12,235,8,5
+73,Alejandro Ruiz Fernández,Infantil A,2025-10-19,234,8,8
+73,Alejandro Ruiz Fernández,Infantil A,2025-10-26,246,9,7
+73,Alejandro Ruiz Fernández,Infantil A,2025-11-02,249,6,4
+73,Alejandro Ruiz Fernández,Infantil A,2025-11-09,199,7,7
+73,Alejandro Ruiz Fernández,Infantil A,2025-11-16,192,7,8
+73,Alejandro Ruiz Fernández,Infantil A,2025-11-23,230,6,6
+73,Alejandro Ruiz Fernández,Infantil A,2025-11-30,67,4,7
+73,Alejandro Ruiz Fernández,Infantil A,2025-12-07,249,5,5
+73,Alejandro Ruiz Fernández,Infantil A,2025-12-14,217,7,7
+73,Alejandro Ruiz Fernández,Infantil A,2025-12-21,70,5,7
+73,Alejandro Ruiz Fernández,Infantil A,2025-12-28,225,5,8
+73,Alejandro Ruiz Fernández,Infantil A,2026-01-04,194,6,8
+73,Alejandro Ruiz Fernández,Infantil A,2026-01-11,181,8,8
+73,Alejandro Ruiz Fernández,Infantil A,2026-01-18,279,7,5
+73,Alejandro Ruiz Fernández,Infantil A,2026-01-25,214,5,7
+73,Alejandro Ruiz Fernández,Infantil A,2026-02-01,250,7,4
+73,Alejandro Ruiz Fernández,Infantil A,2026-02-08,74,4,6
+73,Alejandro Ruiz Fernández,Infantil A,2026-02-15,221,6,7
+74,Pablo Vega Muñoz,Infantil A,2025-09-21,253,6,7
+74,Pablo Vega Muñoz,Infantil A,2025-09-28,238,6,6
+74,Pablo Vega Muñoz,Infantil A,2025-10-05,232,5,7
+74,Pablo Vega Muñoz,Infantil A,2025-10-12,234,6,7
+74,Pablo Vega Muñoz,Infantil A,2025-10-19,297,7,6
+74,Pablo Vega Muñoz,Infantil A,2025-10-26,257,6,6
+74,Pablo Vega Muñoz,Infantil A,2025-11-02,94,3,6
+74,Pablo Vega Muñoz,Infantil A,2025-11-09,226,8,6
+74,Pablo Vega Muñoz,Infantil A,2025-11-16,213,9,6
+74,Pablo Vega Muñoz,Infantil A,2025-11-23,221,6,7
+74,Pablo Vega Muñoz,Infantil A,2025-11-30,215,6,6
+74,Pablo Vega Muñoz,Infantil A,2025-12-07,220,5,9
+74,Pablo Vega Muñoz,Infantil A,2025-12-14,261,8,7
+74,Pablo Vega Muñoz,Infantil A,2025-12-21,253,8,6
+74,Pablo Vega Muñoz,Infantil A,2025-12-28,208,8,9
+74,Pablo Vega Muñoz,Infantil A,2026-01-04,219,6,8
+74,Pablo Vega Muñoz,Infantil A,2026-01-11,223,6,8
+74,Pablo Vega Muñoz,Infantil A,2026-01-18,132,3,7
+74,Pablo Vega Muñoz,Infantil A,2026-01-25,287,7,3
+74,Pablo Vega Muñoz,Infantil A,2026-02-01,241,5,6
+74,Pablo Vega Muñoz,Infantil A,2026-02-08,234,6,8
+74,Pablo Vega Muñoz,Infantil A,2026-02-15,224,8,8
+75,Diego López Moreno,Infantil A,2025-09-21,84,1,7
+75,Diego López Moreno,Infantil A,2025-09-28,66,5,7
+75,Diego López Moreno,Infantil A,2025-10-05,314,7,4
+75,Diego López Moreno,Infantil A,2025-10-12,280,7,6
+75,Diego López Moreno,Infantil A,2025-10-19,268,6,8
+75,Diego López Moreno,Infantil A,2025-10-26,251,6,9
+75,Diego López Moreno,Infantil A,2025-11-02,236,8,8
+75,Diego López Moreno,Infantil A,2025-11-09,236,6,5
+75,Diego López Moreno,Infantil A,2025-11-16,236,9,6
+75,Diego López Moreno,Infantil A,2025-11-23,293,7,6
+75,Diego López Moreno,Infantil A,2025-11-30,269,7,4
+75,Diego López Moreno,Infantil A,2025-12-07,209,7,7
+75,Diego López Moreno,Infantil A,2025-12-14,173,7,7
+75,Diego López Moreno,Infantil A,2025-12-21,244,8,7
+75,Diego López Moreno,Infantil A,2025-12-28,205,7,8
+75,Diego López Moreno,Infantil A,2026-01-04,254,10,7
+75,Diego López Moreno,Infantil A,2026-01-11,255,9,5
+75,Diego López Moreno,Infantil A,2026-01-18,80,4,6
+75,Diego López Moreno,Infantil A,2026-01-25,235,7,8
+75,Diego López Moreno,Infantil A,2026-02-01,290,6,5
+75,Diego López Moreno,Infantil A,2026-02-08,289,6,6
+75,Diego López Moreno,Infantil A,2026-02-15,290,8,4
+76,Hugo Reyes Torres,Infantil A,2025-09-21,243,6,6
+76,Hugo Reyes Torres,Infantil A,2025-09-28,249,4,6
+76,Hugo Reyes Torres,Infantil A,2025-10-05,250,9,6
+76,Hugo Reyes Torres,Infantil A,2025-10-12,294,5,9
+76,Hugo Reyes Torres,Infantil A,2025-10-19,240,7,7
+76,Hugo Reyes Torres,Infantil A,2025-10-26,248,6,8
+76,Hugo Reyes Torres,Infantil A,2025-11-02,240,5,6
+76,Hugo Reyes Torres,Infantil A,2025-11-09,286,7,5
+76,Hugo Reyes Torres,Infantil A,2025-11-16,127,4,5
+76,Hugo Reyes Torres,Infantil A,2025-11-23,226,7,7
+76,Hugo Reyes Torres,Infantil A,2025-11-30,78,4,8
+76,Hugo Reyes Torres,Infantil A,2025-12-07,296,9,7
+76,Hugo Reyes Torres,Infantil A,2025-12-14,299,7,6
+76,Hugo Reyes Torres,Infantil A,2025-12-21,255,10,6
+76,Hugo Reyes Torres,Infantil A,2025-12-28,233,7,4
+76,Hugo Reyes Torres,Infantil A,2026-01-04,275,5,6
+76,Hugo Reyes Torres,Infantil A,2026-01-11,252,4,7
+76,Hugo Reyes Torres,Infantil A,2026-01-18,227,8,5
+76,Hugo Reyes Torres,Infantil A,2026-01-25,244,7,7
+76,Hugo Reyes Torres,Infantil A,2026-02-01,277,7,6
+76,Hugo Reyes Torres,Infantil A,2026-02-08,81,2,7
+76,Hugo Reyes Torres,Infantil A,2026-02-15,101,3,6
+77,Ismael Gil Campos,Infantil A,2025-09-21,247,6,6
+77,Ismael Gil Campos,Infantil A,2025-09-28,262,6,6
+77,Ismael Gil Campos,Infantil A,2025-10-05,285,5,5
+77,Ismael Gil Campos,Infantil A,2025-10-12,261,6,6
+77,Ismael Gil Campos,Infantil A,2025-10-19,273,7,5
+77,Ismael Gil Campos,Infantil A,2025-10-26,244,5,7
+77,Ismael Gil Campos,Infantil A,2025-11-02,298,6,7
+77,Ismael Gil Campos,Infantil A,2025-11-09,265,7,6
+77,Ismael Gil Campos,Infantil A,2025-11-16,275,7,7
+77,Ismael Gil Campos,Infantil A,2025-11-23,258,7,6
+77,Ismael Gil Campos,Infantil A,2025-11-30,211,8,6
+77,Ismael Gil Campos,Infantil A,2025-12-07,251,7,7
+77,Ismael Gil Campos,Infantil A,2025-12-14,175,8,7
+77,Ismael Gil Campos,Infantil A,2025-12-21,100,3,8
+77,Ismael Gil Campos,Infantil A,2025-12-28,195,7,7
+77,Ismael Gil Campos,Infantil A,2026-01-04,183,7,6
+77,Ismael Gil Campos,Infantil A,2026-01-11,275,9,5
+77,Ismael Gil Campos,Infantil A,2026-01-18,92,3,9
+77,Ismael Gil Campos,Infantil A,2026-01-25,71,3,7
+77,Ismael Gil Campos,Infantil A,2026-02-01,264,7,6
+77,Ismael Gil Campos,Infantil A,2026-02-08,235,8,7
+77,Ismael Gil Campos,Infantil A,2026-02-15,254,6,5
+78,Lucas Sánchez Serrano,Infantil A,2025-09-21,217,6,6
+78,Lucas Sánchez Serrano,Infantil A,2025-09-28,217,5,6
+78,Lucas Sánchez Serrano,Infantil A,2025-10-05,200,5,7
+78,Lucas Sánchez Serrano,Infantil A,2025-10-12,148,7,6
+78,Lucas Sánchez Serrano,Infantil A,2025-10-19,167,6,5
+78,Lucas Sánchez Serrano,Infantil A,2025-10-26,252,7,8
+78,Lucas Sánchez Serrano,Infantil A,2025-11-02,326,7,6
+78,Lucas Sánchez Serrano,Infantil A,2025-11-09,260,6,10
+78,Lucas Sánchez Serrano,Infantil A,2025-11-16,68,4,7
+78,Lucas Sánchez Serrano,Infantil A,2025-11-23,222,7,6
+78,Lucas Sánchez Serrano,Infantil A,2025-11-30,78,2,6
+78,Lucas Sánchez Serrano,Infantil A,2025-12-07,244,6,6
+78,Lucas Sánchez Serrano,Infantil A,2025-12-14,46,5,8
+78,Lucas Sánchez Serrano,Infantil A,2025-12-21,235,7,6
+78,Lucas Sánchez Serrano,Infantil A,2025-12-28,219,7,7
+78,Lucas Sánchez Serrano,Infantil A,2026-01-04,215,7,8
+78,Lucas Sánchez Serrano,Infantil A,2026-01-11,40,3,6
+78,Lucas Sánchez Serrano,Infantil A,2026-01-18,212,7,7
+78,Lucas Sánchez Serrano,Infantil A,2026-01-25,208,5,7
+78,Lucas Sánchez Serrano,Infantil A,2026-02-01,287,7,7
+78,Lucas Sánchez Serrano,Infantil A,2026-02-08,188,4,4
+78,Lucas Sánchez Serrano,Infantil A,2026-02-15,240,7,6
+79,Manuel Calero Navarro,Infantil A,2025-09-21,173,6,7
+79,Manuel Calero Navarro,Infantil A,2025-09-28,79,5,6
+79,Manuel Calero Navarro,Infantil A,2025-10-05,196,7,7
+79,Manuel Calero Navarro,Infantil A,2025-10-12,131,7,7
+79,Manuel Calero Navarro,Infantil A,2025-10-19,130,6,8
+79,Manuel Calero Navarro,Infantil A,2025-10-26,142,6,9
+79,Manuel Calero Navarro,Infantil A,2025-11-02,116,6,8
+79,Manuel Calero Navarro,Infantil A,2025-11-09,169,7,6
+79,Manuel Calero Navarro,Infantil A,2025-11-16,98,3,7
+79,Manuel Calero Navarro,Infantil A,2025-11-23,135,8,8
+79,Manuel Calero Navarro,Infantil A,2025-11-30,121,8,6
+79,Manuel Calero Navarro,Infantil A,2025-12-07,139,5,5
+79,Manuel Calero Navarro,Infantil A,2025-12-14,123,7,7
+79,Manuel Calero Navarro,Infantil A,2025-12-21,40,5,7
+79,Manuel Calero Navarro,Infantil A,2025-12-28,147,6,8
+79,Manuel Calero Navarro,Infantil A,2026-01-04,101,2,7
+79,Manuel Calero Navarro,Infantil A,2026-01-11,54,5,8
+79,Manuel Calero Navarro,Infantil A,2026-01-18,83,4,5
+79,Manuel Calero Navarro,Infantil A,2026-01-25,129,7,7
+79,Manuel Calero Navarro,Infantil A,2026-02-01,141,6,6
+79,Manuel Calero Navarro,Infantil A,2026-02-08,136,8,5
+79,Manuel Calero Navarro,Infantil A,2026-02-15,111,8,7
+80,Manuel Serrano León,Infantil A,2025-09-21,284,9,5
+80,Manuel Serrano León,Infantil A,2025-09-28,224,7,5
+80,Manuel Serrano León,Infantil A,2025-10-05,234,8,7
+80,Manuel Serrano León,Infantil A,2025-10-12,268,8,5
+80,Manuel Serrano León,Infantil A,2025-10-19,75,4,8
+80,Manuel Serrano León,Infantil A,2025-10-26,226,7,7
+80,Manuel Serrano León,Infantil A,2025-11-02,233,7,5
+80,Manuel Serrano León,Infantil A,2025-11-09,279,6,7
+80,Manuel Serrano León,Infantil A,2025-11-16,264,7,8
+80,Manuel Serrano León,Infantil A,2025-11-23,269,7,9
+80,Manuel Serrano León,Infantil A,2025-11-30,299,6,7
+80,Manuel Serrano León,Infantil A,2025-12-07,188,7,5
+80,Manuel Serrano León,Infantil A,2025-12-14,329,7,6
+80,Manuel Serrano León,Infantil A,2025-12-21,202,7,7
+80,Manuel Serrano León,Infantil A,2025-12-28,222,9,4
+80,Manuel Serrano León,Infantil A,2026-01-04,255,8,4
+80,Manuel Serrano León,Infantil A,2026-01-11,271,6,8
+80,Manuel Serrano León,Infantil A,2026-01-18,281,8,5
+80,Manuel Serrano León,Infantil A,2026-01-25,300,9,3
+80,Manuel Serrano León,Infantil A,2026-02-01,268,7,6
+80,Manuel Serrano León,Infantil A,2026-02-08,266,8,7
+80,Manuel Serrano León,Infantil A,2026-02-15,95,4,9
+81,Lucas Ortega Torres,Infantil B,2025-09-21,166,7,7
+81,Lucas Ortega Torres,Infantil B,2025-09-28,129,7,7
+81,Lucas Ortega Torres,Infantil B,2025-10-05,142,6,7
+81,Lucas Ortega Torres,Infantil B,2025-10-12,154,7,6
+81,Lucas Ortega Torres,Infantil B,2025-10-19,203,8,7
+81,Lucas Ortega Torres,Infantil B,2025-10-26,154,5,7
+81,Lucas Ortega Torres,Infantil B,2025-11-02,238,7,7
+81,Lucas Ortega Torres,Infantil B,2025-11-09,237,6,6
+81,Lucas Ortega Torres,Infantil B,2025-11-16,80,2,8
+81,Lucas Ortega Torres,Infantil B,2025-11-23,98,7,6
+81,Lucas Ortega Torres,Infantil B,2025-11-30,122,1,7
+81,Lucas Ortega Torres,Infantil B,2025-12-07,61,2,8
+81,Lucas Ortega Torres,Infantil B,2025-12-14,91,5,7
+81,Lucas Ortega Torres,Infantil B,2025-12-21,94,3,7
+81,Lucas Ortega Torres,Infantil B,2025-12-28,187,8,5
+81,Lucas Ortega Torres,Infantil B,2026-01-04,131,8,7
+81,Lucas Ortega Torres,Infantil B,2026-01-11,152,8,6
+81,Lucas Ortega Torres,Infantil B,2026-01-18,145,7,8
+81,Lucas Ortega Torres,Infantil B,2026-01-25,116,4,7
+81,Lucas Ortega Torres,Infantil B,2026-02-01,133,6,7
+81,Lucas Ortega Torres,Infantil B,2026-02-08,133,8,9
+81,Lucas Ortega Torres,Infantil B,2026-02-15,187,6,6
+82,Adrián Vega Serrano,Infantil B,2025-09-21,238,8,9
+82,Adrián Vega Serrano,Infantil B,2025-09-28,216,6,7
+82,Adrián Vega Serrano,Infantil B,2025-10-05,250,8,5
+82,Adrián Vega Serrano,Infantil B,2025-10-12,245,7,6
+82,Adrián Vega Serrano,Infantil B,2025-10-19,228,9,5
+82,Adrián Vega Serrano,Infantil B,2025-10-26,325,7,6
+82,Adrián Vega Serrano,Infantil B,2025-11-02,245,5,8
+82,Adrián Vega Serrano,Infantil B,2025-11-09,258,6,5
+82,Adrián Vega Serrano,Infantil B,2025-11-16,258,8,4
+82,Adrián Vega Serrano,Infantil B,2025-11-23,293,6,4
+82,Adrián Vega Serrano,Infantil B,2025-11-30,263,5,6
+82,Adrián Vega Serrano,Infantil B,2025-12-07,293,6,7
+82,Adrián Vega Serrano,Infantil B,2025-12-14,241,7,7
+82,Adrián Vega Serrano,Infantil B,2025-12-21,250,9,5
+82,Adrián Vega Serrano,Infantil B,2025-12-28,239,8,5
+82,Adrián Vega Serrano,Infantil B,2026-01-04,100,3,5
+82,Adrián Vega Serrano,Infantil B,2026-01-11,278,7,7
+82,Adrián Vega Serrano,Infantil B,2026-01-18,260,7,6
+82,Adrián Vega Serrano,Infantil B,2026-01-25,268,9,5
+82,Adrián Vega Serrano,Infantil B,2026-02-01,299,6,7
+82,Adrián Vega Serrano,Infantil B,2026-02-08,260,9,5
+82,Adrián Vega Serrano,Infantil B,2026-02-15,94,4,7
+83,Nicolás Romero Castro,Infantil B,2025-09-21,173,8,5
+83,Nicolás Romero Castro,Infantil B,2025-09-28,72,4,7
+83,Nicolás Romero Castro,Infantil B,2025-10-05,104,7,7
+83,Nicolás Romero Castro,Infantil B,2025-10-12,93,5,4
+83,Nicolás Romero Castro,Infantil B,2025-10-19,187,6,7
+83,Nicolás Romero Castro,Infantil B,2025-10-26,75,5,8
+83,Nicolás Romero Castro,Infantil B,2025-11-02,114,3,5
+83,Nicolás Romero Castro,Infantil B,2025-11-09,161,8,8
+83,Nicolás Romero Castro,Infantil B,2025-11-16,179,5,6
+83,Nicolás Romero Castro,Infantil B,2025-11-23,145,7,8
+83,Nicolás Romero Castro,Infantil B,2025-11-30,124,7,8
+83,Nicolás Romero Castro,Infantil B,2025-12-07,157,7,7
+83,Nicolás Romero Castro,Infantil B,2025-12-14,135,6,6
+83,Nicolás Romero Castro,Infantil B,2025-12-21,54,4,7
+83,Nicolás Romero Castro,Infantil B,2025-12-28,98,8,6
+83,Nicolás Romero Castro,Infantil B,2026-01-04,80,5,9
+83,Nicolás Romero Castro,Infantil B,2026-01-11,185,8,6
+83,Nicolás Romero Castro,Infantil B,2026-01-18,146,8,6
+83,Nicolás Romero Castro,Infantil B,2026-01-25,138,7,7
+83,Nicolás Romero Castro,Infantil B,2026-02-01,134,9,6
+83,Nicolás Romero Castro,Infantil B,2026-02-08,162,7,5
+83,Nicolás Romero Castro,Infantil B,2026-02-15,130,5,6
+84,Ismael Jiménez Muñoz,Infantil B,2025-09-21,229,7,7
+84,Ismael Jiménez Muñoz,Infantil B,2025-09-28,290,5,7
+84,Ismael Jiménez Muñoz,Infantil B,2025-10-05,122,6,6
+84,Ismael Jiménez Muñoz,Infantil B,2025-10-12,161,4,7
+84,Ismael Jiménez Muñoz,Infantil B,2025-10-19,251,7,6
+84,Ismael Jiménez Muñoz,Infantil B,2025-10-26,192,8,7
+84,Ismael Jiménez Muñoz,Infantil B,2025-11-02,294,6,7
+84,Ismael Jiménez Muñoz,Infantil B,2025-11-09,237,6,7
+84,Ismael Jiménez Muñoz,Infantil B,2025-11-16,181,5,7
+84,Ismael Jiménez Muñoz,Infantil B,2025-11-23,246,9,7
+84,Ismael Jiménez Muñoz,Infantil B,2025-11-30,290,6,6
+84,Ismael Jiménez Muñoz,Infantil B,2025-12-07,77,5,5
+84,Ismael Jiménez Muñoz,Infantil B,2025-12-14,220,8,7
+84,Ismael Jiménez Muñoz,Infantil B,2025-12-21,237,8,7
+84,Ismael Jiménez Muñoz,Infantil B,2025-12-28,87,3,7
+84,Ismael Jiménez Muñoz,Infantil B,2026-01-04,227,7,5
+84,Ismael Jiménez Muñoz,Infantil B,2026-01-11,226,8,7
+84,Ismael Jiménez Muñoz,Infantil B,2026-01-18,247,6,6
+84,Ismael Jiménez Muñoz,Infantil B,2026-01-25,257,8,6
+84,Ismael Jiménez Muñoz,Infantil B,2026-02-01,221,8,7
+84,Ismael Jiménez Muñoz,Infantil B,2026-02-08,218,8,7
+84,Ismael Jiménez Muñoz,Infantil B,2026-02-15,246,5,7
+85,Mario García Ruiz,Infantil B,2025-09-21,234,7,7
+85,Mario García Ruiz,Infantil B,2025-09-28,246,7,7
+85,Mario García Ruiz,Infantil B,2025-10-05,202,7,7
+85,Mario García Ruiz,Infantil B,2025-10-12,241,7,6
+85,Mario García Ruiz,Infantil B,2025-10-19,234,9,5
+85,Mario García Ruiz,Infantil B,2025-10-26,234,7,7
+85,Mario García Ruiz,Infantil B,2025-11-02,206,8,7
+85,Mario García Ruiz,Infantil B,2025-11-09,192,9,6
+85,Mario García Ruiz,Infantil B,2025-11-16,238,8,6
+85,Mario García Ruiz,Infantil B,2025-11-23,251,6,6
+85,Mario García Ruiz,Infantil B,2025-11-30,218,8,7
+85,Mario García Ruiz,Infantil B,2025-12-07,257,9,4
+85,Mario García Ruiz,Infantil B,2025-12-14,263,9,5
+85,Mario García Ruiz,Infantil B,2025-12-21,217,7,7
+85,Mario García Ruiz,Infantil B,2025-12-28,282,8,6
+85,Mario García Ruiz,Infantil B,2026-01-04,211,6,6
+85,Mario García Ruiz,Infantil B,2026-01-11,209,6,6
+85,Mario García Ruiz,Infantil B,2026-01-18,206,8,4
+85,Mario García Ruiz,Infantil B,2026-01-25,163,7,9
+85,Mario García Ruiz,Infantil B,2026-02-01,265,9,7
+85,Mario García Ruiz,Infantil B,2026-02-08,263,8,8
+85,Mario García Ruiz,Infantil B,2026-02-15,251,8,7
+86,Pablo Ruiz Cabrera,Infantil B,2025-09-21,332,8,6
+86,Pablo Ruiz Cabrera,Infantil B,2025-09-28,267,7,5
+86,Pablo Ruiz Cabrera,Infantil B,2025-10-05,244,9,6
+86,Pablo Ruiz Cabrera,Infantil B,2025-10-12,229,9,6
+86,Pablo Ruiz Cabrera,Infantil B,2025-10-19,277,9,7
+86,Pablo Ruiz Cabrera,Infantil B,2025-10-26,207,7,6
+86,Pablo Ruiz Cabrera,Infantil B,2025-11-02,245,9,5
+86,Pablo Ruiz Cabrera,Infantil B,2025-11-09,273,7,3
+86,Pablo Ruiz Cabrera,Infantil B,2025-11-16,221,8,8
+86,Pablo Ruiz Cabrera,Infantil B,2025-11-23,288,9,3
+86,Pablo Ruiz Cabrera,Infantil B,2025-11-30,223,6,7
+86,Pablo Ruiz Cabrera,Infantil B,2025-12-07,232,10,6
+86,Pablo Ruiz Cabrera,Infantil B,2025-12-14,90,3,6
+86,Pablo Ruiz Cabrera,Infantil B,2025-12-21,243,7,6
+86,Pablo Ruiz Cabrera,Infantil B,2025-12-28,311,9,5
+86,Pablo Ruiz Cabrera,Infantil B,2026-01-04,99,3,7
+86,Pablo Ruiz Cabrera,Infantil B,2026-01-11,207,7,7
+86,Pablo Ruiz Cabrera,Infantil B,2026-01-18,179,7,5
+86,Pablo Ruiz Cabrera,Infantil B,2026-01-25,233,7,4
+86,Pablo Ruiz Cabrera,Infantil B,2026-02-01,76,3,7
+86,Pablo Ruiz Cabrera,Infantil B,2026-02-08,235,7,6
+86,Pablo Ruiz Cabrera,Infantil B,2026-02-15,247,9,6
+87,Juan Cabrera Herrera,Infantil B,2025-09-21,278,6,6
+87,Juan Cabrera Herrera,Infantil B,2025-09-28,89,4,5
+87,Juan Cabrera Herrera,Infantil B,2025-10-05,214,8,7
+87,Juan Cabrera Herrera,Infantil B,2025-10-12,282,7,8
+87,Juan Cabrera Herrera,Infantil B,2025-10-19,212,8,8
+87,Juan Cabrera Herrera,Infantil B,2025-10-26,243,7,8
+87,Juan Cabrera Herrera,Infantil B,2025-11-02,290,7,7
+87,Juan Cabrera Herrera,Infantil B,2025-11-09,124,4,6
+87,Juan Cabrera Herrera,Infantil B,2025-11-16,52,5,8
+87,Juan Cabrera Herrera,Infantil B,2025-11-23,237,8,8
+87,Juan Cabrera Herrera,Infantil B,2025-11-30,269,6,6
+87,Juan Cabrera Herrera,Infantil B,2025-12-07,67,4,6
+87,Juan Cabrera Herrera,Infantil B,2025-12-14,197,6,5
+87,Juan Cabrera Herrera,Infantil B,2025-12-21,223,7,8
+87,Juan Cabrera Herrera,Infantil B,2025-12-28,284,5,7
+87,Juan Cabrera Herrera,Infantil B,2026-01-04,219,7,6
+87,Juan Cabrera Herrera,Infantil B,2026-01-11,230,6,5
+87,Juan Cabrera Herrera,Infantil B,2026-01-18,231,8,8
+87,Juan Cabrera Herrera,Infantil B,2026-01-25,272,6,8
+87,Juan Cabrera Herrera,Infantil B,2026-02-01,240,6,6
+87,Juan Cabrera Herrera,Infantil B,2026-02-08,287,7,7
+87,Juan Cabrera Herrera,Infantil B,2026-02-15,89,1,7
+88,Sergio López León,Infantil B,2025-09-21,248,7,6
+88,Sergio López León,Infantil B,2025-09-28,264,5,6
+88,Sergio López León,Infantil B,2025-10-05,205,7,8
+88,Sergio López León,Infantil B,2025-10-12,204,8,6
+88,Sergio López León,Infantil B,2025-10-19,281,7,8
+88,Sergio López León,Infantil B,2025-10-26,262,8,6
+88,Sergio López León,Infantil B,2025-11-02,267,6,8
+88,Sergio López León,Infantil B,2025-11-09,184,8,9
+88,Sergio López León,Infantil B,2025-11-16,259,8,6
+88,Sergio López León,Infantil B,2025-11-23,246,9,6
+88,Sergio López León,Infantil B,2025-11-30,266,5,4
+88,Sergio López León,Infantil B,2025-12-07,289,8,4
+88,Sergio López León,Infantil B,2025-12-14,98,4,7
+88,Sergio López León,Infantil B,2025-12-21,278,8,5
+88,Sergio López León,Infantil B,2025-12-28,229,7,5
+88,Sergio López León,Infantil B,2026-01-04,272,7,5
+88,Sergio López León,Infantil B,2026-01-11,281,8,5
+88,Sergio López León,Infantil B,2026-01-18,254,9,5
+88,Sergio López León,Infantil B,2026-01-25,227,6,6
+88,Sergio López León,Infantil B,2026-02-01,246,7,7
+88,Sergio López León,Infantil B,2026-02-08,153,7,5
+88,Sergio López León,Infantil B,2026-02-15,83,3,6
+89,José Serrano Gil,Infantil B,2025-09-21,204,9,8
+89,José Serrano Gil,Infantil B,2025-09-28,243,7,6
+89,José Serrano Gil,Infantil B,2025-10-05,197,5,8
+89,José Serrano Gil,Infantil B,2025-10-12,260,5,7
+89,José Serrano Gil,Infantil B,2025-10-19,218,7,4
+89,José Serrano Gil,Infantil B,2025-10-26,211,7,10
+89,José Serrano Gil,Infantil B,2025-11-02,82,7,7
+89,José Serrano Gil,Infantil B,2025-11-09,248,8,6
+89,José Serrano Gil,Infantil B,2025-11-16,251,5,7
+89,José Serrano Gil,Infantil B,2025-11-23,256,6,4
+89,José Serrano Gil,Infantil B,2025-11-30,219,6,5
+89,José Serrano Gil,Infantil B,2025-12-07,283,5,6
+89,José Serrano Gil,Infantil B,2025-12-14,123,2,4
+89,José Serrano Gil,Infantil B,2025-12-21,89,3,8
+89,José Serrano Gil,Infantil B,2025-12-28,272,4,8
+89,José Serrano Gil,Infantil B,2026-01-04,119,3,9
+89,José Serrano Gil,Infantil B,2026-01-11,85,4,10
+89,José Serrano Gil,Infantil B,2026-01-18,257,7,8
+89,José Serrano Gil,Infantil B,2026-01-25,206,9,7
+89,José Serrano Gil,Infantil B,2026-02-01,211,8,7
+89,José Serrano Gil,Infantil B,2026-02-08,281,6,6
+89,José Serrano Gil,Infantil B,2026-02-15,249,8,7
+90,Juan Fernández Reyes,Infantil B,2025-09-21,237,6,4
+90,Juan Fernández Reyes,Infantil B,2025-09-28,209,7,8
+90,Juan Fernández Reyes,Infantil B,2025-10-05,114,4,7
+90,Juan Fernández Reyes,Infantil B,2025-10-12,247,6,7
+90,Juan Fernández Reyes,Infantil B,2025-10-19,247,6,6
+90,Juan Fernández Reyes,Infantil B,2025-10-26,286,7,4
+90,Juan Fernández Reyes,Infantil B,2025-11-02,228,5,7
+90,Juan Fernández Reyes,Infantil B,2025-11-09,204,7,6
+90,Juan Fernández Reyes,Infantil B,2025-11-16,209,7,6
+90,Juan Fernández Reyes,Infantil B,2025-11-23,250,7,5
+90,Juan Fernández Reyes,Infantil B,2025-11-30,88,4,7
+90,Juan Fernández Reyes,Infantil B,2025-12-07,253,6,9
+90,Juan Fernández Reyes,Infantil B,2025-12-14,246,5,7
+90,Juan Fernández Reyes,Infantil B,2025-12-21,259,6,7
+90,Juan Fernández Reyes,Infantil B,2025-12-28,293,8,5
+90,Juan Fernández Reyes,Infantil B,2026-01-04,200,8,6
+90,Juan Fernández Reyes,Infantil B,2026-01-11,261,8,6
+90,Juan Fernández Reyes,Infantil B,2026-01-18,293,8,6
+90,Juan Fernández Reyes,Infantil B,2026-01-25,235,8,5
+90,Juan Fernández Reyes,Infantil B,2026-02-01,309,9,7
+90,Juan Fernández Reyes,Infantil B,2026-02-08,243,8,6
+90,Juan Fernández Reyes,Infantil B,2026-02-15,82,4,7
+91,Andrés Moreno Herrera,Infantil B,2025-09-21,89,3,7
+91,Andrés Moreno Herrera,Infantil B,2025-09-28,276,7,7
+91,Andrés Moreno Herrera,Infantil B,2025-10-05,258,8,6
+91,Andrés Moreno Herrera,Infantil B,2025-10-12,228,8,5
+91,Andrés Moreno Herrera,Infantil B,2025-10-19,270,7,7
+91,Andrés Moreno Herrera,Infantil B,2025-10-26,216,6,8
+91,Andrés Moreno Herrera,Infantil B,2025-11-02,220,7,6
+91,Andrés Moreno Herrera,Infantil B,2025-11-09,237,8,6
+91,Andrés Moreno Herrera,Infantil B,2025-11-16,241,9,5
+91,Andrés Moreno Herrera,Infantil B,2025-11-23,49,5,7
+91,Andrés Moreno Herrera,Infantil B,2025-11-30,273,9,5
+91,Andrés Moreno Herrera,Infantil B,2025-12-07,229,8,4
+91,Andrés Moreno Herrera,Infantil B,2025-12-14,205,7,5
+91,Andrés Moreno Herrera,Infantil B,2025-12-21,255,8,8
+91,Andrés Moreno Herrera,Infantil B,2025-12-28,270,6,6
+91,Andrés Moreno Herrera,Infantil B,2026-01-04,208,9,7
+91,Andrés Moreno Herrera,Infantil B,2026-01-11,276,8,6
+91,Andrés Moreno Herrera,Infantil B,2026-01-18,188,8,9
+91,Andrés Moreno Herrera,Infantil B,2026-01-25,217,8,8
+91,Andrés Moreno Herrera,Infantil B,2026-02-01,206,9,5
+91,Andrés Moreno Herrera,Infantil B,2026-02-08,241,8,8
+91,Andrés Moreno Herrera,Infantil B,2026-02-15,225,7,4
+92,Francisco León Moreno,Infantil B,2025-09-21,106,2,5
+92,Francisco León Moreno,Infantil B,2025-09-28,278,7,5
+92,Francisco León Moreno,Infantil B,2025-10-05,205,6,6
+92,Francisco León Moreno,Infantil B,2025-10-12,230,6,7
+92,Francisco León Moreno,Infantil B,2025-10-19,277,8,6
+92,Francisco León Moreno,Infantil B,2025-10-26,217,7,8
+92,Francisco León Moreno,Infantil B,2025-11-02,55,3,8
+92,Francisco León Moreno,Infantil B,2025-11-09,277,6,8
+92,Francisco León Moreno,Infantil B,2025-11-16,264,8,7
+92,Francisco León Moreno,Infantil B,2025-11-23,243,8,7
+92,Francisco León Moreno,Infantil B,2025-11-30,269,8,7
+92,Francisco León Moreno,Infantil B,2025-12-07,264,7,5
+92,Francisco León Moreno,Infantil B,2025-12-14,274,8,4
+92,Francisco León Moreno,Infantil B,2025-12-21,218,9,7
+92,Francisco León Moreno,Infantil B,2025-12-28,239,8,6
+92,Francisco León Moreno,Infantil B,2026-01-04,271,8,5
+92,Francisco León Moreno,Infantil B,2026-01-11,195,7,7
+92,Francisco León Moreno,Infantil B,2026-01-18,218,7,6
+92,Francisco León Moreno,Infantil B,2026-01-25,283,6,6
+92,Francisco León Moreno,Infantil B,2026-02-01,186,8,7
+92,Francisco León Moreno,Infantil B,2026-02-08,246,8,4
+92,Francisco León Moreno,Infantil B,2026-02-15,271,6,5
+93,Juan Reyes Castro,Infantil B,2025-09-21,291,6,6
+93,Juan Reyes Castro,Infantil B,2025-09-28,299,8,5
+93,Juan Reyes Castro,Infantil B,2025-10-05,266,7,6
+93,Juan Reyes Castro,Infantil B,2025-10-12,234,7,4
+93,Juan Reyes Castro,Infantil B,2025-10-19,187,5,6
+93,Juan Reyes Castro,Infantil B,2025-10-26,192,8,5
+93,Juan Reyes Castro,Infantil B,2025-11-02,236,8,7
+93,Juan Reyes Castro,Infantil B,2025-11-09,216,7,7
+93,Juan Reyes Castro,Infantil B,2025-11-16,229,7,9
+93,Juan Reyes Castro,Infantil B,2025-11-23,195,8,4
+93,Juan Reyes Castro,Infantil B,2025-11-30,270,8,5
+93,Juan Reyes Castro,Infantil B,2025-12-07,161,5,7
+93,Juan Reyes Castro,Infantil B,2025-12-14,62,2,6
+93,Juan Reyes Castro,Infantil B,2025-12-21,251,8,7
+93,Juan Reyes Castro,Infantil B,2025-12-28,218,7,6
+93,Juan Reyes Castro,Infantil B,2026-01-04,209,7,7
+93,Juan Reyes Castro,Infantil B,2026-01-11,239,8,6
+93,Juan Reyes Castro,Infantil B,2026-01-18,289,6,5
+93,Juan Reyes Castro,Infantil B,2026-01-25,256,8,5
+93,Juan Reyes Castro,Infantil B,2026-02-01,209,8,7
+93,Juan Reyes Castro,Infantil B,2026-02-08,241,8,5
+93,Juan Reyes Castro,Infantil B,2026-02-15,238,7,8
+94,Francisco Gil Vega,Infantil B,2025-09-21,232,7,5
+94,Francisco Gil Vega,Infantil B,2025-09-28,252,6,5
+94,Francisco Gil Vega,Infantil B,2025-10-05,220,6,5
+94,Francisco Gil Vega,Infantil B,2025-10-12,248,8,5
+94,Francisco Gil Vega,Infantil B,2025-10-19,285,7,3
+94,Francisco Gil Vega,Infantil B,2025-10-26,263,7,5
+94,Francisco Gil Vega,Infantil B,2025-11-02,270,6,7
+94,Francisco Gil Vega,Infantil B,2025-11-09,213,8,8
+94,Francisco Gil Vega,Infantil B,2025-11-16,135,3,6
+94,Francisco Gil Vega,Infantil B,2025-11-23,138,3,4
+94,Francisco Gil Vega,Infantil B,2025-11-30,265,9,6
+94,Francisco Gil Vega,Infantil B,2025-12-07,338,6,7
+94,Francisco Gil Vega,Infantil B,2025-12-14,243,7,6
+94,Francisco Gil Vega,Infantil B,2025-12-21,250,6,7
+94,Francisco Gil Vega,Infantil B,2025-12-28,237,8,7
+94,Francisco Gil Vega,Infantil B,2026-01-04,244,6,5
+94,Francisco Gil Vega,Infantil B,2026-01-11,106,4,8
+94,Francisco Gil Vega,Infantil B,2026-01-18,124,4,5
+94,Francisco Gil Vega,Infantil B,2026-01-25,280,6,6
+94,Francisco Gil Vega,Infantil B,2026-02-01,205,8,5
+94,Francisco Gil Vega,Infantil B,2026-02-08,300,8,6
+94,Francisco Gil Vega,Infantil B,2026-02-15,234,5,7
+95,Hugo Vázquez Serrano,Infantil B,2025-09-21,298,8,3
+95,Hugo Vázquez Serrano,Infantil B,2025-09-28,264,5,6
+95,Hugo Vázquez Serrano,Infantil B,2025-10-05,234,8,7
+95,Hugo Vázquez Serrano,Infantil B,2025-10-12,319,7,6
+95,Hugo Vázquez Serrano,Infantil B,2025-10-19,310,7,7
+95,Hugo Vázquez Serrano,Infantil B,2025-10-26,246,6,9
+95,Hugo Vázquez Serrano,Infantil B,2025-11-02,295,6,8
+95,Hugo Vázquez Serrano,Infantil B,2025-11-09,186,7,5
+95,Hugo Vázquez Serrano,Infantil B,2025-11-16,275,7,4
+95,Hugo Vázquez Serrano,Infantil B,2025-11-23,277,7,6
+95,Hugo Vázquez Serrano,Infantil B,2025-11-30,114,5,8
+95,Hugo Vázquez Serrano,Infantil B,2025-12-07,311,7,7
+95,Hugo Vázquez Serrano,Infantil B,2025-12-14,244,6,7
+95,Hugo Vázquez Serrano,Infantil B,2025-12-21,239,9,5
+95,Hugo Vázquez Serrano,Infantil B,2025-12-28,256,8,8
+95,Hugo Vázquez Serrano,Infantil B,2026-01-04,247,9,6
+95,Hugo Vázquez Serrano,Infantil B,2026-01-11,258,7,7
+95,Hugo Vázquez Serrano,Infantil B,2026-01-18,82,4,8
+95,Hugo Vázquez Serrano,Infantil B,2026-01-25,249,7,5
+95,Hugo Vázquez Serrano,Infantil B,2026-02-01,306,7,7
+95,Hugo Vázquez Serrano,Infantil B,2026-02-08,206,9,7
+95,Hugo Vázquez Serrano,Infantil B,2026-02-15,223,6,8
+96,Raúl Molina Reyes,Infantil B,2025-09-21,269,7,6
+96,Raúl Molina Reyes,Infantil B,2025-09-28,209,9,5
+96,Raúl Molina Reyes,Infantil B,2025-10-05,250,5,7
+96,Raúl Molina Reyes,Infantil B,2025-10-12,231,4,8
+96,Raúl Molina Reyes,Infantil B,2025-10-19,266,7,8
+96,Raúl Molina Reyes,Infantil B,2025-10-26,237,8,7
+96,Raúl Molina Reyes,Infantil B,2025-11-02,104,5,7
+96,Raúl Molina Reyes,Infantil B,2025-11-09,289,7,7
+96,Raúl Molina Reyes,Infantil B,2025-11-16,237,6,6
+96,Raúl Molina Reyes,Infantil B,2025-11-23,204,6,9
+96,Raúl Molina Reyes,Infantil B,2025-11-30,117,3,6
+96,Raúl Molina Reyes,Infantil B,2025-12-07,248,6,7
+96,Raúl Molina Reyes,Infantil B,2025-12-14,252,6,5
+96,Raúl Molina Reyes,Infantil B,2025-12-21,298,7,7
+96,Raúl Molina Reyes,Infantil B,2025-12-28,46,5,5
+96,Raúl Molina Reyes,Infantil B,2026-01-04,258,6,7
+96,Raúl Molina Reyes,Infantil B,2026-01-11,245,5,7
+96,Raúl Molina Reyes,Infantil B,2026-01-18,291,7,5
+96,Raúl Molina Reyes,Infantil B,2026-01-25,273,9,7
+96,Raúl Molina Reyes,Infantil B,2026-02-01,224,8,6
+96,Raúl Molina Reyes,Infantil B,2026-02-08,343,7,8
+96,Raúl Molina Reyes,Infantil B,2026-02-15,251,6,7
+97,Nicolás Fernández Moreno,Infantil B,2025-09-21,151,8,9
+97,Nicolás Fernández Moreno,Infantil B,2025-09-28,193,7,5
+97,Nicolás Fernández Moreno,Infantil B,2025-10-05,302,5,7
+97,Nicolás Fernández Moreno,Infantil B,2025-10-12,173,9,7
+97,Nicolás Fernández Moreno,Infantil B,2025-10-19,261,8,8
+97,Nicolás Fernández Moreno,Infantil B,2025-10-26,238,6,5
+97,Nicolás Fernández Moreno,Infantil B,2025-11-02,210,8,7
+97,Nicolás Fernández Moreno,Infantil B,2025-11-09,172,5,7
+97,Nicolás Fernández Moreno,Infantil B,2025-11-16,300,7,4
+97,Nicolás Fernández Moreno,Infantil B,2025-11-23,266,8,6
+97,Nicolás Fernández Moreno,Infantil B,2025-11-30,234,7,9
+97,Nicolás Fernández Moreno,Infantil B,2025-12-07,82,3,8
+97,Nicolás Fernández Moreno,Infantil B,2025-12-14,249,8,7
+97,Nicolás Fernández Moreno,Infantil B,2025-12-21,75,4,8
+97,Nicolás Fernández Moreno,Infantil B,2025-12-28,198,6,6
+97,Nicolás Fernández Moreno,Infantil B,2026-01-04,233,7,7
+97,Nicolás Fernández Moreno,Infantil B,2026-01-11,248,7,6
+97,Nicolás Fernández Moreno,Infantil B,2026-01-18,80,3,8
+97,Nicolás Fernández Moreno,Infantil B,2026-01-25,208,7,7
+97,Nicolás Fernández Moreno,Infantil B,2026-02-01,272,7,6
+97,Nicolás Fernández Moreno,Infantil B,2026-02-08,288,6,6
+97,Nicolás Fernández Moreno,Infantil B,2026-02-15,257,7,8
+98,Ángel Bravo Torres,Infantil B,2025-09-21,223,8,7
+98,Ángel Bravo Torres,Infantil B,2025-09-28,251,8,6
+98,Ángel Bravo Torres,Infantil B,2025-10-05,271,7,7
+98,Ángel Bravo Torres,Infantil B,2025-10-12,258,7,7
+98,Ángel Bravo Torres,Infantil B,2025-10-19,195,6,6
+98,Ángel Bravo Torres,Infantil B,2025-10-26,241,8,7
+98,Ángel Bravo Torres,Infantil B,2025-11-02,260,7,7
+98,Ángel Bravo Torres,Infantil B,2025-11-09,265,6,6
+98,Ángel Bravo Torres,Infantil B,2025-11-16,150,7,6
+98,Ángel Bravo Torres,Infantil B,2025-11-23,241,6,9
+98,Ángel Bravo Torres,Infantil B,2025-11-30,268,6,7
+98,Ángel Bravo Torres,Infantil B,2025-12-07,212,5,5
+98,Ángel Bravo Torres,Infantil B,2025-12-14,236,5,5
+98,Ángel Bravo Torres,Infantil B,2025-12-21,70,2,6
+98,Ángel Bravo Torres,Infantil B,2025-12-28,93,3,8
+98,Ángel Bravo Torres,Infantil B,2026-01-04,212,7,6
+98,Ángel Bravo Torres,Infantil B,2026-01-11,291,8,5
+98,Ángel Bravo Torres,Infantil B,2026-01-18,250,6,4
+98,Ángel Bravo Torres,Infantil B,2026-01-25,182,8,6
+98,Ángel Bravo Torres,Infantil B,2026-02-01,248,8,7
+98,Ángel Bravo Torres,Infantil B,2026-02-08,166,6,6
+98,Ángel Bravo Torres,Infantil B,2026-02-15,231,5,7
